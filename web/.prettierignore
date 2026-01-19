@@ -1,0 +1,8 @@
+node_modules
+.next
+.vercel
+public
+dist
+tailwind.config.ts
+**/next.config.js
+tsconfig.json

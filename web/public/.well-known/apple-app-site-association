@@ -1,0 +1,41 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "<APP_ID>.<BUNDLE_ID>"
+        ],
+        "paths": [
+          "*/homepage",
+          "*/products/",
+          "*/detail/*"
+        ],
+        "components": [
+          {
+            "/": "*/homepage",
+            "comment": "Matches /dashboard"
+          },
+          {
+            "/": "*/products/",
+            "comment": "Matches /product/"
+          },
+          {
+            "/": "*/detail/*",
+            "comment": "Matches /detail/ANY_ID"
+          }
+        ]
+      }
+    ]
+  },
+  "activitycontinuation": {
+    "apps": [
+      "<APP_ID>.<BUNDLE_ID>"
+    ]
+  },
+  "webcredentials": {
+    "apps": [
+      "<APP_ID>.<BUNDLE_ID>"
+    ]
+  }
+}

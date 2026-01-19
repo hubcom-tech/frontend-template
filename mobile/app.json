@@ -1,0 +1,129 @@
+{
+  "expo": {
+    "name": "Template App",
+    "slug": "template-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "templateapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "bundleIdentifier": "com.template.mobile",
+      "appleTeamId": "H8DTASQ73Q",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": ["itms-apps"],
+        "NSFaceIDUsageDescription": "This app uses Face ID to securely store and access your private keys"
+      },
+      "associatedDomains": [],
+      "icon": {
+        "light": "./src/assets/images/react-logo.png",
+        "dark": "./src/assets/images/react-logo.png"
+      }
+    },
+    "android": {
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/react-logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "googleServicesFile": "./google-services.json",
+      "package": "com.template.mobile",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "templateapp"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ],
+      "permissions": ["USE_BIOMETRIC", "USE_FINGERPRINT"]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./src/assets/images/react-logo.png"
+    },
+    "plugins": [
+      ["expo-router"],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./src/assets/images/react-logo.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#000000"
+        }
+      ],
+      "expo-font",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.<IOS_URL_SCHEME>"
+        }
+      ],
+      ["expo-apple-authentication"],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you share them with your friends."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "This app accesses your camera to let you share photos with your friends.",
+          "recordAudioAndroid": true
+        }
+      ],
+      "expo-web-browser",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos.",
+          "savePhotosPermission": "Allow $(PRODUCT_NAME) to save photos.",
+          "isAccessMediaLocationEnabled": true,
+          "granularPermissions": ["audio"]
+        }
+      ],
+      [
+        "@hot-updater/react-native",
+        {
+          "channel": "staging"
+        }
+      ],
+      "@react-native-firebase/app",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static",
+            "buildReactNativeFromSource": true
+          }
+        }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportedLocales": {
+            "ios": ["en", "vi", "es", "ja", "zh", "ru", "ko", "de", "fr"],
+            "android": ["en", "vi", "es", "ja", "zh", "ru", "ko", "de", "fr"]
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "jsEngine": "hermes"
+  }
+}

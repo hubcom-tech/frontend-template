@@ -1,0 +1,444 @@
+{
+  "Search tokens": "Поиск токенов",
+  "Result": "Результат",
+  "Token not found": "Токен не найден",
+  "Loading": "Загрузка",
+  "Back": "Назад",
+  "tabbar": {
+    "home": "Главная",
+    "wallet": "Кошелек",
+    "dex genie": "Dex Genie",
+    "explore": "Обзор",
+    "portfolio": "Портфолио",
+    "market": "Рынок",
+    "create": "Создать",
+    "settings": "Настройки"
+  },
+  "drawer": {
+    "profile": "Профиль",
+    "settings": "Настройки",
+    "insurance": "Страхование",
+    "referral": "Рефералы",
+    "academy": "Академия"
+  },
+  "language": {
+    "select-language": "Выберите язык",
+    "english": "Английский",
+    "vietnamese": "Вьетнамский"
+  },
+  "login": {
+    "Sign In with Email": "Войти по Email",
+    "Continue Incognito": "Продолжить инкогнито",
+    "Access Your Wallet": "Доступ к\nвашему кошельку",
+    "Your data will be stored on your device": "Ваши данные будут храниться на вашем устройстве.",
+    "Create New Wallet": "Создать новый кошелек",
+    "Start fresh with a new seed": "Начните с нового сид-фразы.",
+    "Import Seed Phrase": "Импортировать сид-фразу",
+    "Use your existing seed": "Используйте существующую сид-фразу.",
+    "Import Your Wallet": "Импортировать кошелек",
+    "Create Your Wallet": "Создать кошелек",
+    "A brand-new wallet with your own seed phrase": "Совершенно новый кошелек с вашей собственной сид-фразой.",
+    "We'll give you a 12-word phrase": "Мы предоставим вам фразу из 12 слов.",
+    "Write it down and store it safely": "Запишите ее и храните в безопасном месте.",
+    "Use it to recover your wallet": "Используйте ее для восстановления кошелька.",
+    "Don't lose this phrase If lose, you won't be able to recover your wallet": "Не потеряйте эту фразу. Если потеряете, вы не сможете восстановить свой кошелек.",
+    "Generate & Start": "Сгенерировать и начать",
+    "Import Wallet": "Импорт кошелька",
+    "Never share your seed phrase with anyone It gives fill access to your wallet": "Никогда не делитесь своей сид-фразой ни с кем. Она дает полный доступ к вашему кошельку.",
+    "Your Secret Recovery Phrase": "Ваша секретная\nфраза восстановления",
+    "Never share this phrase with anyone Anyone with it can access your wallet": "Никогда не делитесь этой фразой ни с кем. Любой, у кого она есть, может получить доступ к вашему кошельку.",
+    "Copy to Clipboard (Keep it Safe!)": "Скопировать в буфер обмена (Храните в безопасности!)",
+    "It's Written & Safe": "Записано и в безопасности",
+    "Confirm Your Seed Phrase": "Подтвердите вашу\nсид-фразу",
+    "Verify your recovery phrase by tapping the words in the correct order": "Подтвердите вашу фразу восстановления, нажимая слова в правильном порядке.",
+    "Helps me auto fill": "Помочь мне с автозаполнением",
+    "Confirm & Continue": "Подтвердить и продолжить",
+    "Sign in to continue": "Войдите\nдля продолжения",
+    "Choose a login method to access your wallet": "Выберите способ входа для доступа к вашему кошельку.",
+    "Sign in with Apple": "Войти с Apple",
+    "Sign in with Google": "Войти с Google",
+    "Your Wallet is Ready": "Ваш кошелек\nготов",
+    "Welcome to DexSpace You’re now in control of your crypto": "Добро пожаловать в DexSpace. Теперь вы контролируете свою криптовалюту.",
+    "Your recovery phrase have been verified": "Ваша фраза восстановления подтверждена.",
+    "Make sure to keep it safe - it's the only way to restore your wallet": "Обязательно храните ее в безопасности — это единственный способ восстановить ваш кошелек.",
+    "Explore DexSpace": "Исследовать DexSpace"
+  },
+  "settings": {
+    "general settings": "Общие настройки",
+    "access permissions": "Разрешения доступа",
+    "Location, Camera , Microphone, Storage / Files": "Местоположение, Камера, Микрофон, Хранилище / Файлы",
+    "App Version": "Версия приложения",
+    "Update Available": "Доступно обновление",
+    "Support & About": "Поддержка и о нас",
+    "Terms of Service": "Условия обслуживания",
+    "Privacy Policy": "Политика конфиденциальности",
+    "Contact Support": "Связаться с поддержкой",
+    "Email Support": "Поддержка по Email",
+    "Remove Account": "Удалить аккаунт",
+    "latest": "(Последняя)",
+    "No Update": "Нет обновлений",
+    "To confirm, please type 'DELETE' below": "Для подтверждения введите 'DELETE' ниже.",
+    "type confirmation text": "Введите текст подтверждения",
+    "choose language": "Выбрать язык",
+    "faceid": "Face ID",
+    "touchid": "Touch ID",
+    "biometric authentication": "Биометрическая аутентификация",
+    "use face id or touch id to unlock": "Используйте Face ID или Touch ID для разблокировки"
+  },
+  "notification": {
+    "title": "Уведомления",
+    "no notifications": "Нет уведомлений",
+    "Insufficient balance": "Недостаточный баланс",
+    "Insufficient balance to launch token": "Недостаточный баланс для запуска токена",
+    "Please enter a description for your token idea": "Пожалуйста, введите описание для вашей идеи токена",
+    "All words are correct": "Все слова верны!"
+  },
+  "dashboard": {
+    "title": "Панель управления",
+    "trending": "В тренде",
+    "favorite": "Избранное",
+    "search": "Поиск токенов"
+  },
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "ok": "OK",
+    "retry": "Повторить",
+    "confirm": "Подтвердить",
+    "cancel": "Отмена",
+    "Copied to clipboard": "Скопировано в буфер обмена"
+  },
+  "market": {
+    "market": "Рынок",
+    "favorites": "Избранное",
+    "Trending": "В тренде",
+    "Top Liquidity": "Топ ликвидности",
+    "New Pair": "Новая пара",
+    "Boosted": "Ускоренные"
+  },
+  "token": {
+    "name": "Имя",
+    "symbol": "Символ",
+    "price": "Цена",
+    "marketCap": "Рыночная капитализация",
+    "volume": "Объем",
+    "makers": "Мейкеры",
+    "buyers": "Покупатели",
+    "sellers": "Продавцы",
+    "change24h": "Изменение за 24 ч",
+    "buy": "Купить",
+    "swap to": "Обменять на",
+    "sell": "Продать",
+    "TXNS": "Транзакции",
+    "fee": "Комиссия",
+    "swap": "Обменять",
+    "go to wallet": "Перейти в кошелек"
+  },
+  "create": {
+    "Discover the next trending token, before everyone else!": "Откройте для себя следующий трендовый токен раньше всех!",
+    "Track early movements, get alerts, and launch your own token in seconds": "Отслеживайте ранние движения, получайте оповещения и запускайте собственный токен за считанные секунды.",
+    "Launch your token": "Запустить свой токен",
+    "No data found": "Данные не найдены",
+    "Copy": "Копировать",
+    "Trade": "Торговать",
+    "My tokens": "Мои токены"
+  },
+  "LaunchToken": {
+    "launch token": "Запуск токена",
+    "token information": "Информация о токене",
+    "Set name, symbol, description & blockchain": "Установите имя, символ, описание и блокчейн",
+    "placeholder": "Опишите вашу идею токена (например, \"Мем-монета для любителей домашних животных с наградами для сообщества\")",
+    "generate with": "Сгенерировать с помощью",
+    "generating": "Генерация",
+    "select blockchain": "Выбрать блокчейн",
+    "Information": "Информация",
+    "Create Your Token in Minutes": "Создайте свой токен за считанные минуты",
+    "Launch a new token with ease using our simple and intuitive token creation tool. No coding required!": "Запускайте новый токен легко с помощью нашего простого и интуитивно понятного инструмента для создания токенов. Кодирование не требуется!",
+    "Token Name": "Имя токена",
+    "Token Symbol": "Символ токена",
+    "Total Supply": "Общее предложение",
+    "Launch Token with": "Запустить токен с помощью",
+    "Token created successfully!": "Токен успешно создан!",
+    "Upload Logo": "Загрузить логотип",
+    "Edit Logo": "Редактировать логотип",
+    "Generate Logo": "Сгенерировать логотип",
+    "Edit logo with AI": "Редактировать логотип с помощью ИИ",
+    "description": "Описание",
+    "Decimals": "Десятичные знаки",
+    "Website": "Веб-сайт",
+    "Write a brief description of your token": "Напишите краткое описание вашего токена",
+    "View My Token": "Посмотреть мой токен",
+    "Launching": "Запуск..."
+  },
+  "wallet": {
+    "receive": "Получить",
+    "info": "Информация",
+    "send": "Отправить",
+    "sending": "Отправка",
+    "receive token": "Получить токен",
+    "balance": "Баланс",
+    "send token": "Отправить токен",
+    "receive address": "Адрес получения",
+    "recipient address": "Адрес получателя",
+    "amount": "Сумма",
+    "send now": "Отправить сейчас",
+    "Max": "Макс.",
+    "Your Solana Address": "Ваш адрес Solana",
+    "description fee": "Сетевые комиссии на основе текущей цены газа. Эта комиссия может немного отличаться",
+    "Use this address to receive tokens": "Используйте этот адрес для получения токенов",
+    "and collectibles": "и предметов коллекционирования",
+    "Download": "Скачать",
+    "Paste address or scan QR": "Вставьте адрес или отсканируйте QR"
+  },
+  "wallet-security": {
+    "Wallet Security": "Безопасность кошелька",
+    "Solana Wallet": "Кошелек Solana",
+    "seed phrase": "Сид-фраза",
+    "private key": "Приватный ключ",
+    "Your Recovery Keys": "Ваш ключ восстановления",
+    "description recovery key": "Никогда не делитесь своим приватным ключом ни с кем. Он дает полный доступ к вашему кошельку."
+  },
+  "dex-genie": {
+    "Dex Genie": "Dex Genie",
+    "where should we begin": "с чего нам начать",
+    "under developement": "В разработке"
+  },
+  "dapps": {
+    "Explore DeFi": "Исследовать DeFi",
+    "Discover the best blockchain protocols": "Откройте для себя лучшие блокчейн-протоколы",
+    "Search protocols": "Поиск протоколов, Dapps...",
+    "no tabs opened": "Нет открытых вкладок",
+    "tap + to open a new tab": "Нажмите + , чтобы открыть новую вкладку",
+    "add": "Добавить",
+    "close": "Закрыть",
+    "clear all": "Очистить все"
+  },
+  "p2p": {
+    "marketplace": {
+      "title": "P2P Маркетплейс",
+      "buy": "Купить",
+      "sell": "Продать",
+      "placeholders": {
+        "search": "Поиск..."
+      }
+    },
+    "history": {
+      "title": "История P2P",
+      "no_history": "Данные не найдены.",
+      "no_history_found": "История не найдена.",
+      "view": "Просмотр"
+    },
+    "order": {
+      "status": {
+        "completed": "Завершено",
+        "pending": "В обработке",
+        "expired": "Истекло",
+        "dispute": "Спор",
+        "cancelled": "Отменено"
+      },
+      "details": {
+        "amount": "Количество",
+        "price": "Цена",
+        "buy_price": "Цена покупки",
+        "sell_price": "Цена продажи",
+        "transaction_id": "ID транзакции",
+        "order_id": "ID заказа",
+        "payment_method": "Способ оплаты",
+        "bank_transfer": "Банковский перевод",
+        "credit_card": "Кредитная карта",
+        "time": "Время",
+        "exchange_rate": "Курс обмена",
+        "total_paid": "Всего оплачено",
+        "amount_received": "Полученная сумма"
+      }
+    },
+    "buy": {
+      "buy_label": "Купить",
+      "pay_label": "Оплатить",
+      "title": "Я заплачу",
+      "you_receive": "Я получу",
+      "payment_warning": "У вас есть 5 минут для завершения оплаты. Токены будут автоматически разблокированы после подтверждения.",
+      "receiving_wallet": "Адрес кошелька для получения",
+      "placeholders": {
+        "receiving_wallet": "Введите адрес кошелька"
+      },
+      "exchange_rate_buy_card": {
+        "title": "Цена покупки",
+        "min_max": "Минимум / Максимум"
+      },
+      "pay_with": "Оплатить с помощью",
+      "payment_info": "Информация об оплате",
+      "min": "Минимум",
+      "max": "Максимум",
+      "back_to_previous": "Вернуться к предыдущему заказу",
+      "confirm": "Подтвердить",
+      "confirm_failed": "Подтверждение не удалось"
+    },
+    "sell": {
+      "sell_label": "Продать",
+      "receive_label": "Получить",
+      "title": "Продать токен",
+      "sell_token": "Продать",
+      "you_sell": "Вы продаете",
+      "payment_warning": "У вас есть 5 минут для завершения оплаты. Токены будут автоматически разблокированы после подтверждения.",
+      "receiving_wallet": "Адрес кошелька для получения",
+      "placeholders": {
+        "receiving_wallet": "Введите адрес кошелька"
+      },
+      "exchange_rate_sell_card": {
+        "title": "Цена продажи",
+        "min_max": "Минимум / Максимум"
+      },
+      "otp_code": "OTP код",
+      "pay_with": "Способ оплаты",
+      "account_info": "Информация об аккаунте",
+      "transaction_info": "Информация о транзакции",
+      "min": "Минимум",
+      "max": "Максимум",
+      "back_to_previous": "Вернуться к предыдущему заказу",
+      "confirm": "Подтвердить",
+      "confirm_failed": "Подтверждение не удалось",
+      "payment_completed": "Оплата завершена",
+      "receiving_method": "Способ получения",
+      "transfer": "Подтвердить перевод",
+      "transfer_desc": "Пожалуйста, подтверждайте только после успешного перевода средств."
+    },
+    "sell_confirm": {
+      "title": "Подтверждение перевода",
+      "warning": "Платеж был успешно переведен. Подтвердите после получения средств или откройте спор, если платеж не получен по истечении срока заказа.",
+      "escrow_tx": "Эскроу-транзакция",
+      "confirm_received": "Подтвердить получение средств",
+      "received_payment": "Я получил оплату",
+      "alert": {
+        "title": "Подтверждение получения",
+        "msg": "Пожалуйста, подтверждайте только после проверки банковского счета и получения средств. Это действие нельзя отменить."
+      }
+    },
+    "payment_instruction": {
+      "title": "Инструкция по оплате",
+      "confirm_title": "Подтверждение оплаты",
+      "warning": "Пожалуйста, переведите точную сумму с указанным примечанием на банковский счет ниже. Заказ не будет обработан при любых ошибках.",
+      "sell_warning": "Платеж был успешно переведен. Подтвердите после получения средств или откройте спор, если платеж не получен по истечении срока.",
+      "qr_code_title": "QR-код для оплаты",
+      "qr_share_msg": "Пожалуйста, оплатите {{amount}} {{currency}} с примечанием: {{orderId}}",
+      "bank": "Банк",
+      "account_number": "Номер счета",
+      "account_name": "Имя владельца",
+      "amount": "Сумма",
+      "note": "Примечание",
+      "escrow_transaction": "Эскроу-транзакция",
+      "dispute": "Открыть спор",
+      "dispute_after": "Спор после",
+      "cancel_order": "Отменить заказ",
+      "cancel_confirm_msg": "Вы уверены, что хотите отменить этот заказ?",
+      "back_to_wallet": "Вернуться в кошелек",
+      "i_received_payment": "Я получил оплату",
+      "escrow_active": "Эскроу-защита DexSpace активна"
+    },
+    "payment_result": {
+      "title": "Детали транзакции",
+      "order_details": "Детали заказа",
+      "status": {
+        "success_title": "Оплата прошла успешно!",
+        "success_desc": "Ваша оплата подтверждена, и токены были разблокированы в вашем кошельке.",
+        "pending_title": "В обработке...",
+        "pending_desc": "Мы подтверждаем ваш платеж. Пожалуйста, подождите.",
+        "expired_title": "Транзакция истекла",
+        "expired_desc": "Транзакция истекла, пожалуйста, создайте новую.",
+        "cancelled_title": "Транзакция отменена",
+        "cancelled_desc": "Ваш платеж был отменен или произошла ошибка.",
+        "checking": "Проверка...",
+        "wait_update": "Пожалуйста, подождите, пока мы обновим статус заказа."
+      },
+      "buttons": {
+        "download_receipt": "Скачать квитанцию",
+        "back": "Назад",
+        "open_dispute": "Открыть спор"
+      },
+      "footer": "Безопасные P2P транзакции\nс эскроу DexSpace"
+    },
+    "toasts": {
+      "download_qr_success": "QR-код успешно загружен",
+      "download_qr_failed": "Не удалось загрузить QR-код",
+      "payment_completed": "Оплата завершена",
+      "sign_failed": "Ошибка подписи транзакции",
+      "commit_success": "Транзакция успешно отправлена",
+      "copy_success": "Скопировано в буфер обмена",
+      "download_receipt_success": "Квитанция успешно загружена",
+      "download_receipt_failed": "Не удалось загрузить квитанцию"
+    },
+    "dispute": {
+      "title": "Спор",
+      "order_info": "Информация о заказе",
+      "order_id_prefix": "Заказ #{{id}}",
+      "under_review": "Этот заказ находится на рассмотрении спора.",
+      "buy_from": "Покупка у пользователя",
+      "rate": "Курс",
+      "order_amount": "Сумма заказа",
+      "fee": "Комиссия",
+      "total_payable": "Итого к оплате",
+      "transfer_note": "Примечание к переводу",
+      "timeline_log": "Хронология / Журнал",
+      "case_id": "ID дела",
+      "status": "Статус",
+      "created_at": "Создано",
+      "updated_at": "Обновлено",
+      "user": "Пользователь",
+      "description": "Описание",
+      "evidence": "Доказательства",
+      "warning": "Пожалуйста, будьте уверены: ваши средства находятся в эскроу до завершения спора.",
+      "max_size_msg": "Максимальный размер каждого изображения {{size}}MB",
+      "tabs": {
+        "order_details": "ДЕТАЛИ ЗАКАЗА",
+        "dispute_center": "ЦЕНТР СПОРОВ"
+      },
+      "sections": {
+        "order_details_sell": "Детали заказа на продажу",
+        "dispute_summary": "Сводка спора",
+        "evidence_messages": "Доказательства / Сообщения"
+      },
+      "placeholders": {
+        "notes": "Опишите проблему (например: оплата произведена, но токены не получены...)",
+        "user_note": "Введите заметку пользователя"
+      },
+      "buttons": {
+        "add_image": "Добавить изображение",
+        "submit": "Отправить спор",
+        "sending": "Отправка..."
+      },
+      "form": {
+        "validation": {
+          "notes_min": "Описание должно содержать не менее 10 символов",
+          "notes_max": "Описание слишком длинное",
+          "evidence_min": "Пожалуйста, предоставьте хотя бы одно изображение"
+        },
+        "toast": {
+          "success": "Спор успешно отправлен",
+          "success_msg": "Мы скоро ответим на ваш запрос.",
+          "failed": "Не удалось отправить спор",
+          "upload_success": "Изображение успешно загружено",
+          "upload_failed": "Не удалось загрузить изображение",
+          "image_too_large": "Изображение слишком большое",
+          "image_too_large_msg": "Некоторые изображения превышают {{size}}MB и были удалены."
+        }
+      },
+      "toasts": {
+        "image_too_large_title": "Изображение слишком большое",
+        "image_too_large_msg": "Некоторые изображения превышают {{size}}MB и были удалены.",
+        "upload_success": "Изображение успешно загружено",
+        "upload_failed": "Не удалось загрузить изображение",
+        "try_again": "Пожалуйста, попробуйте позже",
+        "missing_order_id": "Отсутствует ID заказа",
+        "uploading_images": "Загрузка изображений",
+        "wait_upload": "Пожалуйста, дождитесь завершения загрузки",
+        "submit_success": "Спор успешно отправлен",
+        "submit_success_msg": "Мы ответим вам как можно скорее.",
+        "submit_failed": "Не удалось отправить спор"
+      },
+      "permissions": {
+        "title": "Требуется доступ",
+        "msg": "Пожалуйста, предоставьте доступ к галерее для загрузки доказательств."
+      }
+    }
+  }
+}

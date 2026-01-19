@@ -1,0 +1,12 @@
+{
+  "launch": {
+    "configurations": [],
+    "compounds": [],
+    "console": "externalTerminal",
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "prettier",
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": true
+    }
+  }
+}

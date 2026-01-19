@@ -1,0 +1,447 @@
+{
+  "Search tokens": "Tìm kiếm token",
+  "Result": "Kết quả",
+  "Token not found": "Token không tìm thấy",
+  "Loading": "Đang tải",
+  "Back": "Quay lại",
+  "tabbar": {
+    "home": "Trang chủ",
+    "wallet": "Ví",
+    "dex genie": "Dex Genie",
+    "explore": "Khám phá",
+    "portfolio": "Danh mục đầu tư",
+    "market": "Thị trường",
+    "create": "Tạo",
+    "settings": "Cài đặt"
+  },
+  "drawer": {
+    "profile": "Hồ sơ",
+    "settings": "Cài đặt",
+    "insurance": "Bảo hiểm",
+    "referral": "Giới thiệu",
+    "academy": "Học viện"
+  },
+  "language": {
+    "select-language": "Chọn ngôn ngữ",
+    "english": "Tiếng Anh",
+    "vietnamese": "Tiếng Việt"
+  },
+  "login": {
+    "Sign In with Email": "Đăng nhập bằng Email",
+    "Continue Incognito": "Tiếp tục ở chế độ Ẩn danh",
+    "Access Your Wallet": "Truy cập \n ví của bạn",
+    "Your data will be stored on your device": "Dữ liệu của bạn sẽ được lưu trên thiết bị.",
+    "Create New Wallet": "Tạo Ví Mới",
+    "Start fresh with a new seed": "Bắt đầu mới với seed phrase mới.",
+    "Import Seed Phrase": "Nhập Seed Phrase",
+    "Use your existing seed": "Sử dụng seed phrase hiện có.",
+    "Import Your Wallet": "Nhập Ví Của Bạn",
+    "Create Your Wallet": "Tạo Ví Của Bạn",
+    "A brand-new wallet with your own seed phrase": "Một ví hoàn toàn mới với seed phrase của riêng bạn.",
+    "We'll give you a 12-word phrase": "Chúng tôi sẽ cung cấp cho bạn một cụm từ gồm 12 từ.",
+    "Write it down and store it safely": "Hãy ghi lại và lưu trữ ở nơi an toàn.",
+    "Use it to recover your wallet": "Sử dụng nó để khôi phục ví của bạn.",
+    "Don't lose this phrase If lose, you won't be able to recover your wallet": "Đừng làm mất cụm từ này. Nếu mất, bạn sẽ không thể khôi phục ví.",
+    "Generate & Start": "Tạo & Bắt đầu",
+    "Import Wallet": "Nhập Ví",
+    "Never share your seed phrase with anyone It gives fill access to your wallet": "Không bao giờ chia sẻ seed phrase với bất kỳ ai. Nó cho phép truy cập toàn bộ ví của bạn.",
+    "Your Secret Recovery Phrase": "Cụm từ Khôi phục \n Bí mật của bạn",
+    "Never share this phrase with anyone Anyone with it can access your wallet": "Không bao giờ chia sẻ cụm từ này với bất kỳ ai. Bất kỳ ai có nó đều có thể truy cập ví của bạn.",
+    "Copy to Clipboard (Keep it Safe!)": "Sao chép vào Bộ nhớ tạm (Giữ an toàn!)",
+    "It's Written & Safe": "Đã ghi lại & An toàn",
+    "Confirm Your Seed Phrase": "Xác nhận cụm từ \n khôi phục của bạn",
+    "Verify your recovery phrase by tapping the words in the correct order": "Xác minh cụm từ khôi phục của bạn bằng cách nhấn vào các từ theo đúng thứ tự.",
+    "Helps me auto fill": "Giúp tôi tự động điền",
+    "Confirm & Continue": "Xác nhận & Tiếp tục",
+    "Sign in to continue": "Đăng nhập \ntiếp tục",
+    "Choose a login method to access your wallet": "Chọn phương thức đăng nhập để truy cập ví của bạn.",
+    "Sign in with Apple": "Đăng nhập bằng Apple",
+    "Sign in with Google": "Đăng nhập bằng Google",
+    "Your Wallet is Ready": "Ví của bạn \nđã sẵn sàng",
+    "Welcome to DexSpace You’re now in control of your crypto": "Chào mừng đến với DexSpace. Bây giờ bạn có thể kiểm soát tiền điện tử của mình.",
+    "Your recovery phrase have been verified": "Cụm từ khôi phục của bạn đã được xác minh thành công.",
+    "Make sure to keep it safe - it's the only way to restore your wallet": "Hãy chắc chắn giữ nó an toàn - đó là cách duy nhất để khôi phục ví của bạn.",
+    "Explore DexSpace": "Khám phá DexSpace"
+  },
+  "settings": {
+    "general settings": "Cài đặt chung",
+    "access permissions": "Quyền truy cập",
+    "Location, Camera , Microphone, Storage / Files": "Vị trí, Camera, Microphone, Lưu trữ / Tệp",
+    "App Version": "Phiên bản ứng dụng",
+    "Update Available": "Cập nhật có sẵn",
+    "Support & About": "Hỗ trợ & Giới thiệu",
+    "Terms of Service": "Điều khoản dịch vụ",
+    "Privacy Policy": "Chính sách bảo mật",
+    "Contact Support": "Liên hệ hỗ trợ",
+    "Email Support": "Hỗ trợ qua Email",
+    "Remove Account": "Xóa tài khoản",
+    "latest": "(Mới nhất)",
+    "No Update": "Không có cập nhật",
+    "To confirm, please type 'DELETE' below": "Để xác nhận, vui lòng nhập 'DELETE' bên dưới.",
+    "type confirmation text": "Nhập văn bản xác nhận",
+    "choose language": "Chọn ngôn ngữ",
+    "faceid": "Face ID",
+    "touchid": "Touch ID",
+    "biometric authentication": "Xác thực sinh trắc học",
+    "use face id or touch id to unlock": "Sử dụng Face ID hoặc Touch ID để mở khóa"
+  },
+  "notification": {
+    "title": "Thông báo",
+    "no notifications": "Không có thông báo",
+    "Insufficient balance": "Số dư không đủ",
+    "Insufficient balance to launch token": "Số dư không đủ để khởi chạy token",
+    "Please enter a description for your token idea": "Vui lòng nhập mô tả cho ý tưởng token của bạn",
+    "All words are correct": "Tất cả các từ đều chính xác!"
+  },
+  "dashboard": {
+    "title": "Bảng điều khiển",
+    "trending": "Xu hướng",
+    "favorite": "Yêu thích",
+    "search": "Tìm kiếm token"
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Lỗi",
+    "retry": "Thử lại",
+    "confirm": "Xác nhận",
+    "cancel": "Hủy",
+    "ok": "OK",
+    "Copied to clipboard": "Đã sao chép vào bộ nhớ tạm"
+  },
+  "market": {
+    "market": "Thị trường",
+    "favorites": "Yêu thích",
+    "Trending": "Xu hướng",
+    "Top Liquidity": "Thanh khoản hàng đầu",
+    "New Pair": "Cặp mới",
+    "Boosted": "Được tăng cường"
+  },
+  "token": {
+    "name": "Tên",
+    "symbol": "Ký hiệu",
+    "price": "Giá",
+    "marketCap": "Vốn hóa thị trường",
+    "volume": "Khối lượng",
+    "makers": "Người tạo lệnh",
+    "buyers": "Người mua",
+    "sellers": "Người bán",
+    "change24h": "Thay đổi 24h",
+    "buy": "Mua",
+    "swap to": "Đổi sang",
+    "sell": "Bán",
+    "TXNS": "GIAO DỊCH",
+    "fee": "Phí",
+    "swap": "Đổi",
+    "go to wallet": "Đi tới Ví"
+  },
+  "create": {
+    "Discover the next trending token, before everyone else!": "Khám phá token xu hướng tiếp theo, trước tất cả mọi người!",
+    "Track early movements, get alerts, and launch your own token in seconds": "Theo dõi các chuyển động sớm, nhận cảnh báo và khởi chạy token của bạn trong vài giây",
+    "Launch your token": "Khởi chạy token của bạn",
+    "No data found": "Không tìm thấy dữ liệu",
+    "Copy": "Sao chép",
+    "Trade": "Giao dịch",
+    "My tokens": " Token của tôi"
+  },
+  "LaunchToken": {
+    "launch token": "Khởi chạy token",
+    "token information": "Thông tin token",
+    "Set name, symbol, description & blockchain": "Đặt tên, ký hiệu, mô tả & chọn blockchain",
+    "placeholder": "Mô tả ý tưởng token của bạn (ví dụ: \"Một meme coin cho người yêu thú cưng với phần thưởng cộng đồng\")",
+    "generate with": "Tạo bằng ",
+    "generating": "Đang tạo",
+    "select blockchain": "Chọn Blockchain",
+    "Information": "Thông tin",
+    "Create Your Token in Minutes": "Tạo token của bạn chỉ trong vài phút",
+    "Launch a new token with ease using our simple and intuitive token creation tool. No coding required!": "Tạo token mới dễ dàng với công cụ tạo token trực quan của chúng tôi. Không cần viết code!",
+    "Token Name": "Tên Token",
+    "Token Symbol": "Ký hiệu Token",
+    "Total Supply": "Tổng cung",
+    "Launch Token with": "Tạo Token bằng",
+    "Token created successfully!": "Tạo token thành công!",
+    "Upload Logo": "Tải lên Logo",
+    "Edit Logo": "Chỉnh sửa Logo",
+    "Generate Logo": "Tạo Logo",
+    "Edit logo with AI": "Chỉnh sửa logo bằng AI",
+    "description": "Mô tả",
+    "Decimals": "Số thập phân",
+    "Website": "Trang web",
+    "Write a brief description of your token": "Viết mô tả ngắn về token của bạn...",
+    "View My Token": "Xem Token của Tôi",
+    "Launching": "Đang khởi chạy..."
+  },
+  "wallet": {
+    "assets": "Tài sản",
+    "receive": "Nhận",
+    "info": "Thông tin",
+    "send": "Gửi",
+    "sending": "Đang gửi",
+    "receive token": "Nhận Token",
+    "balance": "Số dư",
+    "send token": "Gửi Token",
+    "receive address": "Địa chỉ người nhận",
+    "recipient address": "Địa chỉ người nhận",
+    "amount": "Số lượng",
+    "send now": "Gửi ngay",
+    "Max": "Tối đa",
+    "Your Solana Address": "Địa chỉ Solana của bạn",
+    "description fee": "Phí mạng dựa trên giá gas hiện tại. Phí này có thể thay đổi nhẹ",
+    "Use this address to receive tokens": "Sử dụng địa chỉ này để nhận token",
+    "and collectibles": "và vật phẩm sưu tầm",
+    "Download": "Tải xuống",
+    "Paste address or scan QR": "Dán địa chỉ hoặc quét mã QR"
+  },
+  "wallet-security": {
+    "Wallet Security": "Bảo mật ví",
+    "Solana Wallet": "Ví Solana",
+    "seed phrase": "Cụm từ khôi phục",
+    "private key": "Khóa riêng tư",
+    "Your Recovery Keys": "Khóa khôi phục của bạn",
+    "description recovery key": "Hãy giữ khóa khôi phục của bạn an toàn và bí mật. Ai có được khóa này sẽ có toàn quyền truy cập vào ví và tài sản của bạn."
+  },
+  "dex-genie": {
+    "Dex Genie": "Dex Genie",
+    "where should we begin": "Chúng ta nên bắt đầu từ đâu?",
+    "under developement": "Đang phát triển"
+  },
+  "dapps": {
+    "Explore DeFi": "Khám phá DeFi",
+    "Discover the best blockchain protocols": "Khám phá các giao thức blockchain tốt nhất",
+    "Search protocols": "Tìm kiếm giao thức, Dapp...",
+    "no tabs opened": "Chưa có tab nào được mở",
+    "tap + to open a new tab": "Chạm + để mở một tab mới",
+    "add": "Thêm",
+    "close": "Đóng",
+    "clear all": "Xóa tất cả"
+  },
+  "p2p": {
+    "marketplace": {
+      "title": "P2P MarketPlace",
+      "buy": "Mua",
+      "sell": "Bán",
+      "placeholders": {
+        "search": "Tìm kiếm..."
+      }
+    },
+    "history": {
+      "title": "Lịch sử P2P",
+      "no_history": "Không tìm thấy dữ liệu.",
+      "no_history_found": "Không tìm thấy lịch sử nào.",
+      "view": "Xem"
+    },
+    "order": {
+      "status": {
+        "completed": "Hoàn tất",
+        "pending": "Chờ xử lý",
+        "expired": "Hết hạn",
+        "dispute": "Khiếu nại",
+        "cancelled": "Đã hủy"
+      },
+      "details": {
+        "amount": "Số lượng",
+        "price": "Giá",
+        "buy_price": "Giá mua",
+        "sell_price": "Giá bán",
+        "transaction_id": "Mã giao dịch",
+        "order_id": "Mã đơn hàng",
+        "payment_method": "Phương thức thanh toán",
+        "bank_transfer": "Chuyển khoản ngân hàng",
+        "credit_card": "Thẻ tín dụng",
+        "time": "Thời gian",
+        "exchange_rate": "Tỷ giá",
+        "total_paid": "Tổng thanh toán",
+        "amount_received": "Số tiền nhận được"
+      }
+    },
+    "buy": {
+      "buy_label": "Mua",
+      "pay_label": "Thanh toán",
+      "title": "Tôi sẽ trả",
+      "you_receive": "Tôi sẽ nhận được",
+      "payment_warning": "Bạn sẽ có 5 phút để hoàn tất thanh toán. Token sẽ được mở phong toả tự động sau khi xác nhận.",
+      "receiving_wallet": "Địa chỉ ví nhận",
+      "placeholders": {
+        "receiving_wallet": "Nhập địa chỉ ví nhận"
+      },
+      "exchange_rate_buy_card": {
+        "title": "Tỉ giá",
+        "min_max": "Tối thiểu/tối đa"
+      },
+      "pay_with": "Thanh toán bằng",
+      "payment_info": "Thông tin thanh toán",
+      "min": "Tối thiểu",
+      "max": "Tối đa",
+      "back_to_previous": "Tiếp tục đơn hàng",
+      "confirm": "Xác nhận",
+      "confirm_failed": "Xác nhận thất bại"
+    },
+    "sell": {
+      "sell_label": "Bán",
+      "receive_label": "Nhận",
+      "title": "Bán Token",
+      "sell_token": "Bán",
+      "you_sell": "Bạn đang bán",
+      "payment_warning": "Bạn sẽ có 5 phút để hoàn tất thanh toán. Token sẽ được mở phong toả tự động sau khi xác nhận.",
+      "receiving_wallet": "Địa chỉ ví nhận",
+      "placeholders": {
+        "receiving_wallet": "Nhập địa chỉ ví nhận"
+      },
+      "exchange_rate_sell_card": {
+        "title": "Tỉ giá",
+        "min_max": "Tối thiểu/tối đa"
+      },
+      "otp_code": "Mã OTP",
+      "pay_with": "Kênh nhận thanh toán",
+      "account_info": "Thông tin tài khoản",
+      "transaction_info": "Thông tin giao dịch",
+      "min": "Tối thiểu",
+      "max": "Tối đa",
+      "back_to_previous": "Tiếp tục đơn hàng",
+      "confirm": "Xác nhận",
+      "confirm_failed": "Xác nhận thất bại",
+      "payment_completed": "Thanh toán hoàn tất",
+      "receiving_method": "Phương thức nhận",
+      "transfer": "Chuyển Token",
+      "transfer_desc": "Vui lòng chỉ xác nhận sau khi bạn đã thực hiện chuyển tiền thành công."
+    },
+    "sell_confirm": {
+      "title": "Xác nhận đã chuyển",
+      "warning": "Thanh toán đang được chuyển đến bạn. Vui lòng xác nhận khi bạn đã nhận được thanh toán hoặc mở tranh chấp nếu chưa nhận thanh toán sau khi phiên thanh toán hết hạn.",
+      "escrow_tx": "Giao dịch ký quỹ",
+      "confirm_received": "Xác nhận đã nhận tiền",
+      "received_payment": "Tôi đã nhận thanh toán",
+      "alert": {
+        "title": "Xác nhận nhận tiền",
+        "msg": "Vui lòng chỉ xác nhận sau khi bạn đã thực hiện kiểm tra tài khoản ngân hàng và nhận được tiền thành công. Hành động này không thể hoàn tác."
+      }
+    },
+    "payment_instruction": {
+      "title": "Hướng dẫn thanh toán",
+      "confirm_title": "Xác nhận thanh toán",
+      "warning": "Vui lòng chuyển chính xác số tiền cùng với ghi chú đến tài khoản ngân hàng liệt kê bên dưới. Đơn hàng sẽ không được xử lý nếu có bất kỳ sai sót nào",
+      "sell_warning": "Vui lòng xác nhận chuyển token vào ví Kí Quỹ. Đơn hàng sẽ được xử lý bởi nhà cung cấp ngay khi nhận token.",
+      "qr_code_title": "Mã QR thanh toán",
+      "qr_share_msg": "Vui lòng thanh toán số tiền {{amount}} {{currency}} với lời nhắn: {{orderId}}",
+      "bank": "Ngân hàng",
+      "account_number": "STK",
+      "account_name": "Chủ tài khoản",
+      "amount": "Số tiền",
+      "note": "Nội dung",
+      "escrow_transaction": "Giao dịch ký quỹ",
+      "dispute": "Tranh chấp",
+      "dispute_after": "Tranh chấp sau",
+      "cancel_order": "Hủy đơn hàng",
+      "cancel_confirm_msg": "Bạn có chắc chắn muốn hủy đơn hàng này không?",
+      "back_to_wallet": "Quay lại",
+      "i_received_payment": "Tôi đã nhận thanh toán",
+      "escrow_active": "Bảo Vệ Kí Quỹ DexSpace Đang Hoạt Động"
+    },
+    "payment_result": {
+      "title": "Chi tiết giao dịch",
+      "order_details": "Chi tiết đơn hàng",
+      "status": {
+        "success_title": "Thanh toán thành công!",
+        "success_desc": "Thanh toán của bạn đã được xác nhận và token đã được mở phong toả vào ví của bạn.",
+        "sell_success_title": "Giao dịch thành công!",
+        "sell_success_desc": "Token của bạn đã được mở phong tỏa cho nhà cung cấp sau xác nhận của bạn.",
+        "pending_title": "Đang xử lý...",
+        "pending_desc": "Chúng tôi đang xác nhận thanh toán của bạn. Vui lòng đợi trong giây lát.",
+        "expired_title": "Giao dịch đã hết hạn",
+        "expired_desc": "Giao dịch đã hết hạn, vui lòng tạo lại giao dịch.",
+        "cancelled_title": "Giao dịch đã hủy",
+        "cancelled_desc": "Yêu cầu thanh toán của bạn đã bị hủy hoặc gặp sự cố.",
+        "checking": "Đang kiểm tra...",
+        "wait_update": "Vui lòng chờ trong khi chúng tôi cập nhật trạng thái đơn hàng."
+      },
+      "buttons": {
+        "download_receipt": "Tải xuống biên lai",
+        "back": "Quay lại",
+        "open_dispute": "Mở tranh chấp"
+      },
+      "footer": "Giao dịch P2P an toàn và bảo mật\nvới DexSpace Escrow"
+    },
+    "toasts": {
+      "download_qr_success": "Đã tải xuống mã QR",
+      "download_qr_failed": "Tải xuống mã QR thất bại",
+      "payment_completed": "Thanh toán đã hoàn tất",
+      "sign_failed": "Ký giao dịch thất bại",
+      "commit_success": "Giao dịch đã được gửi thành công",
+      "copy_success": "Đã sao chép vào bộ nhớ tạm",
+      "download_receipt_success": "Đã tải xuống biên lai",
+      "download_receipt_failed": "Tải xuống biên lai thất bại"
+    },
+    "dispute": {
+      "title": "Đơn khiếu nại",
+      "order_info": "Thông tin đơn hàng",
+      "order_id_prefix": "Đơn hàng #{{id}}",
+      "under_review": "Đơn hàng này đang được xem xét tranh chấp.",
+      "buy_from": "Mua từ người dùng",
+      "rate": "Tỷ giá",
+      "order_amount": "Số tiền đơn hàng",
+      "fee": "Phí giao dịch",
+      "total_payable": "Tổng số tiền phải trả",
+      "transfer_note": "Ghi chú chuyển tiền",
+      "timeline_log": "Dòng thời gian / Nhật ký",
+      "case_id": "Mã vụ việc",
+      "status": "Trạng thái",
+      "created_at": "Tạo lúc",
+      "updated_at": "Cập nhật lúc",
+      "user": "Người dùng",
+      "description": "Mô tả",
+      "evidence": "Bằng chứng",
+      "warning": "Vui lòng giữ an toàn, tiền của bạn vẫn đang được ký quỹ cho đến khi tranh chấp được giải quyết.",
+      "max_size_msg": "Mỗi ảnh tối đa {{size}}MB",
+      "tabs": {
+        "order_details": "CHI TIẾT ĐƠN HÀNG",
+        "dispute_center": "TRUNG TÂM TRANH CHẤP"
+      },
+      "sections": {
+        "order_details_sell": "Chi tiết đơn hàng bán",
+        "dispute_summary": "Tóm tắt tranh chấp",
+        "evidence_messages": "Khu vực bằng chứng / Tin nhắn"
+      },
+      "placeholders": {
+        "notes": "Mô tả sự cố của bạn (ví dụ: Đã thanh toán nhưng chưa nhận được coin, số tiền không khớp...)",
+        "user_note": "Nhập ghi chú người dùng"
+      },
+      "buttons": {
+        "add_image": "Thêm ảnh",
+        "submit": "Gửi khiếu nại",
+        "sending": "Đang gửi..."
+      },
+      "form": {
+        "validation": {
+          "notes_min": "Nội dung khiếu nại phải có ít nhất 10 ký tự",
+          "notes_max": "Nội dung quá dài",
+          "evidence_min": "Vui lòng cung cấp ít nhất 1 bằng chứng hình ảnh"
+        },
+        "toast": {
+          "success": "Gửi khiếu nại thành công",
+          "success_msg": "Chúng tôi sẽ sớm phản hồi yêu cầu của bạn.",
+          "failed": "Gửi khiếu nại thất bại",
+          "upload_success": "Tải ảnh lên thành công",
+          "upload_failed": "Tải ảnh lên thất bại",
+          "image_too_large": "Ảnh quá lớn",
+          "image_too_large_msg": "Một số ảnh vượt quá {{size}}MB và đã bị loại bỏ."
+        }
+      },
+      "toasts": {
+        "image_too_large_title": "Ảnh quá lớn",
+        "image_too_large_msg": "Một số ảnh vượt quá {{size}}MB và đã bị loại bỏ.",
+        "upload_success": "Tải ảnh lên thành công",
+        "upload_failed": "Tải ảnh lên thất bại",
+        "try_again": "Vui lòng thử lại sau",
+        "missing_order_id": "Thiếu mã đơn hàng",
+        "uploading_images": "Đang tải ảnh lên",
+        "wait_upload": "Vui lòng đợi quá trình tải lên hoàn tất",
+        "submit_success": "Gửi khiếu nại thành công",
+        "submit_success_msg": "Chúng tôi sẽ phản hồi yêu cầu của bạn sớm nhất có thể.",
+        "submit_failed": "Gửi khiếu nại thất bại"
+      },
+      "permissions": {
+        "title": "Cần quyền truy cập",
+        "msg": "Vui lòng cấp quyền truy cập vào thư viện ảnh để tải lên bằng chứng."
+      }
+    }
+  }
+}

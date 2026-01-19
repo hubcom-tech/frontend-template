@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "438021328980",
+    "project_id": "dexspace-mobile",
+    "storage_bucket": "dexspace-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438021328980:android:0ee91b1e57386eec54ddc1",
+        "android_client_info": {
+          "package_name": "com.dexspace.dexspacemobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnvVQ6xR2hzY_fo7kXGyp_nnR7P6xehcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

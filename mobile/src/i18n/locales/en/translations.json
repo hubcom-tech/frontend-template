@@ -1,0 +1,460 @@
+{
+  "Search tokens": "Search tokens",
+  "Result": "Result",
+  "Token not found": "Token not found",
+  "Loading": "Loading",
+  "Back": "Back",
+  "tabbar": {
+    "home": "Home",
+    "wallet": "Wallet",
+    "dex genie": "Dex Genie",
+    "explore": "Explore",
+    "portfolio": "Portfolio",
+    "market": "Market",
+    "create": "Create",
+    "settings": "Settings"
+  },
+  "drawer": {
+    "profile": "Profile",
+    "settings": "Settings",
+    "insurance": "Insurance",
+    "referral": "Referral",
+    "academy": "Academy"
+  },
+  "language": {
+    "select-language": "Select Language",
+    "english": "English",
+    "vietnamese": "Vietnamese"
+  },
+  "login": {
+    "Sign In with Email": "Sign In with Email",
+    "Continue Incognito": "Continue Incognito",
+    "Access Your Wallet": "Access \nYour Wallet",
+    "Your data will be stored on your device": "Your data will be stored on your device.",
+    "Create New Wallet": "Create New Wallet",
+    "Start fresh with a new seed": "Start fresh with a new seed.",
+    "Import Seed Phrase": "Import Seed Phrase",
+    "Use your existing seed": "Use your existing seed.",
+    "Import Your Wallet": "Import Your Wallet",
+    "Create Your Wallet": "Create Your Wallet",
+    "A brand-new wallet with your own seed phrase": "A brand-new wallet with your own seed phrase.",
+    "We'll give you a 12-word phrase": "We'll give you a 12-word phrase.",
+    "Write it down and store it safely": "Write it down and store it safely.",
+    "Use it to recover your wallet": "Use it to recover your wallet.",
+    "Don't lose this phrase If lose, you won't be able to recover your wallet": "Don't lose this phrase. If lost, you won't be able to recover your wallet.",
+    "Generate & Start": "Generate & Start",
+    "Import Wallet": "Import Wallet",
+    "Never share your seed phrase with anyone It gives fill access to your wallet": "Never share your seed phrase with anyone. It gives fill access to your wallet.",
+    "Your Secret Recovery Phrase": "Your Secret \n Recovery Phrase",
+    "Never share this phrase with anyone Anyone with it can access your wallet": "Never share this phrase with anyone. Anyone with it can access your wallet.",
+    "Copy to Clipboard (Keep it Safe!)": "Copy to Clipboard (Keep it Safe!)",
+    "It's Written & Safe": "It's Written & Safe",
+    "Confirm Your Seed Phrase": "Confirm Your \n Seed Phrase",
+    "Verify your recovery phrase by tapping the words in the correct order": "Verify your recovery phrase by tapping the words in the correct order.",
+    "Helps me auto fill": "Helps me auto fill",
+    "Confirm & Continue": "Confirm & Continue",
+    "Sign in to continue": "Sign in \nto continue",
+    "Choose a login method to access your wallet": "Choose a login method to access your wallet.",
+    "Sign in with Apple": "Sign in with Apple",
+    "Sign in with Google": "Sign in with Google",
+    "Your Wallet is Ready": "Your Wallet \nis Ready",
+    "Welcome to DexSpace You’re now in control of your crypto": "Welcome to DexSpace. You’re now in control of your crypto.",
+    "Your recovery phrase have been verified": "Your recovery phrase have been verified.",
+    "Make sure to keep it safe - it's the only way to restore your wallet": "Make sure to keep it safe - it's the only way to restore your wallet.",
+    "Explore DexSpace": "Explore DexSpace"
+  },
+  "settings": {
+    "general settings": "General Settings",
+    "access permissions": "Access Permissions",
+    "Location, Camera , Microphone, Storage / Files": "Location, Camera, Microphone, Storage / Files",
+    "App Version": "App Version",
+    "Update Available": "Update Available",
+    "Support & About": "Support & About",
+    "Terms of Service": "Terms of Service",
+    "Privacy Policy": "Privacy Policy",
+    "Contact Support": "Contact Support",
+    "Email Support": "Email Support",
+    "Remove Account": "Remove Account",
+    "latest": "(Latest)",
+    "No Update": "No Update",
+    "To confirm, please type 'DELETE' below": "To confirm, please type 'DELETE' below.",
+    "type confirmation text": "Type confirmation text",
+    "choose language": "Choose Language",
+    "faceid": "Face ID",
+    "touchid": "Touch ID",
+    "biometric authentication": "Biometric Authentication",
+    "use face id or touch id to unlock": "Use Face ID or Touch ID to unlock"
+  },
+  "notification": {
+    "title": "Notification",
+    "no notifications": "No notifications",
+    "Insufficient balance": "Insufficient balance",
+    "Insufficient balance to launch token": "Insufficient balance to launch token",
+    "Please enter a description for your token idea": "Please enter a description for your token idea",
+    "All words are correct": "All words are correct!"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "trending": "Trending",
+    "favorite": "Favorite",
+    "search": "Search tokens"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "retry": "Retry",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "ok": "OK",
+    "Copied to clipboard": "Copied to clipboard"
+  },
+  "portfolio": {
+    "Select Blockchain": "Select Blockchain",
+    "Tap to receive": "Tap to receive",
+    "Added": "Added",
+    "Tap to add": "Tap to add",
+    "No blockchains available": "No blockchains available"
+  },
+  "market": {
+    "market": "Market",
+    "favorites": "Favorites",
+    "Trending": "Trending",
+    "Top Liquidity": "Top Liquidity",
+    "New Pair": "New Pair",
+    "Boosted": "Boosted"
+  },
+  "token": {
+    "name": "Name",
+    "symbol": "Symbol",
+    "price": "Price",
+    "marketCap": "Market Cap",
+    "volume": "Volume",
+    "makers": "Makers",
+    "buyers": "Buyers",
+    "sellers": "Sellers",
+    "change24h": "24h Change",
+    "buy": "Buy",
+    "swap to": "Swap to",
+    "sell": "Sell",
+    "TXNS": "TXNS",
+    "fee": "Fee",
+    "swap": "Swap",
+    "go to wallet": "Go to Wallet"
+  },
+  "create": {
+    "Discover the next trending token, before everyone else!": "Discover the next trending token, before everyone else!",
+    "Track early movements, get alerts, and launch your own token in seconds": "Track early movements, get alerts, and launch your own token in seconds.",
+    "Launch your token": "Launch your token",
+    "No data found": "No data found",
+    "Copy": "Copy",
+    "Trade": "Trade",
+    "My tokens": "My tokens"
+  },
+  "LaunchToken": {
+    "launch token": "Launch Token",
+    "token information": "Token Information",
+    "Set name, symbol, description & blockchain": "Set name, symbol, description & blockchain",
+    "placeholder": "Describe your token idea (e.g., \"A meme coin for pet lovers with community rewards\")",
+    "generate with": "Generate with ",
+    "generating": "Generating",
+    "select blockchain": "Select Blockchain",
+    "Information": "Information",
+    "Create Your Token in Minutes": "Create Your Token in Minutes",
+    "Launch a new token with ease using our simple and intuitive token creation tool. No coding required!": "Launch a new token with ease using our simple and intuitive token creation tool. No coding required!",
+    "Token Name": "Token Name",
+    "Token Symbol": "Token Symbol",
+    "Total Supply": "Total Supply",
+    "Launch Token with": "Launch Token with",
+    "Token created successfully!": "Token created successfully!",
+    "Upload Logo": "Upload Logo",
+    "Edit Logo": "Edit Logo",
+    "Generate Logo": "Generate Logo",
+    "Edit logo with AI": "Edit logo with AI",
+    "description": "Description",
+    "Decimals": "Decimals",
+    "Website": "Website",
+    "Write a brief description of your token": "Write a brief description of your token",
+    "View My Token": "View My Token",
+    "Launching": "Launching..."
+  },
+  "wallet": {
+    "assets": "Assets",
+    "receive": "Receive",
+    "info": "Info",
+    "send": "Send",
+    "sending": "Sending",
+    "receive token": "Receive Token",
+    "balance": "Balance",
+    "send token": "Send Token",
+    "receive address": "Receive Address",
+    "recipient address": "Recipient Address",
+    "receiver address": "Receiver Address",
+    "amount": "Amount",
+    "send now": "Send Now",
+    "Max": "Max",
+    "Your Solana Address": "Your Solana Address",
+    "Your BSC Address": "Your BSC Address",
+    "description fee": "Network fees based on the current gas price. This fee may vary slightly",
+    "Use this address to receive tokens": "Use this address to receive tokens",
+    "and collectibles": "and collectibles",
+    "Download": "Download",
+    "Paste address or scan QR": "Paste address or scan QR"
+  },
+  "wallet-security": {
+    "Wallet Security": "Wallet Security",
+    "Solana Wallet": "Solana Wallet",
+    "BSC Wallet": "BSC Wallet",
+    "seed phrase": "Seed Phrase",
+    "private key": "Private Key",
+    "Your Recovery Keys": "Your Recovery Key",
+    "description recovery key": "Never share your private key with anyone. It gives full access to your wallet."
+  },
+  "dex-genie": {
+    "Dex Genie": "Dex Genie",
+    "where should we begin": "where should we begin",
+    "under developement": "Under development"
+  },
+  "dapps": {
+    "Explore DeFi": "Explore DeFi",
+    "Discover the best blockchain protocols": "Discover the best blockchain protocols",
+    "Search protocols": "Search protocols, Dapps...",
+    "no tabs opened": "No Tabs Opened",
+    "tap + to open a new tab": "Tap + to open a new tab",
+    "add": "Add",
+    "close": "Close",
+    "clear all": "Clear All"
+  },
+  "p2p": {
+    "marketplace": {
+      "title": "P2P MarketPlace",
+      "buy": "Buy",
+      "sell": "Sell",
+      "placeholders": {
+        "search": "Search..."
+      }
+    },
+    "history": {
+      "title": "P2P History",
+      "no_history": "No data found.",
+      "no_history_found": "No history found.",
+      "view": "View"
+    },
+    "order": {
+      "status": {
+        "completed": "Completed",
+        "pending": "Pending",
+        "expired": "Expired",
+        "dispute": "Dispute",
+        "cancelled": "Cancelled"
+      },
+      "details": {
+        "amount": "Amount",
+        "price": "Price",
+        "buy_price": "Buy Price",
+        "sell_price": "Sell Price",
+        "transaction_id": "Transaction ID",
+        "order_id": "Order ID",
+        "payment_method": "Payment Method",
+        "bank_transfer": "Bank Transfer",
+        "credit_card": "Credit Card",
+        "time": "Time",
+        "exchange_rate": "Exchange Rate",
+        "total_paid": "Total Paid",
+        "amount_received": "Amount Received"
+      }
+    },
+    "buy": {
+      "buy_label": "Buy",
+      "pay_label": "Pay",
+      "title": "I will pay",
+      "you_receive": "I will receive",
+      "payment_warning": "You will have 5 minutes to complete the payment. Tokens will be automatically released after confirmation.",
+      "receiving_wallet": "Receiving Wallet Address",
+      "placeholders": {
+        "receiving_wallet": "Enter receiving wallet address"
+      },
+      "exchange_rate_buy_card": {
+        "title": "Exchange Rate",
+        "min_max": "Minimum/Maximum"
+      },
+      "pay_with": "Pay with",
+      "payment_info": "Payment Information",
+      "min": "Minimum",
+      "max": "Maximum",
+      "back_to_previous": "Back to previous order",
+      "confirm": "Confirm",
+      "confirm_failed": "Confirm failed"
+    },
+    "sell": {
+      "sell_label": "Sell",
+      "receive_label": "Receive",
+      "title": "Sell Token",
+      "sell_token": "Sell",
+      "you_sell": "You are selling",
+      "payment_warning": "You will have 5 minutes to complete the payment. Tokens will be automatically released after confirmation.",
+      "receiving_wallet": "Receiving Wallet Address",
+      "placeholders": {
+        "receiving_wallet": "Enter receiving wallet address"
+      },
+      "exchange_rate_sell_card": {
+        "title": "Exchange Rate",
+        "min_max": "Minimum/Maximum"
+      },
+      "otp_code": "OTP Code",
+      "pay_with": "Pay with",
+      "account_info": "Account Information",
+      "transaction_info": "Transaction Information",
+      "min": "Minimum",
+      "max": "Maximum",
+      "back_to_previous": "Back to previous order",
+      "confirm": "Confirm",
+      "confirm_failed": "Confirm failed",
+      "payment_completed": "Payment completed",
+      "receiving_method": "Receiving Method",
+      "transfer": "Transfer Token",
+      "transfer_desc": "Please only confirm after you have successfully performed the transfer.",
+      "delete_bank_confirm": "Are you sure you want to delete this bank account?",
+      "bank_deleted": "Bank account deleted"
+    },
+    "sell_confirm": {
+      "title": "Confirm Transfer",
+      "warning": "Payment has been successfully transferred to you. Please confirm when you have received the payment or open a dispute if payment is not received after the order expires.",
+      "escrow_tx": "Escrow Transaction",
+      "confirm_received": "Confirm Received",
+      "received_payment": "I received payment",
+      "alert": {
+        "title": "Confirm Payment Receipt",
+        "msg": "Please only confirm after you have checked your bank account and successfully received the funds. This action cannot be undone."
+      }
+    },
+    "payment_instruction": {
+      "title": "Payment Instruction",
+      "confirm_title": "Confirm Payment",
+      "warning": "Please transfer the exact amount along with the note to the bank account listed below. The order will not be processed if there are any errors.",
+      "sell_warning": "Payment has been successfully transferred to you. Please confirm when you have received the payment or open a dispute if payment is not received after the order expires.",
+      "qr_code_title": "Payment QR Code",
+      "qr_share_msg": "Please pay {{amount}} {{currency}} with note: {{orderId}}",
+      "bank": "Bank",
+      "account_number": "Account Number",
+      "account_name": "Account Name",
+      "amount": "Amount",
+      "note": "Note",
+      "escrow_transaction": "Escrow Transaction",
+      "dispute": "Dispute",
+      "dispute_after": "Dispute after",
+      "cancel_order": "Cancel Order",
+      "cancel_confirm_msg": "Are you sure you want to cancel this order?",
+      "back_to_wallet": "Back to wallet",
+      "i_received_payment": "I received payment",
+      "escrow_active": "DexSpace Escrow Protection is Active"
+    },
+    "payment_result": {
+      "title": "Transaction Details",
+      "order_details": "Order Details",
+      "status": {
+        "success_title": "Payment successful!",
+        "success_desc": "Your payment has been confirmed and tokens have been released to your wallet.",
+        "sell_success_title": "Transaction successful!",
+        "sell_success_desc": "Your tokens have been released to the provider after your confirmation.",
+        "pending_title": "Processing...",
+        "pending_desc": "We are confirming your payment. Please wait a moment.",
+        "expired_title": "Transaction expired",
+        "expired_desc": "Transaction has expired, please create a new transaction.",
+        "cancelled_title": "Transaction cancelled",
+        "cancelled_desc": "Your payment request has been cancelled or encountered an issue.",
+        "checking": "Checking...",
+        "wait_update": "Please wait while we update the order status."
+      },
+      "buttons": {
+        "download_receipt": "Download receipt",
+        "back": "Back",
+        "open_dispute": "Open dispute"
+      },
+      "footer": "Safe and secure P2P transactions\nwith DexSpace Escrow"
+    },
+    "toasts": {
+      "download_qr_success": "QR Code downloaded",
+      "download_qr_failed": "Failed to download QR Code",
+      "payment_completed": "Payment completed",
+      "sign_failed": "Failed to sign transaction",
+      "commit_success": "Transaction committed successfully",
+      "copy_success": "Copied to clipboard",
+      "download_receipt_success": "Downloaded Receipt",
+      "download_receipt_failed": "Failed to download Receipt"
+    },
+    "dispute": {
+      "title": "Dispute",
+      "order_info": "Order Information",
+      "order_id_prefix": "Order #{{id}}",
+      "under_review": "This order is currently under review for a dispute.",
+      "buy_from": "Buy from user",
+      "rate": "Exchange Rate",
+      "order_amount": "Order Amount",
+      "fee": "Transaction Fee",
+      "total_payable": "Total Payable",
+      "transfer_note": "Payment Note",
+      "timeline_log": "Timeline / Logs",
+      "case_id": "Case ID",
+      "status": "Status",
+      "created_at": "Created at",
+      "updated_at": "Updated at",
+      "user": "User",
+      "description": "Description",
+      "evidence": "Evidence",
+      "warning": "Please stay safe, your funds are still escrowed until the dispute is resolved.",
+      "max_size_msg": "Max {{size}}MB per image",
+      "tabs": {
+        "order_details": "ORDER DETAILS",
+        "dispute_center": "DISPUTE CENTER"
+      },
+      "sections": {
+        "order_details_sell": "Sell Order Details",
+        "dispute_summary": "Dispute Summary",
+        "evidence_messages": "Evidence Area / Messages"
+      },
+      "placeholders": {
+        "notes": "Describe your issue (e.g., Paid but coin not received, amount mismatch...)",
+        "user_note": "User note"
+      },
+      "buttons": {
+        "add_image": "Add image",
+        "submit": "Submit Dispute",
+        "sending": "Sending..."
+      },
+      "form": {
+        "validation": {
+          "notes_min": "Dispute notes must be at least 10 characters",
+          "notes_max": "Notes too long",
+          "evidence_min": "Please provide at least 1 image evidence"
+        },
+        "toast": {
+          "success": "Dispute submitted successfully",
+          "success_msg": "We will respond to your request shortly.",
+          "failed": "Dispute submission failed",
+          "upload_success": "Image uploaded successfully",
+          "upload_failed": "Image upload failed",
+          "image_too_large": "Image too large",
+          "image_too_large_msg": "Some images exceed {{size}}MB and have been removed."
+        }
+      },
+      "toasts": {
+        "image_too_large_title": "Image too large",
+        "image_too_large_msg": "Some images exceed {{size}}MB and have been removed.",
+        "upload_success": "Image uploaded successfully",
+        "upload_failed": "Image upload failed",
+        "try_again": "Please try again later",
+        "missing_order_id": "Missing order ID",
+        "uploading_images": "Uploading images",
+        "wait_upload": "Please wait for images to finish uploading",
+        "submit_success": "Dispute submitted successfully",
+        "submit_success_msg": "We will respond to your request as soon as possible.",
+        "submit_failed": "Dispute submission failed"
+      },
+      "permissions": {
+        "title": "Permissions Required",
+        "msg": "Please grant permission to your photo library to upload evidence."
+      }
+    }
+  }
+}

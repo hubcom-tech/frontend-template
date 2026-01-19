@@ -1,0 +1,444 @@
+{
+  "Search tokens": "トークンを検索",
+  "Result": "結果",
+  "Token not found": "トークンが見つかりません",
+  "Loading": "読み込み中",
+  "Back": "戻る",
+  "tabbar": {
+    "home": "ホーム",
+    "wallet": "ウォレット",
+    "dex genie": "Dex Genie",
+    "explore": "探索",
+    "portfolio": "ポートフォリオ",
+    "market": "マーケット",
+    "create": "作成",
+    "settings": "設定"
+  },
+  "drawer": {
+    "profile": "プロフィール",
+    "settings": "設定",
+    "insurance": "保険",
+    "referral": "紹介",
+    "academy": "アカデミー"
+  },
+  "language": {
+    "select-language": "言語を選択",
+    "english": "英語",
+    "vietnamese": "ベトナム語"
+  },
+  "login": {
+    "Sign In with Email": "メールアドレスでサインイン",
+    "Continue Incognito": "シークレットモードで続行",
+    "Access Your Wallet": "ウォレットに\nアクセス",
+    "Your data will be stored on your device": "あなたのデータはデバイスに保存されます。",
+    "Create New Wallet": "新しいウォレットを作成",
+    "Start fresh with a new seed": "新しいシードフレーズで始める。",
+    "Import Seed Phrase": "シードフレーズをインポート",
+    "Use your existing seed": "既存のシードフレーズを使用する。",
+    "Import Your Wallet": "ウォレットをインポート",
+    "Create Your Wallet": "ウォレットを作成",
+    "A brand-new wallet with your own seed phrase": "あなた自身のシードフレーズを持つ、真新しいウォレット。",
+    "We'll give you a 12-word phrase": "12語のフレーズを提供します。",
+    "Write it down and store it safely": "書き留めて安全に保管してください。",
+    "Use it to recover your wallet": "これを使ってウォレットを復元します。",
+    "Don't lose this phrase If lose, you won't be able to recover your wallet": "このフレーズを失くさないでください。失くすとウォレットを復元できなくなります。",
+    "Generate & Start": "生成して開始",
+    "Import Wallet": "ウォレットをインポート",
+    "Never share your seed phrase with anyone It gives fill access to your wallet": "シードフレーズを誰にも教えないでください。ウォレットへの完全なアクセス権を与えてしまいます。",
+    "Your Secret Recovery Phrase": "秘密の\nリカバリーフレーズ",
+    "Never share this phrase with anyone Anyone with it can access your wallet": "このフレーズを誰にも教えないでください。これを持っている人は誰でもあなたのウォレットにアクセスできます。",
+    "Copy to Clipboard (Keep it Safe!)": "クリップボードにコピー（安全に保管してください！）",
+    "It's Written & Safe": "書き留めて安全です",
+    "Confirm Your Seed Phrase": "シードフレーズを\n確認",
+    "Verify your recovery phrase by tapping the words in the correct order": "正しい順序で単語をタップして、リカバリーフレーズを確認してください。",
+    "Helps me auto fill": "オートフィルを支援",
+    "Confirm & Continue": "確認して続行",
+    "Sign in to continue": "サインイン\nして続行",
+    "Choose a login method to access your wallet": "ウォレットにアクセスするためのログイン方法を選択してください。",
+    "Sign in with Apple": "Appleでサインイン",
+    "Sign in with Google": "Googleでサインイン",
+    "Your Wallet is Ready": "ウォレットの\n準備ができました",
+    "Welcome to DexSpace You’re now in control of your crypto": "DexSpaceへようこそ。あなたはこれであなたの暗号資産を管理できます。",
+    "Your recovery phrase have been verified": "リカバリーフレーズが確認されました。",
+    "Make sure to keep it safe - it's the only way to restore your wallet": "安全に保管してください。それがウォレットを復元する唯一の方法です。",
+    "Explore DexSpace": "DexSpaceを探索"
+  },
+  "settings": {
+    "general settings": "一般設定",
+    "access permissions": "アクセス許可",
+    "Location, Camera , Microphone, Storage / Files": "位置情報、カメラ、マイク、ストレージ/ファイル",
+    "App Version": "アプリのバージョン",
+    "Update Available": "アップデートが利用可能です",
+    "Support & About": "サポートと情報",
+    "Terms of Service": "利用規約",
+    "Privacy Policy": "プライバシーポリシー",
+    "Contact Support": "サポートに連絡",
+    "Email Support": "メールサポート",
+    "Remove Account": "アカウントを削除",
+    "latest": "（最新）",
+    "No Update": "アップデートなし",
+    "To confirm, please type 'DELETE' below": "確認のため、以下に「DELETE」と入力してください。",
+    "type confirmation text": "確認テキストを入力",
+    "choose language": "言語を選択",
+    "faceid": "Face ID",
+    "touchid": "Touch ID",
+    "biometric authentication": "生体認証",
+    "use face id or touch id to unlock": "Face IDまたはTouch IDを使用してロックを解除します"
+  },
+  "notification": {
+    "title": "通知",
+    "no notifications": "通知はありません",
+    "Insufficient balance": "残高不足",
+    "Insufficient balance to launch token": "トークンをローンチするための残高が不足しています",
+    "Please enter a description for your token idea": "トークンのアイデアの説明を入力してください",
+    "All words are correct": "すべての単語が正しいです！"
+  },
+  "dashboard": {
+    "title": "ダッシュボード",
+    "trending": "トレンド",
+    "favorite": "お気に入り",
+    "search": "トークンを検索"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "ok": "OK",
+    "retry": "再試行",
+    "confirm": "確認",
+    "cancel": "キャンセル",
+    "Copied to clipboard": "クリップボードにコピーしました"
+  },
+  "market": {
+    "market": "マーケット",
+    "favorites": "お気に入り",
+    "Trending": "トレンド",
+    "Top Liquidity": "流動性トップ",
+    "New Pair": "新規ペア",
+    "Boosted": "ブースト"
+  },
+  "token": {
+    "name": "名前",
+    "symbol": "シンボル",
+    "price": "価格",
+    "marketCap": "時価総額",
+    "volume": "出来高",
+    "makers": "メイカー",
+    "buyers": "買い手",
+    "sellers": "売り手",
+    "change24h": "24時間変動率",
+    "buy": "購入",
+    "swap to": "〜にスワップ",
+    "sell": "売却",
+    "TXNS": "取引",
+    "fee": "手数料",
+    "swap": "スワップ",
+    "go to wallet": "ウォレットへ移動"
+  },
+  "create": {
+    "Discover the next trending token, before everyone else!": "誰よりも早く、次のトレンドトークンを発見しよう！",
+    "Track early movements, get alerts, and launch your own token in seconds": "初期の動向を追跡し、アラートを受け取り、数秒で独自のトークンをローンチできます。",
+    "Launch your token": "トークンをローンチ",
+    "No data found": "データが見つかりません",
+    "Copy": "コピー",
+    "Trade": "トレード",
+    "My tokens": "マイ・トークン"
+  },
+  "LaunchToken": {
+    "launch token": "トークンをローンチ",
+    "token information": "トークン情報",
+    "Set name, symbol, description & blockchain": "名前、シンボル、説明、ブロックチェーンを設定",
+    "placeholder": "トークンのアイデアを説明してください（例：「コミュニティ報酬付きのペット愛好家のためのミームコイン」）",
+    "generate with": "で生成",
+    "generating": "生成中",
+    "select blockchain": "ブロックチェーンを選択",
+    "Information": "情報",
+    "Create Your Token in Minutes": "数分でトークンを作成",
+    "Launch a new token with ease using our simple and intuitive token creation tool. No coding required!": "シンプルで直感的なトークン作成ツールを使用して、簡単に新しいトークンをローンチできます。コーディングは不要です！",
+    "Token Name": "トークン名",
+    "Token Symbol": "トークンシンボル",
+    "Total Supply": "総供給量",
+    "Launch Token with": "でトークンをローンチ",
+    "Token created successfully!": "トークンが正常に作成されました！",
+    "Upload Logo": "ロゴをアップロード",
+    "Edit Logo": "ロゴを編集",
+    "Generate Logo": "ロゴを生成",
+    "Edit logo with AI": "AIでロゴを編集",
+    "description": "説明",
+    "Decimals": "小数点以下の桁数",
+    "Website": "ウェブサイト",
+    "Write a brief description of your token": "トークンの簡単な説明を記述してください",
+    "View My Token": "マイ・トークンを表示",
+    "Launching": "ローンチ中..."
+  },
+  "wallet": {
+    "receive": "受け取り",
+    "info": "情報",
+    "send": "送信",
+    "sending": "送信中",
+    "receive token": "トークンを受け取る",
+    "balance": "残高",
+    "send token": "トークンを送信",
+    "receive address": "受け取りアドレス",
+    "recipient address": "受取人アドレス",
+    "amount": "金額",
+    "send now": "今すぐ送信",
+    "Max": "最大",
+    "Your Solana Address": "あなたのSolanaアドレス",
+    "description fee": "現在のガス代に基づくネットワーク手数料。この手数料は若干変動する可能性があります",
+    "Use this address to receive tokens": "このアドレスを使用してトークンを\n受け取ります",
+    "and collectibles": "とコレクティブル",
+    "Download": "ダウンロード",
+    "Paste address or scan QR": "アドレスを貼り付けるか、QRをスキャン"
+  },
+  "wallet-security": {
+    "Wallet Security": "ウォレットのセキュリティ",
+    "Solana Wallet": "Solanaウォレット",
+    "seed phrase": "シードフレーズ",
+    "private key": "秘密鍵",
+    "Your Recovery Keys": "リカバリーキー",
+    "description recovery key": "秘密鍵を誰にも教えないでください。ウォレットへの完全なアクセス権を与えてしまいます。"
+  },
+  "dex-genie": {
+    "Dex Genie": "Dex Genie",
+    "where should we begin": "どこから始めましょうか",
+    "under developement": "開発中"
+  },
+  "dapps": {
+    "Explore DeFi": "DeFiを探索",
+    "Discover the best blockchain protocols": "最高のブロックチェーンプロトコルを発見",
+    "Search protocols": "プロトコル、Dappsを検索...",
+    "no tabs opened": "開いているタブはありません",
+    "tap + to open a new tab": "＋をタップして新しいタブを開きます",
+    "add": "追加",
+    "close": "閉じる",
+    "clear all": "すべてクリア"
+  },
+  "p2p": {
+    "marketplace": {
+      "title": "P2Pマーケットプレイス",
+      "buy": "購入",
+      "sell": "販売",
+      "placeholders": {
+        "search": "検索..."
+      }
+    },
+    "history": {
+      "title": "P2P取引履歴",
+      "no_history": "データが見つかりません。",
+      "no_history_found": "取引履歴がありません。",
+      "view": "表示"
+    },
+    "order": {
+      "status": {
+        "completed": "完了",
+        "pending": "処理中",
+        "expired": "期限切れ",
+        "dispute": "紛争",
+        "cancelled": "キャンセル済み"
+      },
+      "details": {
+        "amount": "数量",
+        "price": "価格",
+        "buy_price": "購入価格",
+        "sell_price": "販売価格",
+        "transaction_id": "取引ID",
+        "order_id": "注文ID",
+        "payment_method": "支払い方法",
+        "bank_transfer": "銀行振込",
+        "credit_card": "クレジットカード",
+        "time": "時間",
+        "exchange_rate": "為替レート",
+        "total_paid": "支払総額",
+        "amount_received": "受取金額"
+      }
+    },
+    "buy": {
+      "buy_label": "購入",
+      "pay_label": "支払い",
+      "title": "お支払い金額",
+      "you_receive": "受取金額",
+      "payment_warning": "お支払いの有効時間は5分です。支払いが確認され次第、トークンは自動的に解除されます。",
+      "receiving_wallet": "受取ウォレットアドレス",
+      "placeholders": {
+        "receiving_wallet": "受取ウォレットアドレスを入力"
+      },
+      "exchange_rate_buy_card": {
+        "title": "購入価格",
+        "min_max": "最小 / 最大"
+      },
+      "pay_with": "支払い方法",
+      "payment_info": "支払い情報",
+      "min": "最小",
+      "max": "最大",
+      "back_to_previous": "前の注文に戻る",
+      "confirm": "確認",
+      "confirm_failed": "確認に失敗しました"
+    },
+    "sell": {
+      "sell_label": "販売",
+      "receive_label": "受取",
+      "title": "トークンを販売",
+      "sell_token": "販売",
+      "you_sell": "販売金額",
+      "payment_warning": "お支払いの有効時間は5分です。支払いが確認され次第、トークンは自動的に解除されます。",
+      "receiving_wallet": "受取ウォレットアドレス",
+      "placeholders": {
+        "receiving_wallet": "受取ウォレットアドレスを入力"
+      },
+      "exchange_rate_sell_card": {
+        "title": "販売価格",
+        "min_max": "最小 / 最大"
+      },
+      "otp_code": "OTPコード",
+      "pay_with": "支払い方法",
+      "account_info": "口座情報",
+      "transaction_info": "取引情報",
+      "min": "最小",
+      "max": "最大",
+      "back_to_previous": "前の注文に戻る",
+      "confirm": "確認",
+      "confirm_failed": "確認に失敗しました",
+      "payment_completed": "支払い完了",
+      "receiving_method": "受取方法",
+      "transfer": "送金確認",
+      "transfer_desc": "送金が正常に完了した後にのみ確認してください。"
+    },
+    "sell_confirm": {
+      "title": "送金確認",
+      "warning": "支払いは正常に送金されました。入金を確認した後に承認するか、注文期限後も入金が確認できない場合は紛争を申請してください。",
+      "escrow_tx": "エスクロー取引",
+      "confirm_received": "受取確認",
+      "received_payment": "支払いを受け取りました",
+      "alert": {
+        "title": "受取確認",
+        "msg": "銀行口座を確認し、実際に入金されている場合のみ確認してください。この操作は元に戻せません。"
+      }
+    },
+    "payment_instruction": {
+      "title": "支払い案内",
+      "confirm_title": "支払い確認",
+      "warning": "以下の銀行口座に、正確な金額と指定されたメモを含めて送金してください。誤りがある場合、注文が処理されない可能性があります。",
+      "sell_warning": "支払いは正常に送金されました。入金を確認した後に承認するか、注文期限後も入金が確認できない場合は紛争を申請してください。",
+      "qr_code_title": "支払いQRコード",
+      "qr_share_msg": "{{orderId}} のメモを含めて {{amount}} {{currency}} をお支払いください",
+      "bank": "銀行",
+      "account_number": "口座番号",
+      "account_name": "口座名義",
+      "amount": "金額",
+      "note": "メモ",
+      "escrow_transaction": "エスクロー取引",
+      "dispute": "紛争を申請",
+      "dispute_after": "後で紛争",
+      "cancel_order": "注文をキャンセル",
+      "cancel_confirm_msg": "この注文をキャンセルしますか？",
+      "back_to_wallet": "ウォレットに戻る",
+      "i_received_payment": "支払いを受け取りました",
+      "escrow_active": "DexSpaceのエスクロー保護が有効です"
+    },
+    "payment_result": {
+      "title": "取引詳細",
+      "order_details": "注文詳細",
+      "status": {
+        "success_title": "お支払いが完了しました！",
+        "success_desc": "支払いが確認され、トークンがウォレットに解除されました。",
+        "pending_title": "処理中...",
+        "pending_desc": "支払いを確認しています。しばらくお待ちください。",
+        "expired_title": "取引期限切れ",
+        "expired_desc": "取引の有効期限が切れました。新しい取引を作成してください。",
+        "cancelled_title": "取引がキャンセルされました",
+        "cancelled_desc": "支払いがキャンセルされたか、エラーが発生しました。",
+        "checking": "確認中...",
+        "wait_update": "注文ステータスを更新しています。しばらくお待ちください。"
+      },
+      "buttons": {
+        "download_receipt": "領収書をダウンロード",
+        "back": "戻る",
+        "open_dispute": "紛争を開く"
+      },
+      "footer": "DexSpaceエスクローによる\n安全なP2P取引"
+    },
+    "toasts": {
+      "download_qr_success": "QRコードをダウンロードしました",
+      "download_qr_failed": "QRコードのダウンロードに失敗しました",
+      "payment_completed": "支払いが完了しました",
+      "sign_failed": "取引署名に失敗しました",
+      "commit_success": "取引が正常に送信されました",
+      "copy_success": "クリップボードにコピーしました",
+      "download_receipt_success": "領収書のダウンロードが完了しました",
+      "download_receipt_failed": "領収書のダウンロードに失敗しました"
+    },
+    "dispute": {
+      "title": "紛争",
+      "order_info": "注文情報",
+      "order_id_prefix": "注文 #{{id}}",
+      "under_review": "この注文は現在、紛争審査中です。",
+      "buy_from": "購入元",
+      "rate": "為替レート",
+      "order_amount": "注文金額",
+      "fee": "手数料",
+      "total_payable": "支払総額",
+      "transfer_note": "送金メモ",
+      "timeline_log": "タイムライン / ログ",
+      "case_id": "ケースID",
+      "status": "ステータス",
+      "created_at": "作成日時",
+      "updated_at": "更新日時",
+      "user": "ユーザー",
+      "description": "説明",
+      "evidence": "証拠資料",
+      "warning": "紛争が解決するまで、資金はエスクローで安全に保管されます。",
+      "max_size_msg": "各画像は最大 {{size}}MB までアップロードできます",
+      "tabs": {
+        "order_details": "注文詳細",
+        "dispute_center": "紛争センター"
+      },
+      "sections": {
+        "order_details_sell": "販売注文の詳細",
+        "dispute_summary": "紛争概要",
+        "evidence_messages": "証拠資料 / メッセージ"
+      },
+      "placeholders": {
+        "notes": "問題の詳細を入力してください（例：支払い済みだがトークンが受け取れないなど）",
+        "user_note": "ユーザーメモを入力"
+      },
+      "buttons": {
+        "add_image": "画像を追加",
+        "submit": "紛争を送信",
+        "sending": "送信中..."
+      },
+      "form": {
+        "validation": {
+          "notes_min": "内容は10文字以上で入力してください",
+          "notes_max": "内容が長すぎます",
+          "evidence_min": "少なくとも1枚の証拠画像を追加してください"
+        },
+        "toast": {
+          "success": "紛争が正常に送信されました",
+          "success_msg": "できるだけ早く対応いたします。",
+          "failed": "紛争の送信に失敗しました",
+          "upload_success": "画像のアップロードに成功しました",
+          "upload_failed": "画像のアップロードに失敗しました",
+          "image_too_large": "画像サイズが大きすぎます",
+          "image_too_large_msg": "一部の画像は {{size}}MB を超えていたため削除されました。"
+        }
+      },
+      "toasts": {
+        "image_too_large_title": "画像サイズが大きすぎます",
+        "image_too_large_msg": "一部の画像は {{size}}MB を超えていたため削除されました。",
+        "upload_success": "画像のアップロードに成功しました",
+        "upload_failed": "画像のアップロードに失敗しました",
+        "try_again": "後でもう一度お試しください",
+        "missing_order_id": "注文IDが見つかりません",
+        "uploading_images": "画像をアップロード中",
+        "wait_upload": "アップロードが完了するまでお待ちください",
+        "submit_success": "紛争が正常に送信されました",
+        "submit_success_msg": "できるだけ早く対応いたします。",
+        "submit_failed": "紛争の送信に失敗しました"
+      },
+      "permissions": {
+        "title": "アクセス権限が必要です",
+        "msg": "証拠資料をアップロードするため、写真ライブラリへのアクセスを許可してください。"
+      }
+    }
+  }
+}

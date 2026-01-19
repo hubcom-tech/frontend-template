@@ -1,0 +1,444 @@
+{
+  "Search tokens": "토큰 검색",
+  "Result": "결과",
+  "Token not found": "토큰을 찾을 수 없습니다",
+  "Loading": "로딩 중",
+  "Back": "뒤로",
+  "tabbar": {
+    "home": "홈",
+    "wallet": "지갑",
+    "dex genie": "Dex 지니",
+    "explore": "탐색",
+    "portfolio": "포트폴리오",
+    "market": "마켓",
+    "create": "생성",
+    "settings": "설정"
+  },
+  "drawer": {
+    "profile": "프로필",
+    "settings": "설정",
+    "insurance": "보험",
+    "referral": "추천",
+    "academy": "아카데미"
+  },
+  "language": {
+    "select-language": "언어 선택",
+    "english": "영어",
+    "vietnamese": "베트남어"
+  },
+  "login": {
+    "Sign In with Email": "이메일로 로그인",
+    "Continue Incognito": "시크릿 모드로 계속",
+    "Access Your Wallet": "지갑\n접속하기",
+    "Your data will be stored on your device": "귀하의 데이터는 장치에 저장됩니다.",
+    "Create New Wallet": "새 지갑 만들기",
+    "Start fresh with a new seed": "새로운 시드 구문으로 시작하세요.",
+    "Import Seed Phrase": "시드 구문 가져오기",
+    "Use your existing seed": "기존 시드 구문을 사용하세요.",
+    "Import Your Wallet": "지갑 가져오기",
+    "Create Your Wallet": "지갑 생성",
+    "A brand-new wallet with your own seed phrase": "자신만의 시드 구문을 가진 새로운 지갑입니다.",
+    "We'll give you a 12-word phrase": "12단어 구문을 제공해 드립니다.",
+    "Write it down and store it safely": "적어서 안전하게 보관하세요.",
+    "Use it to recover your wallet": "이것을 사용하여 지갑을 복구합니다.",
+    "Don't lose this phrase If lose, you won't be able to recover your wallet": "이 구문을 잃어버리지 마세요. 잃어버리면 지갑을 복구할 수 없습니다.",
+    "Generate & Start": "생성 및 시작",
+    "Import Wallet": "지갑 가져오기",
+    "Never share your seed phrase with anyone It gives fill access to your wallet": "시드 구문을 누구에게도 공유하지 마세요. 시드 구문은 지갑에 대한 모든 접근 권한을 부여합니다.",
+    "Your Secret Recovery Phrase": "비밀 복구\n구문",
+    "Never share this phrase with anyone Anyone with it can access your wallet": "이 구문을 누구에게도 공유하지 마세요. 이 구문을 가진 사람은 누구나 귀하의 지갑에 접근할 수 있습니다.",
+    "Copy to Clipboard (Keep it Safe!)": "클립보드에 복사 (안전하게 보관!)",
+    "It's Written & Safe": "작성 및 안전하게 보관됨",
+    "Confirm Your Seed Phrase": "시드 구문\n확인",
+    "Verify your recovery phrase by tapping the words in the correct order": "올바른 순서로 단어를 탭하여 복구 구문을 확인하세요.",
+    "Helps me auto fill": "자동 채우기 지원",
+    "Confirm & Continue": "확인 및 계속",
+    "Sign in to continue": "로그인하여\n계속",
+    "Choose a login method to access your wallet": "지갑에 접근할 로그인 방법을 선택하세요.",
+    "Sign in with Apple": "Apple로 로그인",
+    "Sign in with Google": "Google로 로그인",
+    "Your Wallet is Ready": "지갑이\n준비되었습니다",
+    "Welcome to DexSpace You’re now in control of your crypto": "DexSpace에 오신 것을 환영합니다. 이제 귀하의 암호화폐를 관리할 수 있습니다.",
+    "Your recovery phrase have been verified": "귀하의 복구 구문이 확인되었습니다.",
+    "Make sure to keep it safe - it's the only way to restore your wallet": "안전하게 보관하세요 - 이는 지갑을 복원하는 유일한 방법입니다.",
+    "Explore DexSpace": "DexSpace 탐색"
+  },
+  "settings": {
+    "general settings": "일반 설정",
+    "access permissions": "접근 권한",
+    "Location, Camera , Microphone, Storage / Files": "위치, 카메라, 마이크, 저장 공간/파일",
+    "App Version": "앱 버전",
+    "Update Available": "업데이트 가능",
+    "Support & About": "지원 및 정보",
+    "Terms of Service": "서비스 약관",
+    "Privacy Policy": "개인 정보 보호 정책",
+    "Contact Support": "지원팀에 문의",
+    "Email Support": "이메일 지원",
+    "Remove Account": "계정 제거",
+    "latest": "(최신)",
+    "No Update": "업데이트 없음",
+    "To confirm, please type 'DELETE' below": "확인하려면 아래에 'DELETE'를 입력하십시오.",
+    "type confirmation text": "확인 텍스트 입력",
+    "choose language": "언어 선택",
+    "faceid": "Face ID",
+    "touchid": "Touch ID",
+    "biometric authentication": "생체 인증",
+    "use face id or touch id to unlock": "Face ID 또는 Touch ID를 사용하여 잠금 해제"
+  },
+  "notification": {
+    "title": "알림",
+    "no notifications": "알림 없음",
+    "Insufficient balance": "잔액 부족",
+    "Insufficient balance to launch token": "토큰을 출시하기 위한 잔액 부족",
+    "Please enter a description for your token idea": "토큰 아이디어에 대한 설명을 입력하십시오",
+    "All words are correct": "모든 단어가 맞습니다!"
+  },
+  "dashboard": {
+    "title": "대시보드",
+    "trending": "인기",
+    "favorite": "즐겨찾기",
+    "search": "토큰 검색"
+  },
+  "common": {
+    "loading": "로딩 중...",
+    "error": "오류",
+    "retry": "재시도",
+    "ok": "OK",
+    "confirm": "확인",
+    "cancel": "취소",
+    "Copied to clipboard": "클립보드에 복사됨"
+  },
+  "market": {
+    "market": "마켓",
+    "favorites": "즐겨찾기",
+    "Trending": "인기",
+    "Top Liquidity": "최고 유동성",
+    "New Pair": "새 페어",
+    "Boosted": "부스트됨"
+  },
+  "token": {
+    "name": "이름",
+    "symbol": "심볼",
+    "price": "가격",
+    "marketCap": "시가총액",
+    "volume": "거래량",
+    "makers": "메이커",
+    "buyers": "구매자",
+    "sellers": "판매자",
+    "change24h": "24시간 변동",
+    "buy": "구매",
+    "swap to": "다음으로 스왑",
+    "sell": "판매",
+    "TXNS": "거래",
+    "fee": "수수료",
+    "swap": "스왑",
+    "go to wallet": "지갑으로 이동"
+  },
+  "create": {
+    "Discover the next trending token, before everyone else!": "다른 사람들보다 먼저 다음 인기 토큰을 발견하세요!",
+    "Track early movements, get alerts, and launch your own token in seconds": "초기 움직임을 추적하고, 알림을 받고, 몇 초 만에 나만의 토큰을 출시하세요.",
+    "Launch your token": "토큰 출시",
+    "No data found": "데이터가 없습니다",
+    "Copy": "복사",
+    "Trade": "거래",
+    "My tokens": "내 토큰"
+  },
+  "LaunchToken": {
+    "launch token": "토큰 출시",
+    "token information": "토큰 정보",
+    "Set name, symbol, description & blockchain": "이름, 심볼, 설명 및 블록체인 설정",
+    "placeholder": "토큰 아이디어를 설명하세요 (예: \"커뮤니티 보상이 있는 반려동물 애호가를 위한 밈 코인\")",
+    "generate with": "으로 생성",
+    "generating": "생성 중",
+    "select blockchain": "블록체인 선택",
+    "Information": "정보",
+    "Create Your Token in Minutes": "몇 분 안에 토큰 생성",
+    "Launch a new token with ease using our simple and intuitive token creation tool. No coding required!": "간단하고 직관적인 토큰 생성 도구를 사용하여 새 토큰을 쉽게 출시하세요. 코딩이 필요 없습니다!",
+    "Token Name": "토큰 이름",
+    "Token Symbol": "토큰 심볼",
+    "Total Supply": "총 공급량",
+    "Launch Token with": "으로 토큰 출시",
+    "Token created successfully!": "토큰이 성공적으로 생성되었습니다!",
+    "Upload Logo": "로고 업로드",
+    "Edit Logo": "로고 편집",
+    "Generate Logo": "로고 생성",
+    "Edit logo with AI": "AI로 로고 편집",
+    "description": "설명",
+    "Decimals": "소수점 이하 자릿수",
+    "Website": "웹사이트",
+    "Write a brief description of your token": "토큰에 대한 간략한 설명을 작성하세요",
+    "View My Token": "내 토큰 보기",
+    "Launching": "출시 중..."
+  },
+  "wallet": {
+    "receive": "받기",
+    "info": "정보",
+    "send": "보내기",
+    "sending": "보내는 중",
+    "receive token": "토큰 받기",
+    "balance": "잔액",
+    "send token": "토큰 보내기",
+    "receive address": "받는 주소",
+    "recipient address": "수신자 주소",
+    "amount": "금액",
+    "send now": "지금 보내기",
+    "Max": "최대",
+    "Your Solana Address": "귀하의 Solana 주소",
+    "description fee": "현재 가스 가격을 기준으로 한 네트워크 수수료입니다. 이 수수료는 약간 변동될 수 있습니다.",
+    "Use this address to receive tokens": "이 주소를 사용하여 토큰을 받습니다",
+    "and collectibles": "및 수집품",
+    "Download": "다운로드",
+    "Paste address or scan QR": "주소 붙여넣기 또는 QR 스캔"
+  },
+  "wallet-security": {
+    "Wallet Security": "지갑 보안",
+    "Solana Wallet": "Solana 지갑",
+    "seed phrase": "시드 구문",
+    "private key": "개인 키",
+    "Your Recovery Keys": "복구 키",
+    "description recovery key": "개인 키를 누구에게도 공유하지 마세요. 개인 키는 지갑에 대한 모든 접근 권한을 부여합니다."
+  },
+  "dex-genie": {
+    "Dex Genie": "Dex 지니",
+    "where should we begin": "어디서부터 시작할까요",
+    "under developement": "개발 중"
+  },
+  "dapps": {
+    "Explore DeFi": "DeFi 탐색",
+    "Discover the best blockchain protocols": "최고의 블록체인 프로토콜 발견",
+    "Search protocols": "프로토콜, Dapps 검색...",
+    "no tabs opened": "열린 탭이 없습니다",
+    "tap + to open a new tab": "새 탭을 열려면 +를 탭하세요",
+    "add": "추가",
+    "close": "닫기",
+    "clear all": "모두 지우기"
+  },
+  "p2p": {
+    "marketplace": {
+      "title": "P2P 마켓플레이스",
+      "buy": "구매",
+      "sell": "판매",
+      "placeholders": {
+        "search": "검색..."
+      }
+    },
+    "history": {
+      "title": "P2P 거래 내역",
+      "no_history": "데이터를 찾을 수 없습니다.",
+      "no_history_found": "거래 내역이 없습니다.",
+      "view": "보기"
+    },
+    "order": {
+      "status": {
+        "completed": "완료",
+        "pending": "처리 중",
+        "expired": "만료됨",
+        "dispute": "분쟁",
+        "cancelled": "취소됨"
+      },
+      "details": {
+        "amount": "수량",
+        "price": "가격",
+        "buy_price": "구매 가격",
+        "sell_price": "판매 가격",
+        "transaction_id": "거래 ID",
+        "order_id": "주문 ID",
+        "payment_method": "결제 수단",
+        "bank_transfer": "은행 송금",
+        "credit_card": "신용카드",
+        "time": "시간",
+        "exchange_rate": "환율",
+        "total_paid": "총 결제 금액",
+        "amount_received": "수령 금액"
+      }
+    },
+    "buy": {
+      "buy_label": "구매",
+      "pay_label": "결제",
+      "title": "내가 지불할 금액",
+      "you_receive": "내가 받을 금액",
+      "payment_warning": "결제를 완료할 수 있는 시간은 5분입니다. 결제가 확인되면 토큰은 자동으로 잠금 해제됩니다.",
+      "receiving_wallet": "수령 지갑 주소",
+      "placeholders": {
+        "receiving_wallet": "수령 지갑 주소 입력"
+      },
+      "exchange_rate_buy_card": {
+        "title": "구매 가격",
+        "min_max": "최소 / 최대"
+      },
+      "pay_with": "결제 수단",
+      "payment_info": "결제 정보",
+      "min": "최소",
+      "max": "최대",
+      "back_to_previous": "이전 주문으로 돌아가기",
+      "confirm": "확인",
+      "confirm_failed": "확인 실패"
+    },
+    "sell": {
+      "sell_label": "판매",
+      "receive_label": "수령",
+      "title": "토큰 판매",
+      "sell_token": "판매",
+      "you_sell": "판매 중인 금액",
+      "payment_warning": "결제를 완료할 수 있는 시간은 5분입니다. 결제가 확인되면 토큰은 자동으로 잠금 해제됩니다.",
+      "receiving_wallet": "수령 지갑 주소",
+      "placeholders": {
+        "receiving_wallet": "수령 지갑 주소 입력"
+      },
+      "exchange_rate_sell_card": {
+        "title": "판매 가격",
+        "min_max": "최소 / 최대"
+      },
+      "otp_code": "OTP 코드",
+      "pay_with": "결제 수단",
+      "account_info": "계좌 정보",
+      "transaction_info": "거래 정보",
+      "min": "최소",
+      "max": "최대",
+      "back_to_previous": "이전 주문으로 돌아가기",
+      "confirm": "확인",
+      "confirm_failed": "확인 실패",
+      "payment_completed": "결제 완료",
+      "receiving_method": "수령 방법",
+      "transfer": "송금 확인",
+      "transfer_desc": "송금이 성공적으로 완료된 후에만 확인해 주세요."
+    },
+    "sell_confirm": {
+      "title": "송금 확인",
+      "warning": "결제가 성공적으로 송금되었습니다. 결제를 수령한 후 확인하거나, 주문이 만료된 후에도 결제를 받지 못한 경우 분쟁을 제기하세요.",
+      "escrow_tx": "에스크로 거래",
+      "confirm_received": "수령 확인",
+      "received_payment": "결제를 받았습니다",
+      "alert": {
+        "title": "수령 확인",
+        "msg": "은행 계좌를 확인하여 결제를 정상적으로 수령한 경우에만 확인해 주세요. 이 작업은 되돌릴 수 없습니다."
+      }
+    },
+    "payment_instruction": {
+      "title": "결제 안내",
+      "confirm_title": "결제 확인",
+      "warning": "아래에 안내된 은행 계좌로 정확한 금액과 메모를 포함하여 송금해 주세요. 오류가 있을 경우 주문이 처리되지 않습니다.",
+      "sell_warning": "결제가 성공적으로 송금되었습니다. 결제를 수령한 후 확인하거나, 주문 만료 후에도 결제를 받지 못한 경우 분쟁을 제기하세요.",
+      "qr_code_title": "결제 QR 코드",
+      "qr_share_msg": "{{orderId}} 메모와 함께 {{amount}} {{currency}}를 결제해 주세요",
+      "bank": "은행",
+      "account_number": "계좌 번호",
+      "account_name": "예금주",
+      "amount": "금액",
+      "note": "메모",
+      "escrow_transaction": "에스크로 거래",
+      "dispute": "분쟁 제기",
+      "dispute_after": "이후 분쟁",
+      "cancel_order": "주문 취소",
+      "cancel_confirm_msg": "이 주문을 취소하시겠습니까?",
+      "back_to_wallet": "지갑으로 돌아가기",
+      "i_received_payment": "결제를 받았습니다",
+      "escrow_active": "DexSpace 에스크로 보호가 활성화되어 있습니다"
+    },
+    "payment_result": {
+      "title": "거래 상세",
+      "order_details": "주문 상세",
+      "status": {
+        "success_title": "결제가 성공적으로 완료되었습니다!",
+        "success_desc": "결제가 확인되었으며 토큰이 지갑으로 잠금 해제되었습니다.",
+        "pending_title": "처리 중...",
+        "pending_desc": "결제를 확인 중입니다. 잠시만 기다려 주세요.",
+        "expired_title": "거래 만료",
+        "expired_desc": "거래가 만료되었습니다. 새 거래를 생성해 주세요.",
+        "cancelled_title": "거래 취소됨",
+        "cancelled_desc": "결제가 취소되었거나 오류가 발생했습니다.",
+        "checking": "확인 중...",
+        "wait_update": "주문 상태를 업데이트하는 동안 잠시만 기다려 주세요."
+      },
+      "buttons": {
+        "download_receipt": "영수증 다운로드",
+        "back": "뒤로",
+        "open_dispute": "분쟁 열기"
+      },
+      "footer": "DexSpace 에스크로로\n안전한 P2P 거래"
+    },
+    "toasts": {
+      "download_qr_success": "QR 코드가 다운로드되었습니다",
+      "download_qr_failed": "QR 코드 다운로드 실패",
+      "payment_completed": "결제가 완료되었습니다",
+      "sign_failed": "거래 서명 실패",
+      "commit_success": "거래가 성공적으로 전송되었습니다",
+      "copy_success": "클립보드에 복사되었습니다",
+      "download_receipt_success": "영수증 다운로드 완료",
+      "download_receipt_failed": "영수증 다운로드 실패"
+    },
+    "dispute": {
+      "title": "분쟁",
+      "order_info": "주문 정보",
+      "order_id_prefix": "주문 #{{id}}",
+      "under_review": "이 주문은 현재 분쟁 검토 중입니다.",
+      "buy_from": "사용자로부터 구매",
+      "rate": "환율",
+      "order_amount": "주문 금액",
+      "fee": "수수료",
+      "total_payable": "총 결제 금액",
+      "transfer_note": "송금 메모",
+      "timeline_log": "타임라인 / 로그",
+      "case_id": "사건 ID",
+      "status": "상태",
+      "created_at": "생성일",
+      "updated_at": "업데이트",
+      "user": "사용자",
+      "description": "설명",
+      "evidence": "증빙 자료",
+      "warning": "분쟁이 해결될 때까지 자금은 에스크로에 안전하게 보관됩니다.",
+      "max_size_msg": "각 이미지는 최대 {{size}}MB까지 업로드할 수 있습니다",
+      "tabs": {
+        "order_details": "주문 상세",
+        "dispute_center": "분쟁 센터"
+      },
+      "sections": {
+        "order_details_sell": "판매 주문 상세",
+        "dispute_summary": "분쟁 요약",
+        "evidence_messages": "증빙 자료 / 메시지"
+      },
+      "placeholders": {
+        "notes": "문제를 설명해 주세요 (예: 결제했으나 토큰을 받지 못함 등)",
+        "user_note": "사용자 메모 입력"
+      },
+      "buttons": {
+        "add_image": "이미지 추가",
+        "submit": "분쟁 제출",
+        "sending": "전송 중..."
+      },
+      "form": {
+        "validation": {
+          "notes_min": "분쟁 내용은 최소 10자 이상이어야 합니다",
+          "notes_max": "내용이 너무 깁니다",
+          "evidence_min": "최소 1개의 증빙 이미지를 첨부해 주세요"
+        },
+        "toast": {
+          "success": "분쟁이 성공적으로 제출되었습니다",
+          "success_msg": "요청을 신속히 처리하겠습니다.",
+          "failed": "분쟁 제출 실패",
+          "upload_success": "이미지 업로드 성공",
+          "upload_failed": "이미지 업로드 실패",
+          "image_too_large": "이미지가 너무 큽니다",
+          "image_too_large_msg": "일부 이미지는 {{size}}MB를 초과하여 제거되었습니다."
+        }
+      },
+      "toasts": {
+        "image_too_large_title": "이미지가 너무 큽니다",
+        "image_too_large_msg": "일부 이미지는 {{size}}MB를 초과하여 제거되었습니다.",
+        "upload_success": "이미지 업로드 성공",
+        "upload_failed": "이미지 업로드 실패",
+        "try_again": "나중에 다시 시도해 주세요",
+        "missing_order_id": "주문 ID가 없습니다",
+        "uploading_images": "이미지 업로드 중",
+        "wait_upload": "업로드가 완료될 때까지 기다려 주세요",
+        "submit_success": "분쟁이 성공적으로 제출되었습니다",
+        "submit_success_msg": "최대한 빠르게 응답드리겠습니다.",
+        "submit_failed": "분쟁 제출 실패"
+      },
+      "permissions": {
+        "title": "접근 권한 필요",
+        "msg": "증빙 자료 업로드를 위해 사진 라이브러리 접근 권한을 허용해 주세요."
+      }
+    }
+  }
+}

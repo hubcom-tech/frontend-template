@@ -1,0 +1,444 @@
+{
+  "Search tokens": "Buscar tokens",
+  "Result": "Resultado",
+  "Token not found": "Token no encontrado",
+  "Loading": "Cargando",
+  "Back": "Atrás",
+  "tabbar": {
+    "home": "Inicio",
+    "wallet": "Billetera",
+    "dex genie": "Dex Genie",
+    "explore": "Explorar",
+    "portfolio": "Portafolio",
+    "market": "Mercado",
+    "create": "Crear",
+    "settings": "Configuración"
+  },
+  "drawer": {
+    "profile": "Perfil",
+    "settings": "Configuración",
+    "insurance": "Seguro",
+    "referral": "Referidos",
+    "academy": "Academia"
+  },
+  "language": {
+    "select-language": "Seleccionar idioma",
+    "english": "Inglés",
+    "vietnamese": "Vietnamita"
+  },
+  "login": {
+    "Sign In with Email": "Iniciar sesión con correo",
+    "Continue Incognito": "Continuar de incógnito",
+    "Access Your Wallet": "Accede a \nTu Billetera",
+    "Your data will be stored on your device": "Tus datos se almacenarán en tu dispositivo.",
+    "Create New Wallet": "Crear nueva billetera",
+    "Start fresh with a new seed": "Comienza con una nueva frase semilla.",
+    "Import Seed Phrase": "Importar frase semilla",
+    "Use your existing seed": "Usa tu frase semilla existente.",
+    "Import Your Wallet": "Importar tu billetera",
+    "Create Your Wallet": "Crear tu billetera",
+    "A brand-new wallet with your own seed phrase": "Una nueva billetera con tu propia frase semilla.",
+    "We'll give you a 12-word phrase": "Te daremos una frase de 12 palabras.",
+    "Write it down and store it safely": "Escríbela y guárdala de forma segura.",
+    "Use it to recover your wallet": "Úsala para recuperar tu billetera.",
+    "Don't lose this phrase If lose, you won't be able to recover your wallet": "No pierdas esta frase. Si la pierdes, no podrás recuperar tu billetera.",
+    "Generate & Start": "Generar y comenzar",
+    "Import Wallet": "Importar billetera",
+    "Never share your seed phrase with anyone It gives fill access to your wallet": "Nunca compartas tu frase semilla con nadie. Da acceso total a tu billetera.",
+    "Your Secret Recovery Phrase": "Tu Frase Secreta \n de Recuperación",
+    "Never share this phrase with anyone Anyone with it can access your wallet": "Nunca compartas esta frase con nadie. Quien la tenga puede acceder a tu billetera.",
+    "Copy to Clipboard (Keep it Safe!)": "Copiar al portapapeles (¡Mantenla segura!)",
+    "It's Written & Safe": "Está escrita y segura",
+    "Confirm Your Seed Phrase": "Confirma tu \nFrase Semilla",
+    "Verify your recovery phrase by tapping the words in the correct order": "Verifica tu frase tocando las palabras en el orden correcto.",
+    "Helps me auto fill": "Ayúdame a autocompletar",
+    "Confirm & Continue": "Confirmar y continuar",
+    "Sign in to continue": "Inicia sesión \npara continuar",
+    "Choose a login method to access your wallet": "Elige un método de inicio de sesión para acceder a tu billetera.",
+    "Sign in with Apple": "Iniciar sesión con Apple",
+    "Sign in with Google": "Iniciar sesión con Google",
+    "Your Wallet is Ready": "Tu Billetera \nestá Lista",
+    "Welcome to DexSpace You’re now in control of your crypto": "Bienvenido a DexSpace. Ahora tienes control de tu cripto.",
+    "Your recovery phrase have been verified": "Tu frase de recuperación ha sido verificada.",
+    "Make sure to keep it safe - it's the only way to restore your wallet": "Asegúrate de mantenerla segura; es la única forma de restaurar tu billetera.",
+    "Explore DexSpace": "Explorar DexSpace"
+  },
+  "settings": {
+    "general settings": "Configuración general",
+    "access permissions": "Permisos de acceso",
+    "Location, Camera , Microphone, Storage / Files": "Ubicación, Cámara, Micrófono, Almacenamiento / Archivos",
+    "App Version": "Versión de la aplicación",
+    "Update Available": "Actualización disponible",
+    "Support & About": "Soporte y Acerca de",
+    "Terms of Service": "Términos de servicio",
+    "Privacy Policy": "Política de privacidad",
+    "Contact Support": "Contactar soporte",
+    "Email Support": "Soporte por correo",
+    "Remove Account": "Eliminar cuenta",
+    "latest": "(Última)",
+    "No Update": "Sin actualización",
+    "To confirm, please type 'DELETE' below": "Para confirmar, escribe 'DELETE' abajo.",
+    "type confirmation text": "Escribe el texto de confirmación",
+    "choose language": "Elegir idioma",
+    "faceid": "Face ID",
+    "touchid": "Touch ID",
+    "biometric authentication": "Autenticación biométrica",
+    "use face id or touch id to unlock": "Usa Face ID o Touch ID para desbloquear"
+  },
+  "notification": {
+    "title": "Notificaciones",
+    "no notifications": "Sin notificaciones",
+    "Insufficient balance": "Saldo insuficiente",
+    "Insufficient balance to launch token": "Saldo insuficiente para lanzar el token",
+    "Please enter a description for your token idea": "Por favor ingresa una descripción para tu idea de token",
+    "All words are correct": "¡Todas las palabras son correctas!"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "trending": "Tendencias",
+    "favorite": "Favoritos",
+    "search": "Buscar tokens"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "ok": "OK",
+    "retry": "Reintentar",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar",
+    "Copied to clipboard": "Copiado al portapapeles"
+  },
+  "market": {
+    "market": "Mercado",
+    "favorites": "Favoritos",
+    "Trending": "Tendencias",
+    "Top Liquidity": "Mayor liquidez",
+    "New Pair": "Nuevo par",
+    "Boosted": "Impulsado"
+  },
+  "token": {
+    "name": "Nombre",
+    "symbol": "Símbolo",
+    "price": "Precio",
+    "marketCap": "Capitalización",
+    "volume": "Volumen",
+    "makers": "Creadores",
+    "buyers": "Compradores",
+    "sellers": "Vendedores",
+    "change24h": "Cambio 24h",
+    "buy": "Comprar",
+    "swap to": "Cambiar a",
+    "sell": "Vender",
+    "TXNS": "TXNS",
+    "fee": "Tarifa",
+    "swap": "Intercambiar",
+    "go to wallet": "Ir a la billetera"
+  },
+  "create": {
+    "Discover the next trending token, before everyone else!": "¡Descubre el próximo token en tendencia antes que todos!",
+    "Track early movements, get alerts, and launch your own token in seconds": "Sigue movimientos tempranos, recibe alertas y lanza tu propio token en segundos.",
+    "Launch your token": "Lanza tu token",
+    "No data found": "No se encontraron datos",
+    "Copy": "Copiar",
+    "Trade": "Operar",
+    "My tokens": "Mis tokens"
+  },
+  "LaunchToken": {
+    "launch token": "Lanzar Token",
+    "token information": "Información del token",
+    "Set name, symbol, description & blockchain": "Configura nombre, símbolo, descripción y blockchain",
+    "placeholder": "Describe tu idea de token (ej.: \"Un meme coin para amantes de mascotas con recompensas comunitarias\")",
+    "generate with": "Generar con ",
+    "generating": "Generando",
+    "select blockchain": "Seleccionar blockchain",
+    "Information": "Información",
+    "Create Your Token in Minutes": "Crea tu token en minutos",
+    "Launch a new token with ease using our simple and intuitive token creation tool. No coding required!": "Lanza un nuevo token fácilmente con nuestra herramienta intuitiva. ¡No se requiere programación!",
+    "Token Name": "Nombre del token",
+    "Token Symbol": "Símbolo del token",
+    "Total Supply": "Suministro total",
+    "Launch Token with": "Lanzar token con",
+    "Token created successfully!": "¡Token creado con éxito!",
+    "Upload Logo": "Subir logo",
+    "Edit Logo": "Editar logo",
+    "Generate Logo": "Generar logo",
+    "Edit logo with AI": "Editar logo con IA",
+    "description": "Descripción",
+    "Decimals": "Decimales",
+    "Website": "Sitio web",
+    "Write a brief description of your token": "Escribe una breve descripción de tu token",
+    "View My Token": "Ver mi token",
+    "Launching": "Lanzando..."
+  },
+  "wallet": {
+    "receive": "Recibir",
+    "info": "Información",
+    "send": "Enviar",
+    "sending": "Enviando",
+    "receive token": "Recibir token",
+    "balance": "Balance",
+    "send token": "Enviar token",
+    "receive address": "Dirección de recepción",
+    "recipient address": "Dirección del destinatario",
+    "amount": "Cantidad",
+    "send now": "Enviar ahora",
+    "Max": "Máx.",
+    "Your Solana Address": "Tu dirección de Solana",
+    "description fee": "Tarifas de red basadas en el precio actual del gas. Puede variar ligeramente.",
+    "Use this address to receive tokens": "Usa esta dirección para recibir tokens",
+    "and collectibles": "y coleccionables",
+    "Download": "Descargar",
+    "Paste address or scan QR": "Pega la dirección o escanea el QR"
+  },
+  "wallet-security": {
+    "Wallet Security": "Seguridad de la billetera",
+    "Solana Wallet": "Billetera Solana",
+    "seed phrase": "Frase semilla",
+    "private key": "Clave privada",
+    "Your Recovery Keys": "Tus claves de recuperación",
+    "description recovery key": "Nunca compartas tu clave privada con nadie. Da acceso total a tu billetera."
+  },
+  "dex-genie": {
+    "Dex Genie": "Dex Genie",
+    "where should we begin": "¿Por dónde deberíamos empezar?",
+    "under developement": "En desarrollo"
+  },
+  "dapps": {
+    "Explore DeFi": "Explorar DeFi",
+    "Discover the best blockchain protocols": "Descubre los mejores protocolos blockchain",
+    "Search protocols": "Buscar protocolos, Dapps...",
+    "no tabs opened": "No hay pestañas abiertas",
+    "tap + to open a new tab": "Toca + para abrir una nueva pestaña",
+    "add": "Agregar",
+    "close": "Cerrar",
+    "clear all": "Limpiar todo"
+  },
+  "p2p": {
+    "marketplace": {
+      "title": "Mercado P2P",
+      "buy": "Comprar",
+      "sell": "Vender",
+      "placeholders": {
+        "search": "Buscar..."
+      }
+    },
+    "history": {
+      "title": "Historial P2P",
+      "no_history": "No se encontraron datos.",
+      "no_history_found": "No se encontró ningún historial.",
+      "view": "Ver"
+    },
+    "order": {
+      "status": {
+        "completed": "Completado",
+        "pending": "Pendiente",
+        "expired": "Expirado",
+        "dispute": "Disputa",
+        "cancelled": "Cancelado"
+      },
+      "details": {
+        "amount": "Cantidad",
+        "price": "Precio",
+        "buy_price": "Precio de compra",
+        "sell_price": "Precio de venta",
+        "transaction_id": "ID de transacción",
+        "order_id": "ID de pedido",
+        "payment_method": "Método de pago",
+        "bank_transfer": "Transferencia bancaria",
+        "credit_card": "Tarjeta de crédito",
+        "time": "Hora",
+        "exchange_rate": "Tipo de cambio",
+        "total_paid": "Total pagado",
+        "amount_received": "Cantidad recibida"
+      }
+    },
+    "buy": {
+      "buy_label": "Comprar",
+      "pay_label": "Pagar",
+      "title": "Voy a pagar",
+      "you_receive": "Voy a recibir",
+      "payment_warning": "Tienes 5 minutos para completar el pago. Los tokens se desbloquearán automáticamente después de la confirmación.",
+      "receiving_wallet": "Dirección de la billetera receptora",
+      "placeholders": {
+        "receiving_wallet": "Ingresa la dirección de la billetera receptora"
+      },
+      "exchange_rate_buy_card": {
+        "title": "Precio de compra",
+        "min_max": "Mínimo / Máximo"
+      },
+      "pay_with": "Pagar con",
+      "payment_info": "Información de pago",
+      "min": "Mínimo",
+      "max": "Máximo",
+      "back_to_previous": "Volver al pedido anterior",
+      "confirm": "Confirmar",
+      "confirm_failed": "La confirmación falló"
+    },
+    "sell": {
+      "sell_label": "Vender",
+      "receive_label": "Recibir",
+      "title": "Vender tokens",
+      "sell_token": "Vender",
+      "you_sell": "Estás vendiendo",
+      "payment_warning": "Tienes 5 minutos para completar el pago. Los tokens se desbloquearán automáticamente después de la confirmación.",
+      "receiving_wallet": "Dirección de la billetera receptora",
+      "placeholders": {
+        "receiving_wallet": "Ingresa la dirección de la billetera receptora"
+      },
+      "exchange_rate_sell_card": {
+        "title": "Precio de venta",
+        "min_max": "Mínimo / Máximo"
+      },
+      "otp_code": "Código OTP",
+      "pay_with": "Pagar con",
+      "account_info": "Información de la cuenta",
+      "transaction_info": "Información de la transacción",
+      "min": "Mínimo",
+      "max": "Máximo",
+      "back_to_previous": "Volver al pedido anterior",
+      "confirm": "Confirmar",
+      "confirm_failed": "La confirmación falló",
+      "payment_completed": "Pago completado",
+      "receiving_method": "Método de recepción",
+      "transfer": "Confirmar transferencia",
+      "transfer_desc": "Por favor, confirma solo después de haber realizado la transferencia con éxito."
+    },
+    "sell_confirm": {
+      "title": "Confirmar transferencia",
+      "warning": "El pago se ha transferido correctamente a tu cuenta. Por favor, confirma cuando hayas recibido el pago o abre una disputa si no lo recibes después de que el pedido expire.",
+      "escrow_tx": "Transacción en custodia",
+      "confirm_received": "Confirmar recepción",
+      "received_payment": "He recibido el pago",
+      "alert": {
+        "title": "Confirmar recepción",
+        "msg": "Por favor, confirma solo después de verificar tu cuenta bancaria y asegurarte de que el pago se haya recibido correctamente. Esta acción no se puede deshacer."
+      }
+    },
+    "payment_instruction": {
+      "title": "Instrucciones de pago",
+      "confirm_title": "Confirmar pago",
+      "warning": "Por favor, transfiere el monto exacto con la nota correcta a la cuenta bancaria indicada a continuación. Cualquier error puede provocar que el pedido no se procese.",
+      "sell_warning": "El pago se ha transferido correctamente a tu cuenta. Por favor, confirma la recepción o abre una disputa después de que el pedido expire.",
+      "qr_code_title": "Código QR de pago",
+      "qr_share_msg": "Por favor paga {{amount}} {{currency}} con el concepto: {{orderId}}",
+      "bank": "Banco",
+      "account_number": "Número de cuenta",
+      "account_name": "Titular de la cuenta",
+      "amount": "Importe",
+      "note": "Concepto",
+      "escrow_transaction": "Transacción en custodia",
+      "dispute": "Abrir disputa",
+      "dispute_after": "Disputa posterior",
+      "cancel_order": "Cancelar pedido",
+      "cancel_confirm_msg": "¿Estás seguro de que deseas cancelar este pedido?",
+      "back_to_wallet": "Volver a la billetera",
+      "i_received_payment": "He recibido el pago",
+      "escrow_active": "La protección de custodia de DexSpace está activa"
+    },
+    "payment_result": {
+      "title": "Detalles de la transacción",
+      "order_details": "Detalles del pedido",
+      "status": {
+        "success_title": "¡Pago exitoso!",
+        "success_desc": "Tu pago ha sido confirmado y los tokens se han desbloqueado y enviado a tu billetera.",
+        "pending_title": "Procesando...",
+        "pending_desc": "Estamos confirmando tu pago. Por favor, espera un momento.",
+        "expired_title": "Transacción expirada",
+        "expired_desc": "Esta transacción ha expirado. Por favor, crea un nuevo pedido.",
+        "cancelled_title": "Transacción cancelada",
+        "cancelled_desc": "Tu pago fue cancelado o ocurrió un error.",
+        "checking": "Verificando...",
+        "wait_update": "Por favor, espera mientras actualizamos el estado del pedido."
+      },
+      "buttons": {
+        "download_receipt": "Descargar recibo",
+        "back": "Volver",
+        "open_dispute": "Abrir disputa"
+      },
+      "footer": "Transacciones P2P seguras y protegidas\ncon custodia DexSpace"
+    },
+    "toasts": {
+      "download_qr_success": "Código QR descargado correctamente",
+      "download_qr_failed": "Error al descargar el código QR",
+      "payment_completed": "Pago completado",
+      "sign_failed": "Error al firmar la transacción",
+      "commit_success": "Transacción enviada con éxito",
+      "copy_success": "Copiado al portapapeles",
+      "download_receipt_success": "Recibo descargado correctamente",
+      "download_receipt_failed": "Error al descargar el recibo"
+    },
+    "dispute": {
+      "title": "Pedido en disputa",
+      "order_info": "Información del pedido",
+      "order_id_prefix": "Pedido #{{id}}",
+      "under_review": "Este pedido está siendo revisado por disputa.",
+      "buy_from": "Comprado al usuario",
+      "rate": "Tipo de cambio",
+      "order_amount": "Importe del pedido",
+      "fee": "Comisión",
+      "total_payable": "Total a pagar",
+      "transfer_note": "Nota de transferencia",
+      "timeline_log": "Cronología / Registro",
+      "case_id": "ID del caso",
+      "status": "Estado",
+      "created_at": "Creado el",
+      "updated_at": "Actualizado el",
+      "user": "Usuario",
+      "description": "Descripción",
+      "evidence": "Evidencia",
+      "warning": "No te preocupes, tu dinero permanecerá en custodia hasta que se resuelva la disputa.",
+      "max_size_msg": "Tamaño máximo por imagen: {{size}}MB",
+      "tabs": {
+        "order_details": "DETALLES DEL PEDIDO",
+        "dispute_center": "CENTRO DE DISPUTAS"
+      },
+      "sections": {
+        "order_details_sell": "Detalles del pedido de venta",
+        "dispute_summary": "Resumen de la disputa",
+        "evidence_messages": "Evidencia / Mensajes"
+      },
+      "placeholders": {
+        "notes": "Describe tu problema (por ejemplo: pagué pero no recibí los tokens, el importe no coincide, etc.)",
+        "user_note": "Ingresar nota del usuario"
+      },
+      "buttons": {
+        "add_image": "Agregar imagen",
+        "submit": "Enviar disputa",
+        "sending": "Enviando..."
+      },
+      "form": {
+        "validation": {
+          "notes_min": "La descripción debe tener al menos 10 caracteres",
+          "notes_max": "La descripción es demasiado larga",
+          "evidence_min": "Por favor proporciona al menos una imagen como evidencia"
+        },
+        "toast": {
+          "success": "Disputa enviada con éxito",
+          "success_msg": "Procesaremos tu solicitud lo antes posible.",
+          "failed": "Error al enviar la disputa",
+          "upload_success": "Imagen subida correctamente",
+          "upload_failed": "Error al subir la imagen",
+          "image_too_large": "La imagen es demasiado grande",
+          "image_too_large_msg": "Algunas imágenes superan los {{size}}MB y han sido eliminadas."
+        }
+      },
+      "toasts": {
+        "image_too_large_title": "Imagen demasiado grande",
+        "image_too_large_msg": "Algunas imágenes superan los {{size}}MB y han sido eliminadas.",
+        "upload_success": "Imagen subida correctamente",
+        "upload_failed": "Error al subir la imagen",
+        "try_again": "Por favor, inténtalo de nuevo más tarde",
+        "missing_order_id": "Falta el ID del pedido",
+        "uploading_images": "Subiendo imágenes",
+        "wait_upload": "Por favor espera a que finalice la carga",
+        "submit_success": "Disputa enviada con éxito",
+        "submit_success_msg": "Responderemos a tu solicitud lo antes posible.",
+        "submit_failed": "Error al enviar la disputa"
+      },
+      "permissions": {
+        "title": "Se requieren permisos",
+        "msg": "Por favor, permite el acceso a tu galería para subir evidencias."
+      }
+    }
+  }
+}

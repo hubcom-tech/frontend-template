@@ -1,0 +1,444 @@
+{
+  "Search tokens": "搜索代幣",
+  "Result": "結果",
+  "Token not found": "找不到代幣",
+  "Loading": "載入中",
+  "Back": "返回",
+  "tabbar": {
+    "home": "首頁",
+    "wallet": "錢包",
+    "dex genie": "Dex 精靈",
+    "explore": "探索",
+    "portfolio": "投資組合",
+    "market": "市場",
+    "create": "創建",
+    "settings": "設定"
+  },
+  "drawer": {
+    "profile": "個人資料",
+    "settings": "設定",
+    "insurance": "保險",
+    "referral": "推薦",
+    "academy": "學院"
+  },
+  "language": {
+    "select-language": "選擇語言",
+    "english": "英語",
+    "vietnamese": "越南語"
+  },
+  "login": {
+    "Sign In with Email": "使用電子郵件登入",
+    "Continue Incognito": "繼續使用無痕模式",
+    "Access Your Wallet": "訪問您的\n錢包",
+    "Your data will be stored on your device": "您的資料將儲存在您的裝置上。",
+    "Create New Wallet": "創建新錢包",
+    "Start fresh with a new seed": "從新的助記詞開始。",
+    "Import Seed Phrase": "導入助記詞",
+    "Use your existing seed": "使用您現有的助記詞。",
+    "Import Your Wallet": "導入您的錢包",
+    "Create Your Wallet": "創建您的錢包",
+    "A brand-new wallet with your own seed phrase": "一個擁有您自己的助記詞的全新錢包。",
+    "We'll give you a 12-word phrase": "我們將提供您一個 12 個單詞的短語。",
+    "Write it down and store it safely": "將其寫下來並安全地儲存。",
+    "Use it to recover your wallet": "使用它來恢復您的錢包。",
+    "Don't lose this phrase If lose, you won't be able to recover your wallet": "不要遺失此短語。如果遺失，您將無法恢復您的錢包。",
+    "Generate & Start": "生成並開始",
+    "Import Wallet": "導入錢包",
+    "Never share your seed phrase with anyone It gives fill access to your wallet": "切勿與任何人分享您的助記詞。它賦予對方對您錢包的完全存取權限。",
+    "Your Secret Recovery Phrase": "您的秘密\n恢復短語",
+    "Never share this phrase with anyone Anyone with it can access your wallet": "切勿與任何人分享此短語。擁有它的人可以存取您的錢包。",
+    "Copy to Clipboard (Keep it Safe!)": "複製到剪貼簿（請妥善保管！）",
+    "It's Written & Safe": "已寫下並安全",
+    "Confirm Your Seed Phrase": "確認您的\n助記詞",
+    "Verify your recovery phrase by tapping the words in the correct order": "按照正確的順序點擊單詞來驗證您的恢復短語。",
+    "Helps me auto fill": "幫助我自動填充",
+    "Confirm & Continue": "確認並繼續",
+    "Sign in to continue": "登入\n以繼續",
+    "Choose a login method to access your wallet": "選擇一種登入方式來存取您的錢包。",
+    "Sign in with Apple": "使用 Apple 登入",
+    "Sign in with Google": "使用 Google 登入",
+    "Your Wallet is Ready": "您的錢包\n已就緒",
+    "Welcome to DexSpace You’re now in control of your crypto": "歡迎來到 DexSpace。您現在可以控制您的加密資產。",
+    "Your recovery phrase have been verified": "您的恢復短語已驗證。",
+    "Make sure to keep it safe - it's the only way to restore your wallet": "請務必妥善保管 — 這是恢復您錢包的唯一方法。",
+    "Explore DexSpace": "探索 DexSpace"
+  },
+  "settings": {
+    "general settings": "一般設定",
+    "access permissions": "存取權限",
+    "Location, Camera , Microphone, Storage / Files": "位置、相機、麥克風、儲存空間/檔案",
+    "App Version": "應用程式版本",
+    "Update Available": "有可用更新",
+    "Support & About": "支援與關於",
+    "Terms of Service": "服務條款",
+    "Privacy Policy": "隱私權政策",
+    "Contact Support": "聯絡支援",
+    "Email Support": "電子郵件支援",
+    "Remove Account": "移除帳戶",
+    "latest": "（最新）",
+    "No Update": "無更新",
+    "To confirm, please type 'DELETE' below": "要確認，請在下方輸入「DELETE」。",
+    "type confirmation text": "輸入確認文字",
+    "choose language": "選擇語言",
+    "faceid": "Face ID",
+    "touchid": "Touch ID",
+    "biometric authentication": "生物識別身份驗證",
+    "use face id or touch id to unlock": "使用面容 ID 或指紋 ID 解鎖"
+  },
+  "notification": {
+    "title": "通知",
+    "no notifications": "沒有通知",
+    "Insufficient balance": "餘額不足",
+    "Insufficient balance to launch token": "餘額不足，無法啟動代幣",
+    "Please enter a description for your token idea": "請為您的代幣創意輸入描述",
+    "All words are correct": "所有單詞都正確！"
+  },
+  "dashboard": {
+    "title": "儀表板",
+    "trending": "趨勢",
+    "favorite": "最愛",
+    "search": "搜索代幣"
+  },
+  "common": {
+    "loading": "載入中...",
+    "error": "錯誤",
+    "retry": "重試",
+    "ok": "OK",
+    "confirm": "確認",
+    "cancel": "取消",
+    "Copied to clipboard": "已複製到剪貼簿"
+  },
+  "market": {
+    "market": "市場",
+    "favorites": "最愛",
+    "Trending": "趨勢",
+    "Top Liquidity": "頂級流動性",
+    "New Pair": "新交易對",
+    "Boosted": "加強"
+  },
+  "token": {
+    "name": "名稱",
+    "symbol": "符號",
+    "price": "價格",
+    "marketCap": "市值",
+    "volume": "交易量",
+    "makers": "掛單者",
+    "buyers": "買家",
+    "sellers": "賣家",
+    "change24h": "24小時變化",
+    "buy": "購買",
+    "swap to": "兌換至",
+    "sell": "出售",
+    "TXNS": "交易",
+    "fee": "費用",
+    "swap": "兌換",
+    "go to wallet": "前往錢包"
+  },
+  "create": {
+    "Discover the next trending token, before everyone else!": "在其他人之前，發現下一個熱門代幣！",
+    "Track early movements, get alerts, and launch your own token in seconds": "追蹤早期動向，獲取警報，並在幾秒鐘內啟動您自己的代幣。",
+    "Launch your token": "啟動您的代幣",
+    "No data found": "未找到資料",
+    "Copy": "複製",
+    "Trade": "交易",
+    "My tokens": "我的代幣"
+  },
+  "LaunchToken": {
+    "launch token": "啟動代幣",
+    "token information": "代幣資訊",
+    "Set name, symbol, description & blockchain": "設定名稱、符號、描述和區塊鏈",
+    "placeholder": "描述您的代幣創意（例如：「一個為寵物愛好者提供的帶有社區獎勵的迷因幣」）",
+    "generate with": "生成於",
+    "generating": "生成中",
+    "select blockchain": "選擇區塊鏈",
+    "Information": "資訊",
+    "Create Your Token in Minutes": "在幾分鐘內創建您的代幣",
+    "Launch a new token with ease using our simple and intuitive token creation tool. No coding required!": "使用我們簡單直觀的代幣創建工具，輕鬆啟動新代幣。無需編碼！",
+    "Token Name": "代幣名稱",
+    "Token Symbol": "代幣符號",
+    "Total Supply": "總供應量",
+    "Launch Token with": "使用 啟動代幣",
+    "Token created successfully!": "代幣創建成功！",
+    "Upload Logo": "上傳標誌",
+    "Edit Logo": "編輯標誌",
+    "Generate Logo": "生成標誌",
+    "Edit logo with AI": "使用 AI 編輯標誌",
+    "description": "描述",
+    "Decimals": "小數位數",
+    "Website": "網站",
+    "Write a brief description of your token": "撰寫您的代幣的簡短描述",
+    "View My Token": "查看我的代幣",
+    "Launching": "啟動中..."
+  },
+  "wallet": {
+    "receive": "接收",
+    "info": "資訊",
+    "send": "發送",
+    "sending": "發送中",
+    "receive token": "接收代幣",
+    "balance": "餘額",
+    "send token": "發送代幣",
+    "receive address": "接收地址",
+    "recipient address": "接收者地址",
+    "amount": "金額",
+    "send now": "立即發送",
+    "Max": "最大",
+    "Your Solana Address": "您的 Solana 地址",
+    "description fee": "基於當前 Gas 費的網路費用。此費用可能略有不同",
+    "Use this address to receive tokens": "使用此地址接收代幣",
+    "and collectibles": "和收藏品",
+    "Download": "下載",
+    "Paste address or scan QR": "貼上地址或掃描二維碼"
+  },
+  "wallet-security": {
+    "Wallet Security": "钱包安全",
+    "Solana Wallet": "Solana 錢包",
+    "seed phrase": "助記詞",
+    "private key": "私鑰",
+    "Your Recovery Keys": "您的恢復金鑰",
+    "description recovery key": "切勿與任何人分享您的私鑰。它賦予對方對您錢包的完全存取權限。"
+  },
+  "dex-genie": {
+    "Dex Genie": "Dex 精靈",
+    "where should we begin": "我們應該從哪裡開始",
+    "under developement": "開發中"
+  },
+  "dapps": {
+    "Explore DeFi": "探索 DeFi",
+    "Discover the best blockchain protocols": "發現最佳區塊鏈協定",
+    "Search protocols": "搜索協定、Dapps...",
+    "no tabs opened": "沒有開啟的標籤",
+    "tap + to open a new tab": "點擊 + 開啟一個新標籤",
+    "add": "新增",
+    "close": "關閉",
+    "clear all": "全部清除"
+  },
+  "p2p": {
+    "marketplace": {
+      "title": "P2P 市场",
+      "buy": "买入",
+      "sell": "卖出",
+      "placeholders": {
+        "search": "搜索..."
+      }
+    },
+    "history": {
+      "title": "P2P 历史记录",
+      "no_history": "未找到数据。",
+      "no_history_found": "未找到任何历史记录。",
+      "view": "查看"
+    },
+    "order": {
+      "status": {
+        "completed": "已完成",
+        "pending": "处理中",
+        "expired": "已过期",
+        "dispute": "争议",
+        "cancelled": "已取消"
+      },
+      "details": {
+        "amount": "数量",
+        "price": "价格",
+        "buy_price": "买入价格",
+        "sell_price": "卖出价格",
+        "transaction_id": "交易 ID",
+        "order_id": "订单 ID",
+        "payment_method": "支付方式",
+        "bank_transfer": "银行转账",
+        "credit_card": "信用卡",
+        "time": "时间",
+        "exchange_rate": "汇率",
+        "total_paid": "支付总额",
+        "amount_received": "收到金额"
+      }
+    },
+    "buy": {
+      "buy_label": "买入",
+      "pay_label": "支付",
+      "title": "我将支付",
+      "you_receive": "我将收到",
+      "payment_warning": "您有 5 分钟完成付款。确认后，代币将自动解锁。",
+      "receiving_wallet": "接收钱包地址",
+      "placeholders": {
+        "receiving_wallet": "请输入接收钱包地址"
+      },
+      "exchange_rate_buy_card": {
+        "title": "买入价格",
+        "min_max": "最小 / 最大"
+      },
+      "pay_with": "支付方式",
+      "payment_info": "支付信息",
+      "min": "最小",
+      "max": "最大",
+      "back_to_previous": "返回上一订单",
+      "confirm": "确认",
+      "confirm_failed": "确认失败"
+    },
+    "sell": {
+      "sell_label": "卖出",
+      "receive_label": "接收",
+      "title": "出售代币",
+      "sell_token": "出售",
+      "you_sell": "您正在出售",
+      "payment_warning": "您有 5 分钟完成付款。确认后，代币将自动解锁。",
+      "receiving_wallet": "接收钱包地址",
+      "placeholders": {
+        "receiving_wallet": "请输入接收钱包地址"
+      },
+      "exchange_rate_sell_card": {
+        "title": "卖出价格",
+        "min_max": "最小 / 最大"
+      },
+      "otp_code": "OTP 验证码",
+      "pay_with": "支付方式",
+      "account_info": "账户信息",
+      "transaction_info": "交易信息",
+      "min": "最小",
+      "max": "最大",
+      "back_to_previous": "返回上一订单",
+      "confirm": "确认",
+      "confirm_failed": "确认失败",
+      "payment_completed": "付款完成",
+      "receiving_method": "收款方式",
+      "transfer": "确认已转账",
+      "transfer_desc": "请在成功完成转账后再进行确认。"
+    },
+    "sell_confirm": {
+      "title": "确认已转账",
+      "warning": "付款已成功转入您的账户。请在确认收到款项后进行确认，若订单到期仍未收到款项，可发起争议。",
+      "escrow_tx": "托管交易",
+      "confirm_received": "确认收款",
+      "received_payment": "我已收到付款",
+      "alert": {
+        "title": "确认收款",
+        "msg": "请在核实银行账户并确认收到款项后再执行此操作。该操作不可撤销。"
+      }
+    },
+    "payment_instruction": {
+      "title": "付款说明",
+      "confirm_title": "确认付款",
+      "warning": "请按照下方提供的银行信息准确转账，并填写正确的备注。如有任何错误，订单可能无法处理。",
+      "sell_warning": "付款已成功转入您的账户。请在确认收到款项后进行确认，或在订单到期后发起争议。",
+      "qr_code_title": "支付二维码",
+      "qr_share_msg": "请支付 {{amount}} {{currency}}，备注：{{orderId}}",
+      "bank": "银行",
+      "account_number": "账号",
+      "account_name": "账户名",
+      "amount": "金额",
+      "note": "备注",
+      "escrow_transaction": "托管交易",
+      "dispute": "发起争议",
+      "dispute_after": "稍后争议",
+      "cancel_order": "取消订单",
+      "cancel_confirm_msg": "您确定要取消此订单吗？",
+      "back_to_wallet": "返回钱包",
+      "i_received_payment": "我已收到付款",
+      "escrow_active": "DexSpace 托管保护已启用"
+    },
+    "payment_result": {
+      "title": "交易详情",
+      "order_details": "订单详情",
+      "status": {
+        "success_title": "支付成功！",
+        "success_desc": "您的付款已确认，代币已解锁并转入您的钱包。",
+        "pending_title": "处理中...",
+        "pending_desc": "我们正在确认您的付款，请稍候。",
+        "expired_title": "交易已过期",
+        "expired_desc": "该交易已过期，请重新创建订单。",
+        "cancelled_title": "交易已取消",
+        "cancelled_desc": "您的付款已被取消或发生错误。",
+        "checking": "检查中...",
+        "wait_update": "请稍候，我们正在更新订单状态。"
+      },
+      "buttons": {
+        "download_receipt": "下载收据",
+        "back": "返回",
+        "open_dispute": "发起争议"
+      },
+      "footer": "DexSpace 托管保障\n安全可靠的 P2P 交易"
+    },
+    "toasts": {
+      "download_qr_success": "二维码下载成功",
+      "download_qr_failed": "二维码下载失败",
+      "payment_completed": "付款完成",
+      "sign_failed": "交易签名失败",
+      "commit_success": "交易提交成功",
+      "copy_success": "已复制到剪贴板",
+      "download_receipt_success": "收据下载成功",
+      "download_receipt_failed": "收据下载失败"
+    },
+    "dispute": {
+      "title": "争议订单",
+      "order_info": "订单信息",
+      "order_id_prefix": "订单 #{{id}}",
+      "under_review": "该订单正在争议处理中。",
+      "buy_from": "购买自用户",
+      "rate": "汇率",
+      "order_amount": "订单金额",
+      "fee": "手续费",
+      "total_payable": "应付总额",
+      "transfer_note": "转账备注",
+      "timeline_log": "时间线 / 记录",
+      "case_id": "案件编号",
+      "status": "状态",
+      "created_at": "创建时间",
+      "updated_at": "更新时间",
+      "user": "用户",
+      "description": "描述",
+      "evidence": "证据",
+      "warning": "请放心，您的资金将在争议解决前一直处于托管状态。",
+      "max_size_msg": "每张图片最大 {{size}}MB",
+      "tabs": {
+        "order_details": "订单详情",
+        "dispute_center": "争议中心"
+      },
+      "sections": {
+        "order_details_sell": "卖单详情",
+        "dispute_summary": "争议摘要",
+        "evidence_messages": "证据 / 消息"
+      },
+      "placeholders": {
+        "notes": "请描述您的问题（例如：已付款但未收到代币、金额不符等）",
+        "user_note": "输入用户备注"
+      },
+      "buttons": {
+        "add_image": "添加图片",
+        "submit": "提交争议",
+        "sending": "提交中..."
+      },
+      "form": {
+        "validation": {
+          "notes_min": "争议内容至少需要 10 个字符",
+          "notes_max": "内容过长",
+          "evidence_min": "请至少提供一张图片作为证据"
+        },
+        "toast": {
+          "success": "争议提交成功",
+          "success_msg": "我们将尽快处理您的请求。",
+          "failed": "争议提交失败",
+          "upload_success": "图片上传成功",
+          "upload_failed": "图片上传失败",
+          "image_too_large": "图片过大",
+          "image_too_large_msg": "部分图片超过 {{size}}MB，已被移除。"
+        }
+      },
+      "toasts": {
+        "image_too_large_title": "图片过大",
+        "image_too_large_msg": "部分图片超过 {{size}}MB，已被移除。",
+        "upload_success": "图片上传成功",
+        "upload_failed": "图片上传失败",
+        "try_again": "请稍后再试",
+        "missing_order_id": "缺少订单 ID",
+        "uploading_images": "正在上传图片",
+        "wait_upload": "请等待上传完成",
+        "submit_success": "争议提交成功",
+        "submit_success_msg": "我们将尽快回复您的请求。",
+        "submit_failed": "争议提交失败"
+      },
+      "permissions": {
+        "title": "需要权限",
+        "msg": "请允许访问相册以便上传证据。"
+      }
+    }
+  }
+}

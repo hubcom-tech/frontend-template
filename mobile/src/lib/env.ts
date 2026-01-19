@@ -1,0 +1,26 @@
+export const EXPO_PUBLIC_API_URL = process.env.EXPO_PUBLIC_API_URL || '';
+export const EXPO_PUBLIC_SITE_URL = process.env.EXPO_PUBLIC_SITE_URL || '';
+export const PUBLIC_EXPO_SOLANA_AVATAR = process.env.PUBLIC_EXPO_SOLANA_AVATAR || '';
+export const EXPO_PUBLIC_USER_PUBLIC_KEY = process.env.EXPO_PUBLIC_USER_PUBLIC_KEY || '';
+export const EXPO_PUBLIC_IDENTITY_SERVER_URL = process.env.EXPO_PUBLIC_IDENTITY_SERVER_URL || '';
+export const EXPO_PUBLIC_APP_ID = process.env.EXPO_PUBLIC_APP_ID || '';
+export const EXPO_PUBLIC_IDENTITY_SERVER_CLIENT_SECRET = process.env.EXPO_PUBLIC_IDENTITY_SERVER_CLIENT_SECRET || '';
+export const EXPO_PUBLIC_IDENTITY_SERVER_TENANT = process.env.EXPO_PUBLIC_IDENTITY_SERVER_TENANT || '';
+export const EXPO_PUBLIC_IDENTITY_SERVER_CLIENT_ID = process.env.EXPO_PUBLIC_IDENTITY_SERVER_CLIENT_ID || '';
+export const EXPO_PUBLIC_SITE_NAME = process.env.EXPO_PUBLIC_SITE_NAME || '';
+export const EXPO_PUBLIC_IOS_CLIENT_ID = process.env.EXPO_PUBLIC_IOS_CLIENT_ID || '';
+export const EXPO_PUBLIC_WEBSOCKET_URL = process.env.EXPO_PUBLIC_WEBSOCKET_URL || '';
+export const EXPO_PUBLIC_SHOW_EXPERIMENT_FEATURES_KEY =
+  process.env.EXPO_PUBLIC_SHOW_EXPERIMENT_FEATURES_KEY === 'true' ? true : false;
+export const EXPO_PUBLIC_SWAP_MODE = process.env.EXPO_PUBLIC_SWAP_MODE || '0';
+export const HOT_UPDATER_SUPABASE_ANON_KEY = process.env.HOT_UPDATER_SUPABASE_ANON_KEY || '';
+export const HOT_UPDATER_SUPABASE_BUCKET_NAME = process.env.HOT_UPDATER_SUPABASE_BUCKET_NAME || '';
+export const HOT_UPDATER_SUPABASE_URL = process.env.HOT_UPDATER_SUPABASE_URL || '';
+export const EXPO_PUBLIC_HOT_UPDATER_API = process.env.EXPO_PUBLIC_HOT_UPDATER_API || '';
+export const EXPO_PUBLIC_MICROSOFT_CLARITY_ID = process.env.EXPO_PUBLIC_MICROSOFT_CLARITY_ID || '';
+export const EXPO_PUBLIC_APP_URL = process.env.EXPO_PUBLIC_APP_URL || '';
+export const EXPO_PUBLIC_SHOW_BETA_FEATURES_KEY = process.env.EXPO_PUBLIC_SHOW_BETA_FEATURES_KEY || 'false';
+// Performance metrics dashboard - set to 'true' to enable
+export const EXPO_PUBLIC_SHOW_PERFORMANCE_METRICS = process.env.EXPO_PUBLIC_SHOW_PERFORMANCE_METRICS === 'true';
+
+export const EXPO_PUBLIC_HOT_UPDATER_TEST = process.env.EXPO_PUBLIC_HOT_UPDATER_TEST || null;
