@@ -1,11 +1,11 @@
 'use client';
 
-import { ProductForm } from "../../components/product-form";
-import { useRouter, useParams } from "next/navigation";
-import { useState } from "react";
-import { toast } from "sonner";
-import { CreateProductDTO } from "@/shared/product/products.types";
-import { productHooks } from "../../hooks/product.hooks";
+import { ProductForm } from '@/features/products/components/ProductForm';
+import { useRouter, useParams } from 'next/navigation';
+import { useState } from 'react';
+import { toast } from 'sonner';
+import { CreateProductDTO } from '@/features/products/types';
+import { productHooks } from '@/features/products/hooks/useProducts';
 
 export default function EditProductPage() {
   const router = useRouter();
@@ -13,8 +13,7 @@ export default function EditProductPage() {
   const id = params.id as string;
   const [isSaving, setIsSaving] = useState(false);
 
-  const { data: product, isLoading: isFetching } =
-    productHooks.useGetProduct(id);
+  const { data: product, isLoading: isFetching } = productHooks.useGetProduct(id);
 
   const { mutateAsync: updateProduct } = productHooks.useUpdateProduct();
 
@@ -22,11 +21,11 @@ export default function EditProductPage() {
     setIsSaving(true);
     try {
       await updateProduct({ id, product: data });
-      toast.success("Product updated successfully");
+      toast.success('Product updated successfully');
       router.push(`/products/${id}`);
       router.refresh();
     } catch (error) {
-      toast.error("Failed to update product");
+      toast.error('Failed to update product');
       console.error(error);
     } finally {
       setIsSaving(false);
@@ -34,28 +33,18 @@ export default function EditProductPage() {
   };
 
   if (isFetching) {
-    return (
-      <div className="container mx-auto px-4 py-8 text-center">Loading...</div>
-    );
+    return <div className="container mx-auto px-4 py-8 text-center">Loading...</div>;
   }
 
   if (!product) {
-    return (
-      <div className="container mx-auto px-4 py-8 text-center text-red-500">
-        Product not found
-      </div>
-    );
+    return <div className="container mx-auto px-4 py-8 text-center text-red-500">Product not found</div>;
   }
 
   return (
     <div className="container mx-auto px-4 py-8 max-w-2xl">
       <h1 className="text-3xl font-bold mb-8">Edit Product</h1>
       <div className="bg-card p-6 rounded-xl border shadow-sm">
-        <ProductForm
-          initialData={product}
-          onSubmit={handleSubmit}
-          isLoading={isSaving}
-        />
+        <ProductForm initialData={product.data} onSubmit={handleSubmit} isLoading={isSaving} />
       </div>
     </div>
   );

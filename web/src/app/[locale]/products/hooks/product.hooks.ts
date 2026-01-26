@@ -1,1 +1,0 @@
-export * from '@/shared/product/product.hooks';

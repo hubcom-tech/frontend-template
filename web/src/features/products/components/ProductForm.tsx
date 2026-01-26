@@ -7,8 +7,8 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
 import { useRouter } from 'next/navigation';
-import { CreateProductSchema } from '@/shared/product/products.schema';
-import { Product, CreateProductDTO } from '@/shared/product/products.types';
+import { CreateProductSchema } from '../schemas';
+import { Product, CreateProductDTO } from '../types';
 
 interface ProductFormProps {
   initialData?: Product;
@@ -34,9 +34,7 @@ export function ProductForm({ initialData, onSubmit, isLoading }: ProductFormPro
       <div className="space-y-2">
         <Label htmlFor="name">Name</Label>
         <Input id="name" {...form.register('name')} placeholder="Product Name" />
-        {form.formState.errors.name && (
-          <p className="text-sm text-red-500">{form.formState.errors.name.message}</p>
-        )}
+        {form.formState.errors.name && <p className="text-sm text-red-500">{form.formState.errors.name.message}</p>}
       </div>
 
       <div className="space-y-2">
@@ -49,32 +47,28 @@ export function ProductForm({ initialData, onSubmit, isLoading }: ProductFormPro
 
       <div className="space-y-2">
         <Label htmlFor="price">Price ($)</Label>
-        <Input 
-          id="price" 
-          type="number" 
+        <Input
+          id="price"
+          type="number"
           step="0.01"
-          {...form.register('price', { valueAsNumber: true })} 
-          placeholder="0.00" 
+          {...form.register('price', { valueAsNumber: true })}
+          placeholder="0.00"
         />
-        {form.formState.errors.price && (
-          <p className="text-sm text-red-500">{form.formState.errors.price.message}</p>
-        )}
+        {form.formState.errors.price && <p className="text-sm text-red-500">{form.formState.errors.price.message}</p>}
       </div>
 
       <div className="space-y-2">
         <Label htmlFor="image">Image URL</Label>
         <Input id="image" {...form.register('image')} placeholder="https://..." />
-        {form.formState.errors.image && (
-          <p className="text-sm text-red-500">{form.formState.errors.image.message}</p>
-        )}
+        {form.formState.errors.image && <p className="text-sm text-red-500">{form.formState.errors.image.message}</p>}
       </div>
 
       <div className="space-y-2">
         <Label htmlFor="description">Description</Label>
-        <Textarea 
-          id="description" 
-          {...form.register('description')} 
-          placeholder="Product description" 
+        <Textarea
+          id="description"
+          {...form.register('description')}
+          placeholder="Product description"
           className="min-h-[100px]"
         />
         {form.formState.errors.description && (
@@ -83,15 +77,10 @@ export function ProductForm({ initialData, onSubmit, isLoading }: ProductFormPro
       </div>
 
       <div className="flex gap-4 pt-4">
-        <Button 
-          type="button" 
-          variant="outline" 
-          onClick={() => router.back()}
-          disabled={isLoading}
-        >
+        <Button type="button" variant="outline" onClick={() => router.back()} disabled={isLoading}>
           Cancel
         </Button>
-        <Button type="submit" disabled={isLoading} >
+        <Button type="submit" disabled={isLoading}>
           {isLoading ? 'Saving...' : 'Save Product'}
         </Button>
       </div>

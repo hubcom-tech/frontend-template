@@ -1,4 +1,4 @@
-"use client";
+'use client';
 import {
   Sidebar,
   SidebarContent,
@@ -11,35 +11,35 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
   useSidebar,
-} from "@/components/ui/sidebar";
-import { Icons } from "./icons";
-import { ChevronLeftIcon, ChevronRightIcon } from "lucide-react";
-import "@rainbow-me/rainbowkit/styles.css";
-import { cn } from "@/lib/utils";
+} from '@/components/ui/sidebar';
+import { Icons } from './icons';
+import { ChevronLeftIcon, ChevronRightIcon } from 'lucide-react';
 
-import { NEXT_PUBLIC_SHOW_EXPERIMENT_FEATURES_KEY } from "@/lib/env";
-import { useDevice } from "@/hooks/use-device";
-import { DeviceType } from "@/lib/detect-device";
-import { Select, SelectContent, SelectItem, SelectTrigger } from "./ui/select";
-import { useTranslations, useLocale } from "next-intl";
-import { If } from "./common/if";
-import { Link, usePathname } from "@/i18n/navigation";
+import { cn } from '@/lib/utils';
+
+import { NEXT_PUBLIC_SHOW_EXPERIMENT_FEATURES_KEY } from '@/lib/env';
+import { useDevice } from '@/hooks/use-device';
+import { DeviceType } from '@/lib/detect-device';
+import { Select, SelectContent, SelectItem, SelectTrigger } from './ui/select';
+import { useTranslations, useLocale } from 'next-intl';
+import { If } from './common/if';
+import { Link, usePathname } from '@/i18n/navigation';
 
 const locales = [
-  { code: "en", name: "English" },
-  { code: "vi", name: "Vietnamese" },
-  { code: "zh", name: "Chinese" },
-  { code: "es", name: "Spanish" },
-  { code: "fr", name: "French" },
-  { code: "de", name: "German" },
-  { code: "ru", name: "Russian" },
-  { code: "ja", name: "Japanese" },
-  { code: "ko", name: "Korean" },
+  { code: 'en', name: 'English' },
+  { code: 'vi', name: 'Vietnamese' },
+  { code: 'zh', name: 'Chinese' },
+  { code: 'es', name: 'Spanish' },
+  { code: 'fr', name: 'French' },
+  { code: 'de', name: 'German' },
+  { code: 'ru', name: 'Russian' },
+  { code: 'ja', name: 'Japanese' },
+  { code: 'ko', name: 'Korean' },
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 export function AppSidebar() {
   const t = useTranslations();
-  const locale = useLocale() || "en"; // Default to 'en' if locale is undefined
+  const locale = useLocale() || 'en'; // Default to 'en' if locale is undefined
   const pathname = usePathname();
   // const router = useRouter();
   const device = useDevice();
@@ -47,57 +47,54 @@ export function AppSidebar() {
 
   const sidebarData = [
     {
-      label: "Management",
+      label: 'Management',
       children: [
         {
-          label: "Dashboard",
-          href: "/",
-          isActive: pathname === "/",
+          label: 'Dashboard',
+          href: '/',
+          isActive: pathname === '/',
           icon: Icons.MarketAnalysis,
         },
         {
-          label: "Products",
-          href: "/products",
-          isActive: pathname === "/products",
+          label: 'Products',
+          href: '/products',
+          isActive: pathname === '/products',
           icon: Icons.Exchange01,
         },
         {
-          label: "Orders",
-          href: "/orders",
-          isActive: pathname === "/orders",
+          label: 'Orders',
+          href: '/orders',
+          isActive: pathname === '/orders',
           icon: Icons.Coinswap,
         },
       ],
     },
     {
-        label: "Settings",
-        children: [
-            {
-                label: "Settings",
-                href: "/settings",
-                isActive: pathname === "/settings",
-                icon: Icons.Settings || Icons.UserGroup,
-            }
-        ]
-    }
+      label: 'Settings',
+      children: [
+        {
+          label: 'Settings',
+          href: '/settings',
+          isActive: pathname === '/settings',
+          icon: Icons.Settings || Icons.UserGroup,
+        },
+      ],
+    },
   ];
   // const { sidebar } = Config();
 
   const changeLocale = (newLocale: string) => {
     const currentPath = window.location.pathname;
 
-    const pathSegments = currentPath.split("/").filter(Boolean);
+    const pathSegments = currentPath.split('/').filter(Boolean);
 
-    const localeCodes = ["en", "vi", "zh", "es", "fr", "de", "ru", "ja", "ko"];
+    const localeCodes = ['en', 'vi', 'zh', 'es', 'fr', 'de', 'ru', 'ja', 'ko'];
 
-    const pathWithoutLocale = pathSegments.filter(
-      (segment) => !localeCodes.includes(segment)
-    );
+    const pathWithoutLocale = pathSegments.filter((segment) => !localeCodes.includes(segment));
 
-    const cleanPath =
-      pathWithoutLocale.length > 0 ? "/" + pathWithoutLocale.join("/") : "/";
+    const cleanPath = pathWithoutLocale.length > 0 ? '/' + pathWithoutLocale.join('/') : '/';
 
-    const newPath = `/${newLocale}${cleanPath === "/" ? "" : cleanPath}`;
+    const newPath = `/${newLocale}${cleanPath === '/' ? '' : cleanPath}`;
 
     const searchParams = window.location.search;
     const finalPath = newPath + searchParams;
@@ -108,7 +105,7 @@ export function AppSidebar() {
   return (
     <Sidebar
       className="flex max-w-[210px] items-start gap-2 shrink-0 self-stretch bg-background-secondary z-50"
-      collapsible="offcanvas-icon"
+      collapsible="icon"
     >
       <div className="flex flex-col flex-1 w-full no-scrollbar overflow-y-auto relative">
         <SidebarHeader className="flex flex-row py-2 px-2 items-center justify-between min-h-[72px]">
@@ -117,9 +114,7 @@ export function AppSidebar() {
           </Link>
           <If condition={NEXT_PUBLIC_SHOW_EXPERIMENT_FEATURES_KEY}>
             <Select onValueChange={changeLocale} value={locale}>
-              <SelectTrigger className="text-[13px] px-2! py-1! h-8 w-15">
-                {locale.toUpperCase()}
-              </SelectTrigger>
+              <SelectTrigger className="text-[13px] px-2! py-1! h-8 w-15">{locale.toUpperCase()}</SelectTrigger>
               <SelectContent>
                 {locales.map((localeOption) => (
                   <SelectItem key={localeOption.code} value={localeOption.code}>
@@ -133,9 +128,7 @@ export function AppSidebar() {
         <SidebarContent className="flex flex-col flex-1 align-stretch text-text-secondary px-2">
           {sidebarData.map((item) => (
             <SidebarGroup key={item.label}>
-              <SidebarGroupLabel className="text-text-secondary text-xs">
-                {item.label}
-              </SidebarGroupLabel>
+              <SidebarGroupLabel className="text-text-secondary text-xs">{item.label}</SidebarGroupLabel>
               <SidebarGroupContent>
                 <SidebarMenu>
                   {item.children.map((child) => (
@@ -149,9 +142,7 @@ export function AppSidebar() {
                             className="data-[active=true]:stroke-text-primary stroke-text-secondary size-5"
                             data-active={child.isActive}
                           />
-                          <span className="group-hover/item:text-text-primary text-sm flex-1">
-                            {child.label}
-                          </span>
+                          <span className="group-hover/item:text-text-primary text-sm flex-1">{child.label}</span>
                           <ChevronRightIcon
                             className="w-4 h-4 data-[active=true]:block hidden"
                             data-active={child.isActive}
@@ -164,20 +155,17 @@ export function AppSidebar() {
               </SidebarGroupContent>
             </SidebarGroup>
           ))}
-
         </SidebarContent>
 
         <SidebarFooter className="flex flex-row p-2 items-center justify-between self-stretch w-full gap-1">
-
-
           {/* <ModeToggle /> */}
         </SidebarFooter>
       </div>
       {device === DeviceType.DESKTOP && (
         <div
           className={cn(
-            "absolute top-1/2 right-0 z-20 cursor-pointer transition-all duration-300 bg-background-secondary ",
-            open ? "translate-x-0" : "fixed left-0"
+            'absolute top-1/2 right-0 z-20 cursor-pointer transition-all duration-300 bg-background-secondary ',
+            open ? 'translate-x-0' : 'fixed left-0',
           )}
           onClick={() => setOpen(!open)}
           id="sidebar-trigger"

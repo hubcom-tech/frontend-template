@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { baseRequestSchema } from '../common.schemas';
+import { baseRequestSchema } from '@/shared/common.schemas';
 
 export const ProductSchema = z.object({
   id: z.string(),

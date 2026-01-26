@@ -6,20 +6,20 @@ import {
   useInfiniteQuery,
   useMutation,
   useQuery,
-} from "@tanstack/react-query";
-import { AxiosResponse } from "axios";
-import { blogService } from "./blog.service";
-import { Blog, CreateBlogDTO, UpdateBlogDTO } from "./blog.types";
-import { BaseRequest } from "@/shared/common.types";
+} from '@tanstack/react-query';
+import { AxiosResponse } from 'axios';
+import { blogService } from '../services/blogService';
+import { Blog, CreateBlogDTO, UpdateBlogDTO } from '../types';
+import { BaseRequest } from '@/shared/common.types';
 
 export const blogHooks = {
   useGetBlogs: (
     params: BaseRequest,
-    options?: UseQueryOptions<AxiosResponse<Blog[]>, Error, AxiosResponse<Blog[]>>
+    options?: UseQueryOptions<AxiosResponse<Blog[]>, Error, AxiosResponse<Blog[]>>,
   ) => {
     const query = useQuery({
-      queryKey: ["blogs", params],
-      queryFn: () => blogService.getBlogs(params), 
+      queryKey: ['blogs', params],
+      queryFn: () => blogService.getBlogs(params),
       ...options,
     });
     return { ...query };
@@ -32,12 +32,11 @@ export const blogHooks = {
       InfiniteData<AxiosResponse<Blog[]>>,
       readonly unknown[],
       number
-    >
+    >,
   ) => {
     const query = useInfiniteQuery({
-      queryKey: ["blogs", params],
-      queryFn: ({ pageParam }) =>
-        blogService.getBlogs({ ...params, page: pageParam as number }),
+      queryKey: ['blogs', params],
+      queryFn: ({ pageParam }) => blogService.getBlogs({ ...params, page: pageParam as number }),
       initialPageParam: 1,
       getNextPageParam: (lastPage, pages) => {
         if (lastPage.data && lastPage.data.length > 0) {
@@ -52,45 +51,34 @@ export const blogHooks = {
 
   useGetBlog: (id: string, options?: UseQueryOptions<AxiosResponse<Blog>, Error, AxiosResponse<Blog>>) => {
     const query = useQuery({
-      queryKey: ["blog", id],
+      queryKey: ['blog', id],
       queryFn: () => blogService.getBlog(id),
       ...options,
     });
     return { ...query };
   },
 
-  useCreateBlog: (
-    options?: UseMutationOptions<unknown, Error, CreateBlogDTO, CreateBlogDTO>
-  ) => {
+  useCreateBlog: (options?: UseMutationOptions<unknown, Error, CreateBlogDTO, CreateBlogDTO>) => {
     const mutation = useMutation({
-      mutationKey: ["create-blog"],
+      mutationKey: ['create-blog'],
       mutationFn: (blog: CreateBlogDTO) => blogService.create(blog),
       ...options,
     });
     return { ...mutation };
   },
 
-  useUpdateBlog: (
-    options?: UseMutationOptions<
-      unknown,
-      Error,
-      { id: string; blog: UpdateBlogDTO }
-    >
-  ) => {
+  useUpdateBlog: (options?: UseMutationOptions<unknown, Error, { id: string; blog: UpdateBlogDTO }>) => {
     const mutation = useMutation({
-      mutationKey: ["update-blog"],
-      mutationFn: (params: { id: string; blog: UpdateBlogDTO }) =>
-        blogService.update(params.id, params.blog),
+      mutationKey: ['update-blog'],
+      mutationFn: (params: { id: string; blog: UpdateBlogDTO }) => blogService.update(params.id, params.blog),
       ...options,
     });
     return { ...mutation };
   },
 
-  useDeleteBlog: (
-    options?: UseMutationOptions<AxiosResponse<boolean>, Error, string>
-  ) => {
+  useDeleteBlog: (options?: UseMutationOptions<AxiosResponse<boolean>, Error, string>) => {
     const mutation = useMutation({
-      mutationKey: ["delete-blog"],
+      mutationKey: ['delete-blog'],
       mutationFn: (id: string) => blogService.delete(id),
       ...options,
     });

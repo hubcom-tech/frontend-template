@@ -1,4 +1,4 @@
-import { Blog, CreateBlogDTO, UpdateBlogDTO } from "@/app/[locale]/blog/module/blog.types";
+import { Blog, CreateBlogDTO, UpdateBlogDTO } from '../types';
 
 const blogs: Blog[] = [
   {
@@ -8,7 +8,8 @@ const blogs: Blog[] = [
     content: 'Web development is constantly evolving...',
     author: 'Jane Doe',
     date: new Date().toISOString(),
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
+    image:
+      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
     tags: ['Tech', 'Web', 'Future'],
   },
   {
@@ -18,7 +19,8 @@ const blogs: Blog[] = [
     content: 'TypeScript has become the industry standard...',
     author: 'John Smith',
     date: new Date(Date.now() - 86400000).toISOString(),
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
+    image:
+      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
     tags: ['Programming', 'TypeScript', 'Guide'],
   },
   {
@@ -28,7 +30,8 @@ const blogs: Blog[] = [
     content: 'Good UX is invisible...',
     author: 'Alice Johnson',
     date: new Date(Date.now() - 172800000).toISOString(),
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
+    image:
+      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
     tags: ['Design', 'UX', 'Product'],
   },
   {
@@ -38,7 +41,8 @@ const blogs: Blog[] = [
     content: 'AI is no longer science fiction...',
     author: 'Bob Wilson',
     date: new Date(Date.now() - 259200000).toISOString(),
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
+    image:
+      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
     tags: ['AI', 'Tech', 'Future'],
   },
   {
@@ -48,7 +52,8 @@ const blogs: Blog[] = [
     content: 'Sustainability is a shared responsibility...',
     author: 'Eva Green',
     date: new Date(Date.now() - 345600000).toISOString(),
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
+    image:
+      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
     tags: ['Sustainability', 'Environment', 'Tech'],
   },
   {
@@ -58,7 +63,8 @@ const blogs: Blog[] = [
     content: 'Remote work is here to stay...',
     author: 'Chris Brown',
     date: new Date(Date.now() - 432000000).toISOString(),
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
+    image:
+      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
     tags: ['Work', 'Culture', 'Remote'],
   },
   {
@@ -68,7 +74,8 @@ const blogs: Blog[] = [
     content: 'Security starts with awareness...',
     author: 'David Lee',
     date: new Date(Date.now() - 518400000).toISOString(),
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
+    image:
+      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
     tags: ['Security', 'Tech', 'Guide'],
   },
   {
@@ -78,7 +85,8 @@ const blogs: Blog[] = [
     content: 'Mobile first is the new standard...',
     author: 'Sarah Jones',
     date: new Date(Date.now() - 604800000).toISOString(),
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
+    image:
+      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
     tags: ['Mobile', 'App', 'Trends'],
   },
   {
@@ -88,7 +96,8 @@ const blogs: Blog[] = [
     content: 'The cloud is powering the internet...',
     author: 'Michael Scott',
     date: new Date(Date.now() - 691200000).toISOString(),
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
+    image:
+      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
     tags: ['Cloud', 'Tech', 'Infrastructure'],
   },
   {
@@ -98,7 +107,8 @@ const blogs: Blog[] = [
     content: 'Blockchain is more than just crypto...',
     author: 'Satoshi Nakamoto',
     date: new Date(Date.now() - 777600000).toISOString(),
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
+    image:
+      'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80',
     tags: ['Blockchain', 'Crypto', 'Tech'],
   },
 ];
@@ -108,10 +118,10 @@ export const getBlogs = () => blogs;
 export const getBlogById = (id: string) => blogs.find((b) => b.id === id);
 
 export const createBlog = (blog: CreateBlogDTO) => {
-  const newBlog = { 
-    ...blog, 
+  const newBlog = {
+    ...blog,
     id: Math.random().toString(36).substr(2, 9),
-    date: new Date().toISOString()
+    date: new Date().toISOString(),
   };
   blogs.push(newBlog);
   return newBlog;

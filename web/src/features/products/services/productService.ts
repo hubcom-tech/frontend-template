@@ -1,16 +1,13 @@
-
-import axiosService from "@/lib/axios";
-import { CreateProductDTO, Product, UpdateProductDTO } from "./products.types";
-import { AxiosResponse } from "axios";
-import { BaseRequest } from "../common.types";
+import axiosService from '@/lib/axios';
+import { CreateProductDTO, Product, UpdateProductDTO } from '../types';
+import { AxiosResponse } from 'axios';
+import { BaseRequest } from '@/shared/common.types';
 
 // In a real app, base URL might be configured in .env
-const API_URL = "/api/products";
+const API_URL = '/api/products';
 
 export const productService = {
-  getProducts: async (
-    params: BaseRequest
-  ): Promise<AxiosResponse<Product[]>> => {
+  getProducts: async (params: BaseRequest): Promise<AxiosResponse<Product[]>> => {
     try {
       const response = await axiosService.get(API_URL, {
         params,
@@ -36,9 +33,7 @@ export const productService = {
     }
   },
 
-  create: async (
-    product: CreateProductDTO
-  ): Promise<AxiosResponse<Product>> => {
+  create: async (product: CreateProductDTO): Promise<AxiosResponse<Product>> => {
     try {
       const response = await axiosService.post(API_URL, product);
       return {
@@ -50,10 +45,7 @@ export const productService = {
     }
   },
 
-  update: async (
-    id: string,
-    product: UpdateProductDTO
-  ): Promise<AxiosResponse<Product>> => {
+  update: async (id: string, product: UpdateProductDTO): Promise<AxiosResponse<Product>> => {
     try {
       const response = await axiosService.put(`${API_URL}/${id}`, product);
       return {

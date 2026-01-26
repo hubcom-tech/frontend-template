@@ -1,10 +1,9 @@
+import axiosService from '@/lib/axios';
+import { Blog, CreateBlogDTO, UpdateBlogDTO } from '../types';
+import { AxiosResponse } from 'axios';
+import { BaseRequest } from '@/shared/common.types';
 
-import axiosService from "@/lib/axios";
-import { Blog, CreateBlogDTO, UpdateBlogDTO } from "./blog.types";
-import { AxiosResponse } from "axios";
-import { BaseRequest } from "@/shared/common.types";
-
-const API_URL = "/api/blog";
+const API_URL = '/api/blog';
 
 export const blogService = {
   getBlogs: async (params: BaseRequest): Promise<AxiosResponse<Blog[]>> => {
@@ -45,10 +44,7 @@ export const blogService = {
     }
   },
 
-  update: async (
-    id: string,
-    blog: UpdateBlogDTO
-  ): Promise<AxiosResponse<Blog>> => {
+  update: async (id: string, blog: UpdateBlogDTO): Promise<AxiosResponse<Blog>> => {
     try {
       const response = await axiosService.put(`${API_URL}/${id}`, blog);
       return {

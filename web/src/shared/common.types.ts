@@ -1,10 +1,18 @@
-import {
-  baseRequestSchema,
-  baseResponseSchema,
-  metaSchema,
-} from "@/shared/common.schemas";
-import z from "zod";
+export interface BaseRequest {
+  page?: number;
+  limit?: number;
+  search?: string;
+  sort?: string;
+  order?: 'asc' | 'desc';
+  [key: string]: any;
+}
 
-export type Meta = z.infer<typeof metaSchema>;
-export type BaseResponse = z.infer<typeof baseResponseSchema>;
-export type BaseRequest = z.infer<typeof baseRequestSchema>;
+export interface BaseResponse<T> {
+  data: T;
+  meta?: {
+    page: number;
+    limit: number;
+    total: number;
+    totalPages: number;
+  };
+}

@@ -1,10 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getBlogById, updateBlog, deleteBlog } from '@/services/blog/store';
+import { getBlogById, updateBlog, deleteBlog } from '@/features/blog/services/blogStore';
 
-export async function GET(
-  request: NextRequest,
-  { params }: { params: Promise<{ id: string }> }
-) {
+export async function GET(request: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const id = (await params).id;
   const blog = getBlogById(id);
 
@@ -15,10 +12,7 @@ export async function GET(
   return NextResponse.json(blog);
 }
 
-export async function PUT(
-  request: NextRequest,
-  { params }: { params: Promise<{ id: string }> }
-) {
+export async function PUT(request: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const id = (await params).id;
   try {
     const body = await request.json();
@@ -34,10 +28,7 @@ export async function PUT(
   }
 }
 
-export async function DELETE(
-  request: NextRequest,
-  { params }: { params: Promise<{ id: string }> }
-) {
+export async function DELETE(request: NextRequest, { params }: { params: Promise<{ id: string }> }) {
   const id = (await params).id;
   const success = deleteBlog(id);
 

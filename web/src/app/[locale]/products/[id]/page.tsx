@@ -4,14 +4,14 @@ import Image from 'next/image';
 import { useParams, useRouter } from 'next/navigation';
 import { ArrowLeft, ShoppingCart, Star } from 'lucide-react';
 import Link from 'next/link';
-import { productHooks } from '@/shared/product/product.hooks';
+import { productHooks } from '@/features/products/hooks/useProducts';
 
 export default function ProductDetailPage() {
   const params = useParams();
   const id = params.id as string;
 
   const { data: product, isLoading } = productHooks.useGetProduct(id);
-const { mutateAsync: deleteProduct } = productHooks.useDeleteProduct();
+  const { mutateAsync: deleteProduct } = productHooks.useDeleteProduct();
   const router = useRouter();
 
   const handleDelete = async () => {
@@ -46,10 +46,7 @@ const { mutateAsync: deleteProduct } = productHooks.useDeleteProduct();
     return (
       <div className="container mx-auto px-4 py-20 text-center">
         <h2 className="text-2xl font-bold">Product not found</h2>
-        <Link
-          href="/products"
-          className="text-primary hover:underline mt-4 inline-block"
-        >
+        <Link href="/products" className="text-primary hover:underline mt-4 inline-block">
           Back to Products
         </Link>
       </div>
@@ -58,10 +55,7 @@ const { mutateAsync: deleteProduct } = productHooks.useDeleteProduct();
 
   return (
     <div className="container mx-auto px-4 py-8">
-      <Link
-        href="/products"
-        className="inline-flex items-center text-muted-foreground hover:text-foreground mb-8"
-      >
+      <Link href="/products" className="inline-flex items-center text-muted-foreground hover:text-foreground mb-8">
         <ArrowLeft className="mr-2 h-4 w-4" /> Back to Products
       </Link>
 
@@ -87,17 +81,11 @@ const { mutateAsync: deleteProduct } = productHooks.useDeleteProduct();
                 <span>4.8 (120 reviews)</span>
               </div>
             </div>
-            <h1 className="text-4xl font-bold tracking-tight">
-              {product.data.name}
-            </h1>
-            <p className="text-3xl font-bold text-primary mt-4">
-              ${product.data.price}
-            </p>
+            <h1 className="text-4xl font-bold tracking-tight">{product.data.name}</h1>
+            <p className="text-3xl font-bold text-primary mt-4">${product.data.price}</p>
           </div>
 
-          <p className="text-lg text-muted-foreground leading-relaxed">
-            {product.data.description}
-          </p>
+          <p className="text-lg text-muted-foreground leading-relaxed">{product.data.description}</p>
 
           <div className="pt-6 border-t flex gap-4">
             <button

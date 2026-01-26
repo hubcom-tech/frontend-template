@@ -1,9 +1,9 @@
-"use client";
+'use client';
 
-import { ProductCard } from "@/app/[locale]/products/components/product-card";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import { productHooks } from "./products/hooks/product.hooks";
+import { ProductCard } from '@/features/products/components/ProductCard';
+import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
+import { productHooks } from '@/features/products/hooks/useProducts';
 
 export default function HomePage() {
   const { data: products, isLoading } = productHooks.useGetProducts({});
@@ -14,8 +14,8 @@ export default function HomePage() {
       <section className="py-20 text-center space-y-4">
         <h1 className="text-5xl font-bold tracking-tight">Future Commerce</h1>
         <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-          Experience the next generation of digital asset trading and commerce.
-          Seamlessly integrated with modern technology and modern design.
+          Experience the next generation of digital asset trading and commerce. Seamlessly integrated with modern
+          technology and modern design.
         </p>
         <div className="pt-4">
           <Link
@@ -39,10 +39,7 @@ export default function HomePage() {
         {isLoading ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[...Array(4)].map((_, i) => (
-              <div
-                key={i}
-                className="aspect-3/4 rounded-xl bg-muted animate-pulse"
-              />
+              <div key={i} className="aspect-3/4 rounded-xl bg-muted animate-pulse" />
             ))}
           </div>
         ) : (

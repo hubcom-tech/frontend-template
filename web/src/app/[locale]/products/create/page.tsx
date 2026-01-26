@@ -1,12 +1,12 @@
 'use client';
 
-import { CreateProductDTO } from "@/shared/product/products.types";
-import { ProductForm } from "../components/product-form";
+import { CreateProductDTO } from '@/features/products/types';
+import { ProductForm } from '@/features/products/components/ProductForm';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 
-import { toast } from "sonner";
-import { productHooks } from "../hooks/product.hooks";
+import { toast } from 'sonner';
+import { productHooks } from '@/features/products/hooks/useProducts';
 
 export default function CreateProductPage() {
   const router = useRouter();
@@ -18,11 +18,11 @@ export default function CreateProductPage() {
     setIsLoading(true);
     try {
       await createProduct(data);
-      toast.success("Product created successfully");
-      router.push("/products");
+      toast.success('Product created successfully');
+      router.push('/products');
       router.refresh();
     } catch (error) {
-      toast.error("Failed to create product");
+      toast.error('Failed to create product');
       console.error(error);
     } finally {
       setIsLoading(false);

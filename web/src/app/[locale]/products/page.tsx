@@ -1,6 +1,6 @@
 'use client';
 
-import { productHooks } from './hooks/product.hooks';
+import { productHooks } from '@/features/products/hooks/useProducts';
 import Link from 'next/link';
 import { Loader2, MoreHorizontal, Pencil, Eye, Trash } from 'lucide-react';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
