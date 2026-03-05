@@ -1,6 +1,5 @@
-import { Blog, CreateBlogDTO, UpdateBlogDTO } from '../types';
 
-const blogs: Blog[] = [
+const blogs: any[] = [
   {
     id: '1',
     title: 'The Future of Web Development',
@@ -117,7 +116,7 @@ export const getBlogs = () => blogs;
 
 export const getBlogById = (id: string) => blogs.find((b) => b.id === id);
 
-export const createBlog = (blog: CreateBlogDTO) => {
+export const createBlog = (blog: any) => {
   const newBlog = {
     ...blog,
     id: Math.random().toString(36).substr(2, 9),
@@ -127,7 +126,7 @@ export const createBlog = (blog: CreateBlogDTO) => {
   return newBlog;
 };
 
-export const updateBlog = (id: string, updates: Partial<UpdateBlogDTO>) => {
+export const updateBlog = (id: string, updates: Partial<any>) => {
   const index = blogs.findIndex((b) => b.id === id);
   if (index === -1) return null;
   blogs[index] = { ...blogs[index], ...updates };

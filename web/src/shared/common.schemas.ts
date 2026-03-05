@@ -1,16 +1,15 @@
 import { z } from 'zod';
 
 export const baseRequestSchema = z.object({
-  page: z.number().optional(),
-  limit: z.number().optional(),
-  search: z.string().optional(),
-  sort: z.string().optional(),
-  order: z.enum(['asc', 'desc']).optional(),
+  PageIndex: z.number().optional(),
+  PageSize: z.number().optional(),
+  SearchTerm: z.string().optional(),
+  SortExpression: z.string().optional(),
 });
 
 export const metaSchema = z.object({
-  page: z.number(),
-  limit: z.number(),
-  total: z.number(),
-  totalPages: z.number(),
+  PageIndex: z.number(),
+  PageSize: z.number(),
+  TotalCount: z.number(),
+  TotalPages: z.number(),
 });

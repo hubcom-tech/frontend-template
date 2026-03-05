@@ -1,14 +1,15 @@
 import axiosService from '@/lib/axios';
-import { Blog, CreateBlogDTO, UpdateBlogDTO } from '../types';
+import { Blog, GetBlogContentResponse, GetBlogsResponse, SearchRequest, SearchResponse } from '../types';
 import { AxiosResponse } from 'axios';
 import { BaseRequest } from '@/shared/common.types';
+import { NEXT_PUBLIC_TENANT_ID } from '@/lib/env';
 
-const API_URL = '/api/blog';
+const API_URL = '/v1/Blog';
 
-export const blogService = {
-  getBlogs: async (params: BaseRequest): Promise<AxiosResponse<Blog[]>> => {
+export const blogServices = {
+  getBlogs: async (params: BaseRequest): Promise<AxiosResponse<GetBlogsResponse>> => {
     try {
-      const response = await axiosService.get(API_URL, {
+      const response = await axiosService.get(`${API_URL}/${NEXT_PUBLIC_TENANT_ID}`, {
         params,
       });
       return {
@@ -20,9 +21,9 @@ export const blogService = {
     }
   },
 
-  getBlog: async (id: string): Promise<AxiosResponse<Blog>> => {
+  getBlog: async (customId: string): Promise<AxiosResponse<Blog>> => {
     try {
-      const response = await axiosService.get(`${API_URL}/${id}`);
+      const response = await axiosService.get(`${API_URL}/${NEXT_PUBLIC_TENANT_ID}/${customId}`);
       return {
         ...response,
       };
@@ -32,9 +33,9 @@ export const blogService = {
     }
   },
 
-  create: async (blog: CreateBlogDTO): Promise<AxiosResponse<Blog>> => {
+  getContent: async (customId: string): Promise<AxiosResponse<GetBlogContentResponse>> => {
     try {
-      const response = await axiosService.post(API_URL, blog);
+      const response = await axiosService.get(`${API_URL}/${NEXT_PUBLIC_TENANT_ID}/${customId}/content`);
       return {
         ...response,
       };
@@ -44,21 +45,11 @@ export const blogService = {
     }
   },
 
-  update: async (id: string, blog: UpdateBlogDTO): Promise<AxiosResponse<Blog>> => {
+  search: async (params: SearchRequest): Promise<AxiosResponse<SearchResponse>> => {
     try {
-      const response = await axiosService.put(`${API_URL}/${id}`, blog);
-      return {
-        ...response,
-      };
-    } catch (error) {
-      console.log(error);
-      throw error;
-    }
-  },
-
-  delete: async (id: string): Promise<AxiosResponse<boolean>> => {
-    try {
-      const response = await axiosService.delete(`${API_URL}/${id}`);
+      const response = await axiosService.get(`${API_URL}/${NEXT_PUBLIC_TENANT_ID}/search`, {
+        params,
+      });
       return {
         ...response,
       };

@@ -4,10 +4,13 @@ import { ProductCard } from '@/features/products/components/ProductCard';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { productHooks } from '@/features/products/hooks/useProducts';
+import { blogHooks } from '@/features/blog/hooks/useBlog';
 
 export default function HomePage() {
   const { data: products, isLoading } = productHooks.useGetProducts({});
-
+  console.log(products);
+  const { data: blogs, isLoading: isLoadingBlogs } = blogHooks.useGetBlogs({});
+  console.log(blogs);
   return (
     <div className="container mx-auto px-4 py-8">
       {/* Hero Section */}
@@ -44,7 +47,7 @@ export default function HomePage() {
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {products?.data.slice(0, 4).map((product) => (
+            {products?.data?.items.slice(0, 4).map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
           </div>

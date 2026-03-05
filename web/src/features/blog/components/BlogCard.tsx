@@ -21,7 +21,7 @@ export function BlogCard({ blog }: BlogCardProps) {
           />
         </div>
         <div className="p-4 flex flex-col flex-1">
-          <div className="mb-2">
+          {/* <div className="mb-2">
             <h3 className="font-semibold text-lg leading-tight tracking-tight mb-2 line-clamp-2">{blog.title}</h3>
             <div className="flex flex-wrap gap-2 mb-2">
               {blog.tags.map((tag: string) => (
@@ -38,7 +38,7 @@ export function BlogCard({ blog }: BlogCardProps) {
           <div className="mt-auto flex items-center justify-between text-xs text-muted-foreground">
             <span>{blog.author}</span>
             <span>{new Date(blog.date).toLocaleDateString()}</span>
-          </div>
+          </div> */}
         </div>
       </div>
     </Link>

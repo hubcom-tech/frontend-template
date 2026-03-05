@@ -1,5 +1,18 @@
 export const NEXT_PUBLIC_API_URL: string =
   process.env.NEXT_PUBLIC_API_URL || "";
+export const NEXT_PUBLIC_AUTH_API_URL: string =
+  process.env.NEXT_PUBLIC_AUTH_API_URL || "";
+export const NEXT_PUBLIC_TENANT_ID: string =
+  process.env.NEXT_PUBLIC_TENANT_ID || "";
+export const NEXT_PUBLIC_BRAND_CUSTOM_ID: string =
+  process.env.NEXT_PUBLIC_BRAND_CUSTOM_ID || "";
+export const NEXT_PUBLIC_COUNTRY_ID: string =
+  process.env.NEXT_PUBLIC_COUNTRY_ID || "";
+export const NEXT_PUBLIC_COUNTRY_NAME: string =
+  process.env.NEXT_PUBLIC_COUNTRY_NAME || "";
+export const NEXT_PUBLIC_DEPARTMENT_ID: string =
+  process.env.NEXT_PUBLIC_DEPARTMENT_ID || "";
+
 export const NEXT_PUBLIC_WEBSOCKET_URL: string =
   process.env.NEXT_PUBLIC_WEBSOCKET_URL || "";
 export const NEXT_PUBLIC_SITE_URL: string =

@@ -1,15 +1,27 @@
 import axiosService from '@/lib/axios';
-import { CreateProductDTO, Product, UpdateProductDTO } from '../types';
+import {
+  GetProductContentRequest,
+  GetProductContentResponse,
+  GetProductRequest,
+  GetProductsRequest,
+  GetProductsResponse,
+  Product,
+  SearchProductByImageRequest,
+  ProductImageSearchResult,
+  GetRecommendProductsRequest,
+  GetRecommendProductsResponse,
+} from '../types';
 import { AxiosResponse } from 'axios';
-import { BaseRequest } from '@/shared/common.types';
+import { NEXT_PUBLIC_TENANT_ID } from '@/lib/env';
+import { SearchRequest, SearchResponse } from '@/features/blog/types';
 
 // In a real app, base URL might be configured in .env
-const API_URL = '/api/products';
+const API_URL = '/v1/TenantProduct';
 
-export const productService = {
-  getProducts: async (params: BaseRequest): Promise<AxiosResponse<Product[]>> => {
+export const productServices = {
+  getProducts: async (params: GetProductsRequest): Promise<AxiosResponse<GetProductsResponse>> => {
     try {
-      const response = await axiosService.get(API_URL, {
+      const response = await axiosService.get(`${API_URL}/${NEXT_PUBLIC_TENANT_ID}`, {
         params,
       });
       return {
@@ -21,9 +33,9 @@ export const productService = {
     }
   },
 
-  getProduct: async (id: string): Promise<AxiosResponse<Product>> => {
+  getProduct: async (params: GetProductRequest): Promise<AxiosResponse<Product>> => {
     try {
-      const response = await axiosService.get(`${API_URL}/${id}`);
+      const response = await axiosService.get(`${API_URL}/${NEXT_PUBLIC_TENANT_ID}/${params.customId}`);
       return {
         ...response,
       };
@@ -33,9 +45,9 @@ export const productService = {
     }
   },
 
-  create: async (product: CreateProductDTO): Promise<AxiosResponse<Product>> => {
+  getContent: async (params: GetProductContentRequest): Promise<AxiosResponse<GetProductContentResponse>> => {
     try {
-      const response = await axiosService.post(API_URL, product);
+      const response = await axiosService.get(`${API_URL}/${NEXT_PUBLIC_TENANT_ID}/${params.customId}/content`);
       return {
         ...response,
       };
@@ -45,9 +57,11 @@ export const productService = {
     }
   },
 
-  update: async (id: string, product: UpdateProductDTO): Promise<AxiosResponse<Product>> => {
+  search: async (params: SearchRequest): Promise<AxiosResponse<SearchResponse>> => {
     try {
-      const response = await axiosService.put(`${API_URL}/${id}`, product);
+      const response = await axiosService.get(`${API_URL}/${NEXT_PUBLIC_TENANT_ID}/search`, {
+        params,
+      });
       return {
         ...response,
       };
@@ -57,9 +71,42 @@ export const productService = {
     }
   },
 
-  delete: async (id: string): Promise<AxiosResponse<boolean>> => {
+  searchByImage: async (params: SearchProductByImageRequest): Promise<ProductImageSearchResult> => {
     try {
-      const response = await axiosService.delete(`${API_URL}/${id}`);
+      const formData = new FormData();
+
+      if (params.searchImage) {
+        params.searchImage.forEach((file: File) => {
+          formData.append('SearchImage', file);
+        });
+      }
+
+      formData.append('MaxResults', params.maxResults.toString());
+
+      if (params.searchImagePath) {
+        formData.append('SearchImagePath', params.searchImagePath);
+      }
+
+      formData.append('ProductCategory', 'apparel-v2');
+
+      const response = await axiosService.post(`${API_URL}/${NEXT_PUBLIC_TENANT_ID}/search-by-image`, formData, {
+        headers: { 'Content-Type': 'multipart/form-data' },
+      });
+
+      return response.data as ProductImageSearchResult;
+    } catch (error) {
+      console.log(error);
+      throw error;
+    }
+  },
+
+  getRecommendProducts: async (
+    params: GetRecommendProductsRequest,
+  ): Promise<AxiosResponse<GetRecommendProductsResponse>> => {
+    try {
+      const response = await axiosService.get(`${API_URL}/${NEXT_PUBLIC_TENANT_ID}`, {
+        params,
+      });
       return {
         ...response,
       };

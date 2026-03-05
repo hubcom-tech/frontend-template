@@ -1,6 +1,6 @@
-import { CreateProductDTO, Product } from '../types';
+import { Product } from '../types';
 
-const products: Product[] = [
+const products: any[] = [
   {
     id: '1',
     name: 'Neo-Tokyo Hoodie',
@@ -185,7 +185,7 @@ export const getProducts = () => products;
 
 export const getProductById = (id: string) => products.find((p) => p.id === id);
 
-export const createProduct = (product: CreateProductDTO) => {
+export const createProduct = (product: any) => {
   const newProduct = { ...product, id: Math.random().toString(36).substr(2, 9) };
   products.push(newProduct);
   return newProduct;

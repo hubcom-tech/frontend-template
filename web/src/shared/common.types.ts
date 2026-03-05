@@ -1,18 +1,16 @@
 export interface BaseRequest {
-  page?: number;
-  limit?: number;
-  search?: string;
-  sort?: string;
-  order?: 'asc' | 'desc';
-  [key: string]: any;
+  PageIndex?: number;
+  PageSize?: number;
+  SearchTerm?: string;
+  SortExpression?: string;
 }
 
 export interface BaseResponse<T> {
   data: T;
   meta?: {
-    page: number;
-    limit: number;
-    total: number;
-    totalPages: number;
+    PageIndex: number;
+    PageSize: number;
+    TotalCount: number;
+    TotalPages: number;
   };
 }

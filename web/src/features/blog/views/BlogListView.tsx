@@ -9,10 +9,10 @@ import { useTranslations } from 'next-intl';
 export function BlogListView() {
   const t = useTranslations();
   const { data, isLoading, fetchNextPage, hasNextPage, isFetchingNextPage } = blogHooks.useGetBlogsInfinite({
-    limit: 9,
+    PageSize: 9,
   });
 
-  const blogs = data?.pages.flatMap((page) => page.data) || [];
+  const blogs = data?.pages.flatMap((page) => page.data.items) || [];
 
   return (
     <div className="container mx-auto px-4 py-8">
@@ -32,8 +32,8 @@ export function BlogListView() {
       ) : (
         <>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {blogs.map((blog: Blog) => (
-              <BlogCard key={blog.id} blog={blog} />
+            {blogs.map((blog: Blog, index: number) => (
+              <BlogCard key={blog.customId || index} blog={blog} />
             ))}
           </div>
 

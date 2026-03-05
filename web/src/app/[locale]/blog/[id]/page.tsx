@@ -1,6 +1,6 @@
 import { BlogDetailView } from '@/features/blog/views/BlogDetailView';
 import { Metadata } from 'next';
-import { blogService } from '@/features/blog/services/blogService';
+import { blogServices } from '@/features/blog/services/blogService';
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -8,7 +8,7 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { id } = await params;
-  const res = await blogService.getBlog(id);
+  const res = await blogServices.getBlog(id);
   const blog = res.data;
 
   if (!blog) {
@@ -19,10 +19,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   return {
     title: blog.title,
-    description: blog.excerpt,
+    description: blog.description,
     openGraph: {
       title: blog.title,
-      description: blog.excerpt,
+      description: blog.description,
       images: [
         {
           url: `https://avatar.vercel.sh/${blog.title}`,

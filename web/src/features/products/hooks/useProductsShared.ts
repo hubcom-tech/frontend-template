@@ -1,45 +1,55 @@
 import {
   InfiniteData,
-  UseMutationOptions,
   UseQueryOptions,
   UseInfiniteQueryOptions,
   useInfiniteQuery,
-  useMutation,
   useQuery,
 } from '@tanstack/react-query';
 import { AxiosResponse } from 'axios';
-import { productService } from '../services/productService';
-import { Product, CreateProductDTO, UpdateProductDTO } from '../types';
-import { BaseRequest } from '@/shared/common.types';
+import { productServices } from '../services/productService';
+import {
+  Product,
+  GetProductsRequest,
+  GetProductsResponse,
+  GetProductRequest,
+  GetProductContentRequest,
+  GetProductContentResponse,
+  GetRecommendProductsRequest,
+  GetRecommendProductsResponse,
+  SearchProductByImageRequest,
+  ProductImageSearchResult,
+} from '../types';
+import { SearchRequest, SearchResponse } from '@/features/blog/types';
 
 export const productHooks = {
   useGetProducts: (
-    params: BaseRequest,
-    options?: UseQueryOptions<AxiosResponse<Product[]>, Error, AxiosResponse<Product[]>>,
+    params: GetProductsRequest,
+    options?: UseQueryOptions<AxiosResponse<GetProductsResponse>, Error, AxiosResponse<GetProductsResponse>>,
   ) => {
     const query = useQuery({
       queryKey: ['products', params],
-      queryFn: () => productService.getProducts(params),
+      queryFn: () => productServices.getProducts(params),
       ...options,
     });
     return { ...query };
   },
+
   useGetProductsInfinite: (
-    params: BaseRequest,
+    params: GetProductsRequest,
     options?: UseInfiniteQueryOptions<
-      AxiosResponse<Product[]>,
+      AxiosResponse<GetProductsResponse>,
       Error,
-      InfiniteData<AxiosResponse<Product[]>>,
+      InfiniteData<AxiosResponse<GetProductsResponse>>,
       readonly unknown[],
       number
     >,
   ) => {
     const query = useInfiniteQuery({
       queryKey: ['products', params],
-      queryFn: ({ pageParam }) => productService.getProducts({ ...params, page: pageParam as number }),
+      queryFn: ({ pageParam }) => productServices.getProducts({ ...params, PageIndex: pageParam as number }),
       initialPageParam: 1,
       getNextPageParam: (lastPage, pages) => {
-        if (lastPage.data && lastPage.data.length > 0) {
+        if (lastPage.data?.items && lastPage.data.items.length > 0) {
           return pages.length + 1;
         }
         return undefined;
@@ -49,40 +59,71 @@ export const productHooks = {
     return { ...query };
   },
 
-  useGetProduct: (id: string, options?: UseQueryOptions<AxiosResponse<Product, Error, unknown>>) => {
+  useGetProduct: (
+    params: GetProductRequest,
+    options?: UseQueryOptions<AxiosResponse<Product>, Error, AxiosResponse<Product>>,
+  ) => {
     const query = useQuery({
-      queryKey: ['product', id],
-      queryFn: () => productService.getProduct(id),
+      queryKey: ['product', params.customId],
+      queryFn: () => productServices.getProduct(params),
       ...options,
     });
     return { ...query };
   },
 
-  useCreateProduct: (options?: UseMutationOptions<unknown, Error, CreateProductDTO, CreateProductDTO>) => {
-    const mutation = useMutation({
-      mutationKey: ['create-product'],
-      mutationFn: (product: CreateProductDTO) => productService.create(product),
+  useGetContent: (
+    params: GetProductContentRequest,
+    options?: UseQueryOptions<
+      AxiosResponse<GetProductContentResponse>,
+      Error,
+      AxiosResponse<GetProductContentResponse>
+    >,
+  ) => {
+    const query = useQuery({
+      queryKey: ['product-content', params.customId],
+      queryFn: () => productServices.getContent(params),
       ...options,
     });
-    return { ...mutation };
+    return { ...query };
   },
 
-  useUpdateProduct: (options?: UseMutationOptions<unknown, Error, { id: string; product: UpdateProductDTO }>) => {
-    const mutation = useMutation({
-      mutationKey: ['update-product'],
-      mutationFn: (params: { id: string; product: UpdateProductDTO }) =>
-        productService.update(params.id, params.product),
+  useSearch: (
+    params: SearchRequest,
+    options?: UseQueryOptions<AxiosResponse<SearchResponse>, Error, AxiosResponse<SearchResponse>>,
+  ) => {
+    const query = useQuery({
+      queryKey: ['product-search', params],
+      queryFn: () => productServices.search(params),
       ...options,
     });
-    return { ...mutation };
+    return { ...query };
   },
 
-  useDeleteProduct: (options?: UseMutationOptions<AxiosResponse<boolean>, Error, string>) => {
-    const mutation = useMutation({
-      mutationKey: ['delete-product'],
-      mutationFn: (id: string) => productService.delete(id),
+  useSearchByImage: (
+    params: SearchProductByImageRequest,
+    options?: UseQueryOptions<ProductImageSearchResult, Error, ProductImageSearchResult>,
+  ) => {
+    const query = useQuery({
+      queryKey: ['product-search-by-image', params],
+      queryFn: () => productServices.searchByImage(params),
       ...options,
     });
-    return { ...mutation };
+    return { ...query };
+  },
+
+  useGetRecommendProducts: (
+    params: GetRecommendProductsRequest,
+    options?: UseQueryOptions<
+      AxiosResponse<GetRecommendProductsResponse>,
+      Error,
+      AxiosResponse<GetRecommendProductsResponse>
+    >,
+  ) => {
+    const query = useQuery({
+      queryKey: ['recommend-products', params],
+      queryFn: () => productServices.getRecommendProducts(params),
+      ...options,
+    });
+    return { ...query };
   },
 };
