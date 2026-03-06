@@ -10,22 +10,8 @@ export default function ProductDetailPage() {
   const params = useParams();
   const id = params.id as string;
 
-  const { data: product, isLoading } = productHooks.useGetProduct(id);
-  const { mutateAsync: deleteProduct } = productHooks.useDeleteProduct();
+  const { data: product, isLoading } = productHooks.useGetProduct({ customId: id });
   const router = useRouter();
-
-  const handleDelete = async () => {
-    if (confirm('Are you sure you want to delete this product?')) {
-      try {
-        await deleteProduct(id);
-        alert('Product deleted');
-        router.push('/products');
-      } catch (error) {
-        console.error(error);
-        alert('Failed to delete product');
-      }
-    }
-  };
 
   if (isLoading) {
     return (
@@ -62,8 +48,8 @@ export default function ProductDetailPage() {
       <div className="grid md:grid-cols-2 gap-12">
         <div className="relative aspect-square overflow-hidden rounded-2xl border bg-background">
           <Image
-            src={`https://avatar.vercel.sh/${product.data.name}`}
-            alt={product.data.name}
+            src={`https://avatar.vercel.sh/${product.data.title}`}
+            alt={product.data.title}
             fill
             className="object-cover"
             priority
@@ -74,14 +60,14 @@ export default function ProductDetailPage() {
           <div>
             <div className="flex items-center text-sm text-muted-foreground mb-2">
               <span className="bg-secondary px-2.5 py-0.5 rounded-full text-secondary-foreground font-medium">
-                {product.data.category}
+                {product.data.brandName}
               </span>
               <div className="ml-auto flex items-center">
                 <Star className="h-4 w-4 fill-yellow-400 text-yellow-400 mr-1" />
                 <span>4.8 (120 reviews)</span>
               </div>
             </div>
-            <h1 className="text-4xl font-bold tracking-tight">{product.data.name}</h1>
+            <h1 className="text-4xl font-bold tracking-tight">{product.data.title}</h1>
             <p className="text-3xl font-bold text-primary mt-4">${product.data.price}</p>
           </div>
 
@@ -90,7 +76,7 @@ export default function ProductDetailPage() {
           <div className="pt-6 border-t flex gap-4">
             <button
               className="flex-1 inline-flex items-center justify-center rounded-lg bg-primary px-8 py-4 text-base font-semibold text-primary-foreground shadow hover:bg-primary/90 transition-colors"
-              onClick={() => alert(`Added ${product.data.name} to cart!`)}
+              onClick={() => alert(`Added ${product.data.title} to cart!`)}
             >
               <ShoppingCart className="mr-2 h-5 w-5" />
               Add to Cart
@@ -103,7 +89,6 @@ export default function ProductDetailPage() {
             </Link>
             <button
               className="inline-flex items-center justify-center rounded-lg border border-red-200 bg-red-50 px-8 py-4 text-base font-semibold text-red-600 shadow-sm hover:bg-red-100"
-              onClick={handleDelete}
             >
               Delete
             </button>

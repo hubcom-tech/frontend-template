@@ -17,23 +17,10 @@ import Image from 'next/image';
 
 export default function ProductsPage() {
   const { data, isLoading, fetchNextPage, hasNextPage, isFetchingNextPage } = productHooks.useGetProductsInfinite({
-    limit: 10,
+    PageSize: 10,
   });
 
-  const { mutateAsync: deleteProduct } = productHooks.useDeleteProduct();
-
   const products = data?.pages.flatMap((page) => page.data) || [];
-
-  const handleDelete = async (id: string) => {
-    if (confirm('Are you sure you want to delete this product?')) {
-      try {
-        await deleteProduct(id);
-      } catch (error) {
-        console.error(error);
-        alert('Failed to delete product');
-      }
-    }
-  };
 
   return (
     <div className="container mx-auto px-4 py-8">
@@ -91,7 +78,7 @@ export default function ProductsPage() {
                 </TableCell>
               </TableRow>
             ) : (
-              products.map((product) => (
+              products.map((product: any) => (
                 <TableRow key={product.id}>
                   <TableCell>
                     <div className="relative h-10 w-10 overflow-hidden rounded-md border bg-muted">
@@ -133,7 +120,6 @@ export default function ProductsPage() {
                         <DropdownMenuSeparator />
                         <DropdownMenuItem
                           className="text-red-600 focus:text-red-600 cursor-pointer flex items-center"
-                          onClick={() => handleDelete(product.id)}
                         >
                           <Trash className="mr-2 h-4 w-4" /> Delete
                         </DropdownMenuItem>

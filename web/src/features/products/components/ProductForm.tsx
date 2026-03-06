@@ -7,31 +7,21 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Label } from '@/components/ui/label';
 import { useRouter } from 'next/navigation';
-import { CreateProductSchema } from '../schemas';
-import { Product, CreateProductDTO } from '../types';
+import { Product } from '../types';
+import { ProductSchema } from '../schemas';
 
 interface ProductFormProps {
   initialData?: Product;
-  onSubmit: (_data: CreateProductDTO) => Promise<void>;
+  onSubmit: (_data: Product) => Promise<void>;
   isLoading?: boolean;
 }
 
 export function ProductForm({ initialData, onSubmit, isLoading }: ProductFormProps) {
   const router = useRouter();
-  const form = useForm<CreateProductDTO>({
-    resolver: zodResolver(CreateProductSchema),
-    defaultValues: initialData || {
-      name: '',
-      description: '',
-      price: 0,
-      image: '',
-      category: '',
-    },
-  });
 
   return (
-    <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-      <div className="space-y-2">
+    <form onSubmit={() => { }} className="space-y-6">
+      {/* <div className="space-y-2">
         <Label htmlFor="name">Name</Label>
         <Input id="name" {...form.register('name')} placeholder="Product Name" />
         {form.formState.errors.name && <p className="text-sm text-red-500">{form.formState.errors.name.message}</p>}
@@ -83,7 +73,7 @@ export function ProductForm({ initialData, onSubmit, isLoading }: ProductFormPro
         <Button type="submit" disabled={isLoading}>
           {isLoading ? 'Saving...' : 'Save Product'}
         </Button>
-      </div>
+      </div> */}
     </form>
   );
 }

@@ -101,15 +101,15 @@ export function DataTablePagination<TData>({
 					/>
 					<p>
 						<span>of&nbsp;</span>
-						<span>{meta.totalPages ? meta.totalPages : 0}</span>
+						<span>{meta.TotalPages ? meta.TotalPages : 0}</span>
 					</p>
 				</div>
 				<Button
 					className='border-border flex h-9 min-w-[100px] flex-row items-center justify-center text-center text-base disabled:cursor-not-allowed bg-transparent hover:bg-transparent'
 					onClick={() => handleOnClickPagination(pageIndex + 1)}
 					disabled={
-						meta.totalPages
-							? pageIndex >= meta.totalPages
+						meta.TotalPages
+							? pageIndex >= meta.TotalPages
 								? true
 								: false
 							: false

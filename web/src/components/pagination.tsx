@@ -87,14 +87,14 @@ export function Pagination({ className, meta }: PaginationProps) {
 					/>
 					<p>
 						<span>of&nbsp;</span>
-						<span>{meta.totalPages ? meta.totalPages : 0}</span>
+						<span>{meta.TotalPages ? meta.TotalPages : 0}</span>
 					</p>
 				</div>
 				<Button
 					className='border-border flex h-9 min-w-[100px] flex-row items-center justify-center text-center text-base disabled:cursor-not-allowed bg-transparent hover:bg-transparent'
 					onClick={() => handleOnClickPagination(page + 1)}
 					disabled={
-						meta.totalPages ? (page >= meta.totalPages ? true : false) : false
+						meta.TotalPages ? (page >= meta.TotalPages ? true : false) : false
 					}
 				>
 					<p className='relative font-medium capitalize leading-[24px]'>

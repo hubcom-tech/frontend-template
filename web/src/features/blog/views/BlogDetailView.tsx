@@ -52,7 +52,7 @@ export function BlogDetailView({ id }: BlogDetailViewProps) {
         <ArrowLeft className="mr-2 h-4 w-4" /> Back to Blog
       </Link>
 
-      <article className="space-y-8">
+      {/* <article className="space-y-8">
         <div className="space-y-4">
           <div className="flex flex-wrap gap-2">
             {blog.tags?.map((tag: string) => (
@@ -97,7 +97,7 @@ export function BlogDetailView({ id }: BlogDetailViewProps) {
           </Button>
           <BlogDeleteButton id={blog.id} />
         </div>
-      </article>
+      </article> */}
     </div>
   );
 }
